@@ -1,10 +1,6 @@
 # TSR 当前研究状态
 
-- 更新日期：2026-12-10
-- 当前轮次：R000（任务已下发，实验尚未执行）
-- [研究总纲与协作规则](README.md)
-- [既有研究摘要](background/prior_work.md)
-- [Claude 首轮指令](rounds/R000/task.md)：资产审计、基线复核、冻结表征探针和低成本门控诊断。
-- 已验证的新框架结果：暂无。原报告数值为历史结果，尚未复核。
-- 下一步：研究者交给 Claude 执行并提交 report.md、metrics.json、predictions.jsonl、run_manifest.json 与必要代码；GPT 读取结果后形成 decision.md 与 R001。
-- 研究者确认仓库保持公开，允许归档课题实验数据与方案；不提交凭证或无权公开的材料。
+- 2026-12-10：研究总纲已确定；首轮任务建议见 [README.md 附录](README.md#附录首轮-claude-任务待执行)。
+- 尚未收到 Claude 的实验结果文件夹，暂无新框架实验结果。
+- 研究者自行上传每次实验的时间戳文件夹，并提供链接；GPT 在该文件夹内写入 `gpt分析与审阅.md`（完整分析、决策及下一轮 Claude 指令）。不预建轮次目录。
+- 历史研究摘要：[background/prior_work.md](background/prior_work.md)。
