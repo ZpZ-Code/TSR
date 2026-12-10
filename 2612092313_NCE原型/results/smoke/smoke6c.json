@@ -1,0 +1,367 @@
+{
+ "alloc_conf": "expandable_segments:True",
+ "timing_longest6": [
+  {
+   "id": "T9_common_driver_0570",
+   "n_tokens": 2763,
+   "train_step_sec": 3.5,
+   "eval_sec": 1.69,
+   "peak_alloc_GB": 9.15,
+   "peak_reserved_GB": 9.27
+  },
+  {
+   "id": "T9_common_driver_0618",
+   "n_tokens": 2763,
+   "train_step_sec": 2.6,
+   "eval_sec": 1.7,
+   "peak_alloc_GB": 9.15,
+   "peak_reserved_GB": 9.27
+  },
+  {
+   "id": "T9_common_driver_0621",
+   "n_tokens": 2763,
+   "train_step_sec": 2.6,
+   "eval_sec": 1.69,
+   "peak_alloc_GB": 9.15,
+   "peak_reserved_GB": 9.27
+  },
+  {
+   "id": "T9_common_driver_0632",
+   "n_tokens": 2763,
+   "train_step_sec": 2.6,
+   "eval_sec": 1.69,
+   "peak_alloc_GB": 9.15,
+   "peak_reserved_GB": 9.27
+  },
+  {
+   "id": "T9_common_driver_0515",
+   "n_tokens": 2777,
+   "train_step_sec": 2.6,
+   "eval_sec": 1.63,
+   "peak_alloc_GB": 9.15,
+   "peak_reserved_GB": 9.27
+  },
+  {
+   "id": "T9_common_driver_0606",
+   "n_tokens": 2777,
+   "train_step_sec": 2.45,
+   "eval_sec": 1.6,
+   "peak_alloc_GB": 9.15,
+   "peak_reserved_GB": 9.27
+  }
+ ],
+ "reachability": [
+  {
+   "bound": 0.1,
+   "id": "T10_polarity_0084",
+   "target_letter": "A",
+   "base_letters": [
+    19.25,
+    18.625,
+    20.25
+   ],
+   "final_letters": [
+    19.25,
+    18.625,
+    20.25
+   ],
+   "base_margin_to_target": -1.0,
+   "final_margin": -1.0,
+   "reached": false,
+   "steps": 100,
+   "best_ce": 1.4477524757385254,
+   "msg_over_res": [
+    0.09900367259979248,
+    0.0991550087928772,
+    0.0986158549785614
+   ],
+   "full_vocab_argmax_is_letter": true
+  },
+  {
+   "bound": 0.1,
+   "id": "T11_wrap_0249",
+   "target_letter": "B",
+   "base_letters": [
+    19.625,
+    18.75,
+    20.5
+   ],
+   "final_letters": [
+    19.625,
+    18.875,
+    20.5
+   ],
+   "base_margin_to_target": -1.75,
+   "final_margin": -1.625,
+   "reached": false,
+   "steps": 100,
+   "best_ce": 2.0727524757385254,
+   "msg_over_res": [
+    0.09876997768878937,
+    0.09936603903770447,
+    0.09860881417989731
+   ],
+   "full_vocab_argmax_is_letter": true
+  },
+  {
+   "bound": 0.1,
+   "id": "T12_increments_0405",
+   "target_letter": "B",
+   "base_letters": [
+    19.5,
+    19.625,
+    20.0
+   ],
+   "final_letters": [
+    19.5,
+    19.75,
+    19.875
+   ],
+   "base_margin_to_target": -0.375,
+   "final_margin": -0.125,
+   "reached": false,
+   "steps": 100,
+   "best_ce": 1.0688226222991943,
+   "msg_over_res": [
+    0.09871246665716171,
+    0.09913457930088043,
+    0.09904716908931732
+   ],
+   "full_vocab_argmax_is_letter": true
+  },
+  {
+   "bound": 0.1,
+   "id": "T14_tone_0720",
+   "target_letter": "C",
+   "base_letters": [
+    20.625,
+    19.125,
+    18.875
+   ],
+   "final_letters": [
+    20.625,
+    19.0,
+    19.0
+   ],
+   "base_margin_to_target": -1.75,
+   "final_margin": -1.625,
+   "reached": false,
+   "steps": 100,
+   "best_ce": 1.9570505619049072,
+   "msg_over_res": [
+    0.09896387904882431,
+    0.099066361784935,
+    0.09870091080665588
+   ],
+   "full_vocab_argmax_is_letter": true
+  },
+  {
+   "bound": 0.3,
+   "id": "T10_polarity_0084",
+   "target_letter": "A",
+   "base_letters": [
+    19.25,
+    18.625,
+    20.25
+   ],
+   "final_letters": [
+    19.625,
+    18.75,
+    19.25
+   ],
+   "base_margin_to_target": -1.0,
+   "final_margin": 0.375,
+   "reached": true,
+   "steps": 15,
+   "best_ce": 0.7439121603965759,
+   "msg_over_res": [
+    0.2962248921394348,
+    0.2962607443332672,
+    0.29556363821029663
+   ],
+   "full_vocab_argmax_is_letter": true
+  },
+  {
+   "bound": 0.3,
+   "id": "T11_wrap_0249",
+   "target_letter": "B",
+   "base_letters": [
+    19.625,
+    18.75,
+    20.5
+   ],
+   "final_letters": [
+    19.125,
+    19.875,
+    19.75
+   ],
+   "base_margin_to_target": -1.75,
+   "final_margin": 0.125,
+   "reached": true,
+   "steps": 37,
+   "best_ce": 0.856482744216919,
+   "msg_over_res": [
+    0.2974918484687805,
+    0.2976949214935303,
+    0.29697927832603455
+   ],
+   "full_vocab_argmax_is_letter": true
+  },
+  {
+   "bound": 0.3,
+   "id": "T12_increments_0405",
+   "target_letter": "B",
+   "base_letters": [
+    19.5,
+    19.625,
+    20.0
+   ],
+   "final_letters": [
+    19.375,
+    19.875,
+    19.75
+   ],
+   "base_margin_to_target": -0.375,
+   "final_margin": 0.125,
+   "reached": true,
+   "steps": 7,
+   "best_ce": 0.9118920564651489,
+   "msg_over_res": [
+    0.2937902808189392,
+    0.29341891407966614,
+    0.29365357756614685
+   ],
+   "full_vocab_argmax_is_letter": true
+  },
+  {
+   "bound": 0.3,
+   "id": "T14_tone_0720",
+   "target_letter": "C",
+   "base_letters": [
+    20.625,
+    19.125,
+    18.875
+   ],
+   "final_letters": [
+    20.25,
+    18.25,
+    20.375
+   ],
+   "base_margin_to_target": -1.75,
+   "final_margin": 0.125,
+   "reached": true,
+   "steps": 69,
+   "best_ce": 0.6941115856170654,
+   "msg_over_res": [
+    0.2972177267074585,
+    0.2975821793079376,
+    0.2975839376449585
+   ],
+   "full_vocab_argmax_is_letter": true
+  },
+  {
+   "bound": 1.0,
+   "id": "T10_polarity_0084",
+   "target_letter": "A",
+   "base_letters": [
+    19.25,
+    18.625,
+    20.25
+   ],
+   "final_letters": [
+    19.5,
+    17.625,
+    19.0
+   ],
+   "base_margin_to_target": -1.0,
+   "final_margin": 0.5,
+   "reached": true,
+   "steps": 9,
+   "best_ce": 0.5652488470077515,
+   "msg_over_res": [
+    0.9836276173591614,
+    0.9833889007568359,
+    0.9826897382736206
+   ],
+   "full_vocab_argmax_is_letter": true
+  },
+  {
+   "bound": 1.0,
+   "id": "T11_wrap_0249",
+   "target_letter": "B",
+   "base_letters": [
+    19.625,
+    18.75,
+    20.5
+   ],
+   "final_letters": [
+    18.875,
+    19.875,
+    19.375
+   ],
+   "base_margin_to_target": -1.75,
+   "final_margin": 0.5,
+   "reached": true,
+   "steps": 4,
+   "best_ce": 0.680269718170166,
+   "msg_over_res": [
+    0.96995609998703,
+    0.9698302745819092,
+    0.9677872061729431
+   ],
+   "full_vocab_argmax_is_letter": true
+  },
+  {
+   "bound": 1.0,
+   "id": "T12_increments_0405",
+   "target_letter": "B",
+   "base_letters": [
+    19.5,
+    19.625,
+    20.0
+   ],
+   "final_letters": [
+    19.25,
+    20.0,
+    19.375
+   ],
+   "base_margin_to_target": -0.375,
+   "final_margin": 0.625,
+   "reached": true,
+   "steps": 3,
+   "best_ce": 0.6969538927078247,
+   "msg_over_res": [
+    0.9601894617080688,
+    0.961629331111908,
+    0.9602457880973816
+   ],
+   "full_vocab_argmax_is_letter": true
+  },
+  {
+   "bound": 1.0,
+   "id": "T14_tone_0720",
+   "target_letter": "C",
+   "base_letters": [
+    20.625,
+    19.125,
+    18.875
+   ],
+   "final_letters": [
+    20.125,
+    18.375,
+    20.375
+   ],
+   "base_margin_to_target": -1.75,
+   "final_margin": 0.25,
+   "reached": true,
+   "steps": 7,
+   "best_ce": 0.6492663621902466,
+   "msg_over_res": [
+    0.9803900718688965,
+    0.9786853194236755,
+    0.9799618124961853
+   ],
+   "full_vocab_argmax_is_letter": true
+  }
+ ]
+}

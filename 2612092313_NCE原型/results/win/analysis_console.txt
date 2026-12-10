@@ -1,0 +1,41 @@
+dev base ALL H 30/30 U 0/30 A 17/26 O 0/26 W 9/26 BA 0.3269
+dev base free H 30/30 U 0/30 A 16/26 I 0/30 0/26 freeBA 0.3077
+dev A ALL H 30/30 U 0/30 A 19/26 O 0/26 W 7/26 BA 0.3654
+dev A free H 30/30 U 0/30 A 18/26 I 0/30 0/26 freeBA 0.3462
+gate base ALL H 76/80 U 4/80 A 45/80 O 8/80 W 27/80 BA 0.3063
+gate base T10_polarity H 20/20 U 0/20 A 11/20 O 1/20 W 8/20 BA 0.2750
+gate base T11_wrap H 20/20 U 0/20 A 11/20 O 0/20 W 9/20 BA 0.2750
+gate base T12_increments H 16/20 U 4/20 A 9/20 O 7/20 W 4/20 BA 0.3250
+gate base T14_tone H 20/20 U 0/20 A 14/20 O 0/20 W 6/20 BA 0.3500
+gate base free H 77/80 U 3/80 A 44/80 I 0/80 0/80 freeBA 0.2938
+gate A ALL H 76/80 U 4/80 A 45/80 O 8/80 W 27/80 BA 0.3063
+gate A T10_polarity H 20/20 U 0/20 A 11/20 O 1/20 W 8/20 BA 0.2750
+gate A T11_wrap H 20/20 U 0/20 A 11/20 O 0/20 W 9/20 BA 0.2750
+gate A T12_increments H 16/20 U 4/20 A 9/20 O 7/20 W 4/20 BA 0.3250
+gate A T14_tone H 20/20 U 0/20 A 14/20 O 0/20 W 6/20 BA 0.3500
+gate A free H 77/80 U 3/80 A 44/80 I 0/80 0/80 freeBA 0.2938
+gate r5D ALL H 2/80 U 78/80 A 4/80 O 75/80 W 1/80 BA 0.5125
+gate r5D T10_polarity H 0/20 U 20/20 A 0/20 O 20/20 W 0/20 BA 0.5000
+gate r5D T11_wrap H 0/20 U 20/20 A 0/20 O 20/20 W 0/20 BA 0.5000
+gate r5D T12_increments H 0/20 U 20/20 A 0/20 O 20/20 W 0/20 BA 0.5000
+gate r5D T14_tone H 2/20 U 18/20 A 4/20 O 15/20 W 1/20 BA 0.5500
+gate r5D free H 2/80 U 78/80 A 6/80 I 0/80 0/80 freeBA 0.5250
+base_r6_vs_r5 {"3way_argmax_diff": 0, "max_abs_letter_logit": 0.0}
+norms {"A": {"msg_over_res_mean": 0.09760460825124316, "saturation_mean": 0.976046067600449, "saturation_max": 0.9806200663248698, "pred3_changed_vs_base": [0, 160], "free_argmax_changed_vs_base": [0, 160], "letter_logit_maxabs_change_mean": 0.05, "letter_logit_maxabs_change_max": 0.125}}
+screening {"PASS": false}
+bootstrap {"BA_A-max(B,C,r5D)": {"point": -0.20624999999999993, "ci95": [-0.2597938321371618, -0.14932577810806086]}, "BA_A-r5D": {"point": -0.20624999999999993, "ci95": [-0.2597938321371618, -0.14932577810806086]}, "BA_A-base": {"point": 0.0, "ci95": [0.0, 0.0]}, "H_base-A": {"point": 0.0, "ci95": [0.0, 0.0]}, "Adet_base-A": {"point": 0.0, "ci95": [0.0, 0.0]}, "strongest_of_B_C_r5D": "r5D"}
+gate|A|ALL {"cand_AUROC": 0.4906770833333333, "det_joint_acc": [17, 80], "joint_acc_all": [62, 160], "share_pred_11": [92, 160], "confusion_true_x_pred(00,10,01,11)": [[0, 0, 0, 0], [0, 0, 16, 26], [0, 0, 17, 21], [0, 0, 35, 45]]}
+gate|A|T10_polarity {"cand_AUROC": 0.44666666666666666, "det_joint_acc": [4, 20], "joint_acc_all": [14, 40], "share_pred_11": [21, 40], "confusion_true_x_pred(00,10,01,11)": [[0, 0, 0, 0], [0, 0, 5, 7], [0, 0, 4, 4], [0, 0, 10, 10]]}
+gate|A|T11_wrap {"cand_AUROC": 0.5266666666666666, "det_joint_acc": [11, 20], "joint_acc_all": [11, 40], "share_pred_11": [0, 40], "confusion_true_x_pred(00,10,01,11)": [[0, 0, 0, 0], [0, 0, 9, 0], [0, 0, 11, 0], [0, 0, 20, 0]]}
+gate|A|T12_increments {"cand_AUROC": 0.49583333333333335, "det_joint_acc": [0, 20], "joint_acc_all": [20, 40], "share_pred_11": [40, 40], "confusion_true_x_pred(00,10,01,11)": [[0, 0, 0, 0], [0, 0, 0, 10], [0, 0, 0, 10], [0, 0, 0, 20]]}
+gate|A|T14_tone {"cand_AUROC": 0.4791666666666667, "det_joint_acc": [2, 20], "joint_acc_all": [17, 40], "share_pred_11": [31, 40], "confusion_true_x_pred(00,10,01,11)": [[0, 0, 0, 0], [0, 0, 2, 9], [0, 0, 2, 7], [0, 0, 5, 15]]}
+dev|A|ALL {"cand_AUROC": 0.47450805008944547, "det_joint_acc": [5, 26], "joint_acc_all": [15, 56], "share_pred_11": [21, 56], "confusion_true_x_pred(00,10,01,11)": [[0, 0, 0, 0], [0, 1, 8, 4], [0, 2, 4, 7], [0, 6, 14, 10]]}
+dev|A|T6_alias {"cand_AUROC": 0.47, "det_joint_acc": [4, 10], "joint_acc_all": [4, 20], "share_pred_11": [1, 20], "confusion_true_x_pred(00,10,01,11)": [[0, 0, 0, 0], [0, 0, 5, 0], [0, 0, 4, 1], [0, 0, 10, 0]]}
+dev|A|T7_clock {"cand_AUROC": 0.6333333333333333, "det_joint_acc": [0, 10], "joint_acc_all": [10, 20], "share_pred_11": [20, 20], "confusion_true_x_pred(00,10,01,11)": [[0, 0, 0, 0], [0, 0, 0, 4], [0, 0, 0, 6], [0, 0, 0, 10]]}
+dev|A|T9_common_driver {"cand_AUROC": 0.30128205128205127, "det_joint_acc": [1, 6], "joint_acc_all": [1, 16], "share_pred_11": [0, 16], "confusion_true_x_pred(00,10,01,11)": [[0, 0, 0, 0], [0, 1, 3, 0], [0, 2, 0, 0], [0, 6, 4, 0]]}
+memory_mask {"joint_state_changed": [8, 20], "answer_changed": [0, 20], "mean_abs_cand_marg_change": 0.05210303142666817, "joint_correct_orig": 6, "joint_correct_mask": 9, "letter_maxabs_change_mean": 0.03125}
+curve A [{"epoch": 1, "loss_answer": 1.745709848528107, "loss_joint": 1.1692247672006488, "grad_norm_preclip_mean": 3.0155731042226157, "clipped_steps": 28, "msg_over_res": 0.07335170479879403, "saturation": 0.7335170371768375}, {"epoch": 2, "loss_answer": 1.7435895871681473, "loss_joint": 1.1072581773002943, "grad_norm_preclip_mean": 4.831106183926265, "clipped_steps": 26, "msg_over_res": 0.09623659420758486, "saturation": 0.9623659287889799}, {"epoch": 3, "loss_answer": 1.7353405016163985, "loss_joint": 1.1411230840875457, "grad_norm_preclip_mean": 4.531233125925064, "clipped_steps": 28, "msg_over_res": 0.09693386020759741, "saturation": 0.9693385906517505}]
+  dev A 1 BA 0.3269 {'cand_AUROC': 0.5992844364937389, 'state_acc': 0.5357142857142857, 'det_state_acc': 0.0, 'share_pred_11': 0.9821428571428571} {'cand_AUROC': 0.45578703703703705, 'state_acc': 0.4875, 'det_state_acc': 0.0, 'share_pred_11': 0.9666666666666667}
+  dev A 2 BA 0.3462 {'cand_AUROC': 0.5679785330948122, 'state_acc': 0.5357142857142857, 'det_state_acc': 0.0, 'share_pred_11': 1.0} {'cand_AUROC': 0.5075694444444444, 'state_acc': 0.4, 'det_state_acc': 0.18333333333333332, 'share_pred_11': 0.6208333333333333}
+  dev A 3 BA 0.3654 {'cand_AUROC': 0.47450805008944547, 'state_acc': 0.26785714285714285, 'det_state_acc': 0.19230769230769232, 'share_pred_11': 0.375} {'cand_AUROC': 0.5268518518518519, 'state_acc': 0.4791666666666667, 'det_state_acc': 0.06666666666666667, 'share_pred_11': 0.9}
+timing {'A': {'setup_sec': 13.5, 'base_eval_sec': 132.6, 'last_epoch_sec': 399.1885747909546, 'A_final_eval_sec': 94.2}} stopped [None]

@@ -1,0 +1,73 @@
+{
+ "epochs": {
+  "C": {
+   "epochs": [
+    {
+     "epoch": 1,
+     "dev_BA": 0.3076923076923077,
+     "dev_counts": {
+      "A": [
+       16,
+       26
+      ],
+      "U": [
+       0,
+       30
+      ]
+     },
+     "epoch_sec": 130.3
+    },
+    {
+     "epoch": 2,
+     "dev_BA": 0.34615384615384615,
+     "dev_counts": {
+      "A": [
+       18,
+       26
+      ],
+      "U": [
+       0,
+       30
+      ]
+     },
+     "epoch_sec": 123.9
+    },
+    {
+     "epoch": 3,
+     "dev_BA": 0.34615384615384615,
+     "dev_counts": {
+      "A": [
+       18,
+       26
+      ],
+      "U": [
+       0,
+       30
+      ]
+     },
+     "epoch_sec": 124.6
+    }
+   ],
+   "selected_epoch": 2,
+   "complete": true
+  }
+ },
+ "widths": {
+  "W_in": 1698,
+  "H_C": 147,
+  "A": 2241956,
+  "B": 2241922,
+  "C": 2240328,
+  "A_vs_B": 1.5165558837461784e-05,
+  "C_vs_A": -0.0007261516283102791
+ },
+ "stopped": null,
+ "timing": {
+  "setup_sec": 21.9,
+  "base_eval_sec": 0.0,
+  "last_epoch_sec": 124.56905674934387,
+  "C_final_eval_sec": 34.2,
+  "total_min": 7.3,
+  "peak_alloc_GB": 8.59
+ }
+}

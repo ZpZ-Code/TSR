@@ -1,0 +1,161 @@
+{
+ "checkpoint_equivalence": {
+  "item": "T9_common_driver_0491",
+  "logits_bitwise_grad_vs_ckpt": true,
+  "logits_bitwise_nograd_vs_ckpt": true,
+  "max_rel_grad_diff": 0.0,
+  "base_grads_all_None": true
+ },
+ "timing_ckpt": [
+  {
+   "id": "T6_alias_0032",
+   "n_tokens": 440,
+   "train_step_sec": 0.393,
+   "eval_sec": 0.295,
+   "peak_GB": 8.18
+  },
+  {
+   "id": "T6_alias_0136",
+   "n_tokens": 712,
+   "train_step_sec": 0.607,
+   "eval_sec": 0.446,
+   "peak_GB": 8.32
+  },
+  {
+   "id": "T7_clock_0233",
+   "n_tokens": 1965,
+   "train_step_sec": 1.645,
+   "eval_sec": 1.124,
+   "peak_GB": 8.9
+  },
+  {
+   "id": "T7_clock_0218",
+   "n_tokens": 2300,
+   "train_step_sec": 1.881,
+   "eval_sec": 1.175,
+   "peak_GB": 9.05
+  },
+  {
+   "id": "T9_common_driver_0494",
+   "n_tokens": 2567,
+   "train_step_sec": 7.119,
+   "eval_sec": 1.456,
+   "peak_GB": 9.19
+  },
+  {
+   "id": "T9_common_driver_0606",
+   "n_tokens": 2777,
+   "train_step_sec": 39.119,
+   "eval_sec": 14.325,
+   "peak_GB": 9.28
+  }
+ ],
+ "estimate_ckpt": {
+  "train_epoch_sec": 1780.0066699321178,
+  "dev_eval_sec": 145.1283675586781,
+  "gate_eval_sec": 21.059131747492067,
+  "per_arm_per_epoch_sec": 1925.1350374907959
+ },
+ "reachability_free_messages": [
+  {
+   "id": "T10_polarity_0001",
+   "target_role": "cand1",
+   "target_letter": "A",
+   "base_letters": [
+    19.125,
+    19.75,
+    20.5
+   ],
+   "final_letters": [
+    19.125,
+    19.625,
+    20.5
+   ],
+   "reached": false,
+   "steps": 40,
+   "msg_norm": [
+    3.602943181991577,
+    3.978980779647827,
+    3.704744815826416
+   ],
+   "res_norm": [
+    36.309329986572266,
+    40.09424591064453,
+    37.3284797668457
+   ],
+   "saturation": [
+    0.992291271686554,
+    0.9924070239067078,
+    0.9924713969230652
+   ],
+   "full_vocab_argmax_letter": true
+  },
+  {
+   "id": "T10_polarity_0084",
+   "target_role": "cannot",
+   "target_letter": "A",
+   "base_letters": [
+    19.25,
+    18.625,
+    20.25
+   ],
+   "final_letters": [
+    19.25,
+    18.625,
+    20.25
+   ],
+   "reached": false,
+   "steps": 40,
+   "msg_norm": [
+    3.565218210220337,
+    4.09453821182251,
+    3.6514296531677246
+   ],
+   "res_norm": [
+    35.913787841796875,
+    41.246009826660156,
+    36.80630111694336
+   ],
+   "saturation": [
+    0.9927157163619995,
+    0.9927114248275757,
+    0.9920664429664612
+   ],
+   "full_vocab_argmax_letter": true
+  },
+  {
+   "id": "T10_polarity_0084",
+   "target_role": "cand1",
+   "target_letter": "B",
+   "base_letters": [
+    19.25,
+    18.625,
+    20.25
+   ],
+   "final_letters": [
+    19.125,
+    18.875,
+    20.25
+   ],
+   "reached": false,
+   "steps": 40,
+   "msg_norm": [
+    3.5633230209350586,
+    4.102840900421143,
+    3.652160882949829
+   ],
+   "res_norm": [
+    35.913787841796875,
+    41.246009826660156,
+    36.80630111694336
+   ],
+   "saturation": [
+    0.9921879172325134,
+    0.9947243332862854,
+    0.9922651052474976
+   ],
+   "full_vocab_argmax_letter": true
+  }
+ ],
+ "peak_GB_overall": 9.28
+}

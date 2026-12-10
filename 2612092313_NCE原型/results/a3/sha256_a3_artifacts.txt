@@ -1,0 +1,19 @@
+ALL_DONE {"setup_sec": 22.1, "base_eval_sec": 0.0, "last_epoch_sec": 78.78785538673401, "B_final_eval_sec": 23.9, "total_min": 9.1, "peak_alloc_GB": 8.59} stopped: None
+A3_START 2026-12-10 07:51:47
+A3_END 2026-12-10 08:01:05
+870de49047ec9463b043ff1dc654b5e19e1b41bee122c23c10ea7386e5d03a21  a3_A/adapter_A_ep1.pt
+a6da75212e84ebe32c66a101060e3ead202f9f5c9e787eaeef2f3334c731aa56  a3_A/adapter_A_ep2.pt
+b0af3a298ad9a6965c58d00d691cf5739998aefe2f441155f01abc8a97387563  a3_A/adapter_A_ep3.pt
+d441610365f8226129d137e0a374e1c83403f30f8d041a49086c3deecbf09421  a3_B/adapter_B_ep1.pt
+7e940dbe0832e6d9039135db5481eed1cdb438b72675493574befadc74343fb8  a3_B/adapter_B_ep2.pt
+a8064deb6b531d26e8e570538fa58ce15a2effe86106eb159ed9c77fdd559041  a3_B/adapter_B_ep3.pt
+6c1a9601dc782facb6c5340c20cf1f4a969c341c914ff103583fa1beb8131446  a3_C/adapter_C_ep1.pt
+506250322e3755abd22e25de83b328707d78c9c7bde39c4e12fb3bfea97befc2  a3_C/adapter_C_ep2.pt
+bd2143bae20c56912792dffc388ae44f869b143e920eb6d0b207313ce1a30d3e  a3_C/adapter_C_ep3.pt
+5e149dc43cdf2e9d7ef77b36213828f8d2465ef9fd1fb1bb639c595ccc0aa1ec  a3_A/predictions.jsonl
+330a32662bd77d764c1e59edd4fc231f8f637fbc95af3f7adfe9f4e4242be349  a3_B/predictions.jsonl
+a88b3be97ef8c04066a8453a63e07b3547a2f06553a45339b82c63614988f512  a3_C/predictions.jsonl
+3a81fad03210f2eb4db468833f43477ace7ad4e7242921c65fc765dba35d2f7b  a3_A/train_log.jsonl
+344179d79db858961102b23c9d1752c3040c904a3dbbecb28f10b9bd75a9a67c  a3_B/train_log.jsonl
+b65ebbc4fe4cc2a943583a4c6a81dfe871cf52de76af854f93d4ae4263f8c926  a3_C/train_log.jsonl
+56af414cd7c99dd6773d12c70d0538a885acfc3afee92bdb1a88b54f517957aa  ../data/e_new_items.jsonl

@@ -1,0 +1,109 @@
+{
+ "epochs": {
+  "A": {
+   "epochs": [
+    {
+     "epoch": 1,
+     "dev_BA": 0.3076923076923077,
+     "dev_counts": {
+      "A": [
+       16,
+       26
+      ],
+      "U": [
+       0,
+       30
+      ]
+     },
+     "epoch_sec": 125.6,
+     "dev_joint": {
+      "cand_AUROC": 0.601520572450805,
+      "state_acc": 0.5357142857142857,
+      "det_state_acc": 0.0,
+      "share_pred_11": 0.9821428571428571
+     },
+     "train_joint_online": {
+      "cand_AUROC": 0.45666666666666667,
+      "state_acc": 0.4875,
+      "det_state_acc": 0.0,
+      "share_pred_11": 0.9666666666666667
+     }
+    },
+    {
+     "epoch": 2,
+     "dev_BA": 0.3269230769230769,
+     "dev_counts": {
+      "A": [
+       17,
+       26
+      ],
+      "U": [
+       0,
+       30
+      ]
+     },
+     "epoch_sec": 124.6,
+     "dev_joint": {
+      "cand_AUROC": 0.5778175313059034,
+      "state_acc": 0.5357142857142857,
+      "det_state_acc": 0.0,
+      "share_pred_11": 1.0
+     },
+     "train_joint_online": {
+      "cand_AUROC": 0.5128472222222222,
+      "state_acc": 0.4166666666666667,
+      "det_state_acc": 0.18333333333333332,
+      "share_pred_11": 0.6416666666666667
+     }
+    },
+    {
+     "epoch": 3,
+     "dev_BA": 0.34615384615384615,
+     "dev_counts": {
+      "A": [
+       18,
+       26
+      ],
+      "U": [
+       0,
+       30
+      ]
+     },
+     "epoch_sec": 119.3,
+     "dev_joint": {
+      "cand_AUROC": 0.45348837209302323,
+      "state_acc": 0.2857142857142857,
+      "det_state_acc": 0.23076923076923078,
+      "share_pred_11": 0.35714285714285715
+     },
+     "train_joint_online": {
+      "cand_AUROC": 0.5240972222222222,
+      "state_acc": 0.4708333333333333,
+      "det_state_acc": 0.075,
+      "share_pred_11": 0.8708333333333333
+     }
+    }
+   ],
+   "selected_epoch": 3,
+   "complete": true
+  }
+ },
+ "widths": {
+  "W_in": 1698,
+  "H_C": 147,
+  "A": 2241956,
+  "B": 2241922,
+  "C": 2240328,
+  "A_vs_B": 1.5165558837461784e-05,
+  "C_vs_A": -0.0007261516283102791
+ },
+ "stopped": null,
+ "timing": {
+  "setup_sec": 22.6,
+  "base_eval_sec": 50.3,
+  "last_epoch_sec": 119.33480405807495,
+  "A_final_eval_sec": 29.2,
+  "total_min": 7.9,
+  "peak_alloc_GB": 8.59
+ }
+}

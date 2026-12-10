@@ -1,0 +1,614 @@
+{
+ "widths": {
+  "W_in": 1698,
+  "H_C": 147,
+  "A": 2241956,
+  "B": 2241922,
+  "C": 2240328,
+  "A_vs_B": 1.5165558837461784e-05,
+  "C_vs_A": -0.0007261516283102791
+ },
+ "bypass_ctx_none_bitwise": {
+  "T9_common_driver_0606": true,
+  "T10_polarity_0001": true,
+  "T10_polarity_0084": true,
+  "text0": true,
+  "text1": true
+ },
+ "capture_only_bitwise": {
+  "T9_common_driver_0606": true,
+  "T10_polarity_0001": true,
+  "T10_polarity_0084": true
+ },
+ "plan": {
+  "T9_common_driver_0606": {
+   "n_tokens": 2777,
+   "pos": [
+    2713,
+    2720,
+    2730
+   ],
+   "perm": [
+    0,
+    1,
+    2
+   ],
+   "n_patches": 46,
+   "n_l16_chunks": 158,
+   "n_q": 164,
+   "tokens_at_pos": [
+    " driver",
+    " Y",
+    " data"
+   ]
+  },
+  "T10_polarity_0001": {
+   "n_tokens": 1252,
+   "pos": [
+    1178,
+    1195,
+    1205
+   ],
+   "perm": [
+    0,
+    1,
+    2
+   ],
+   "n_patches": 19,
+   "n_l16_chunks": 64,
+   "n_q": 115,
+   "tokens_at_pos": [
+    " start",
+    " start",
+    " data"
+   ]
+  },
+  "T10_polarity_0084": {
+   "n_tokens": 1136,
+   "pos": [
+    1072,
+    1089,
+    1055
+   ],
+   "perm": [
+    1,
+    2,
+    0
+   ],
+   "n_patches": 19,
+   "n_l16_chunks": 57,
+   "n_q": 115,
+   "tokens_at_pos": [
+    " start",
+    " start",
+    " data"
+   ]
+  }
+ },
+ "A": {
+  "zero_init_bitwise": {
+   "T9_common_driver_0606": true,
+   "T10_polarity_0001": true,
+   "T10_polarity_0084": true
+  },
+  "text_untouched": {
+   "text0": true,
+   "text1": true
+  },
+  "zero_init_backward": {
+   "fwd_sec": 1.97,
+   "bwd_sec": 3.91,
+   "peak_GB": 11.78,
+   "base_grads_all_None": true,
+   "module_grads_finite": true,
+   "n_params_tensors": 59,
+   "n_nonzero_grad": 55,
+   "nonzero_grad_tensors": [
+    "slots",
+    "mem.null",
+    "mem.inp.0.weight",
+    "mem.inp.0.bias",
+    "mem.inp.2.weight",
+    "mem.inp.2.bias",
+    "mem.pos.weight",
+    "mem.pos.bias",
+    "mem.sid.weight",
+    "mem.enc.layers.0.self_attn.in_proj_weight",
+    "mem.enc.layers.0.self_attn.in_proj_bias",
+    "mem.enc.layers.0.self_attn.out_proj.weight",
+    "mem.enc.layers.0.self_attn.out_proj.bias",
+    "mem.enc.layers.0.linear1.weight",
+    "mem.enc.layers.0.linear1.bias",
+    "mem.enc.layers.0.linear2.weight",
+    "mem.enc.layers.0.linear2.bias",
+    "mem.enc.layers.0.norm1.weight",
+    "mem.enc.layers.0.norm1.bias",
+    "mem.enc.layers.0.norm2.weight",
+    "mem.enc.layers.0.norm2.bias",
+    "mem.enc.layers.1.self_attn.in_proj_weight",
+    "mem.enc.layers.1.self_attn.in_proj_bias",
+    "mem.enc.layers.1.self_attn.out_proj.weight",
+    "mem.enc.layers.1.self_attn.out_proj.bias",
+    "mem.enc.layers.1.linear1.weight",
+    "mem.enc.layers.1.linear1.bias",
+    "mem.enc.layers.1.linear2.weight",
+    "mem.enc.layers.1.linear2.bias",
+    "mem.enc.layers.1.norm1.weight",
+    "mem.enc.layers.1.norm1.bias",
+    "mem.enc.layers.1.norm2.weight",
+    "mem.enc.layers.1.norm2.bias",
+    "pq.weight",
+    "pq.bias",
+    "pc.weight",
+    "pc.bias",
+    "qry.weight",
+    "qry.bias",
+    "attn.in_proj_weight",
+    "attn.in_proj_bias",
+    "attn.out_proj.weight",
+    "attn.out_proj.bias",
+    "score.0.weight",
+    "score.0.bias",
+    "score.2.weight",
+    "score.2.bias",
+    "jnt.0.weight",
+    "jnt.0.bias",
+    "jnt.2.weight",
+    "jnt.2.bias",
+    "mc.2.weight",
+    "mc.2.bias",
+    "mu.2.weight",
+    "mu.2.bias"
+   ]
+  },
+  "nonzero": {
+   "T9_common_driver_0606": {
+    "letters_ref": [
+     20.125,
+     19.875,
+     18.5
+    ],
+    "letters_on": [
+     20.125,
+     19.875,
+     18.5
+    ],
+    "full_vocab_maxabs_change": 0.0625,
+    "last_position_written": false,
+    "final_norm_input_last_pos_change": 0.2874389886856079,
+    "msg_norm": [
+     2.347653388977051,
+     2.4180691242218018,
+     2.617824077606201
+    ],
+    "res_norm": [
+     36.965579986572266,
+     37.88777160644531,
+     36.391841888427734
+    ],
+    "bound_ok": true,
+    "saturation": [
+     0.6350917220115662,
+     0.638218879699707,
+     0.7193436622619629
+    ]
+   },
+   "T10_polarity_0001": {
+    "letters_ref": [
+     19.125,
+     19.75,
+     20.5
+    ],
+    "letters_on": [
+     19.125,
+     19.75,
+     20.5
+    ],
+    "full_vocab_maxabs_change": 0.0625,
+    "last_position_written": false,
+    "final_norm_input_last_pos_change": 0.4225887954235077,
+    "msg_norm": [
+     2.354856252670288,
+     2.616264581680298,
+     2.665691614151001
+    ],
+    "res_norm": [
+     36.309329986572266,
+     40.09424591064453,
+     37.3284797668457
+    ],
+    "bound_ok": true,
+    "saturation": [
+     0.6485540270805359,
+     0.6525286436080933,
+     0.7141174077987671
+    ]
+   },
+   "T10_polarity_0084": {
+    "letters_ref": [
+     19.25,
+     18.625,
+     20.25
+    ],
+    "letters_on": [
+     19.25,
+     18.625,
+     20.25
+    ],
+    "full_vocab_maxabs_change": 0.125,
+    "last_position_written": false,
+    "final_norm_input_last_pos_change": 0.37254902720451355,
+    "msg_norm": [
+     2.341001272201538,
+     2.7027111053466797,
+     2.654747247695923
+    ],
+    "res_norm": [
+     35.913787841796875,
+     41.246009826660156,
+     36.80630111694336
+    ],
+    "bound_ok": true,
+    "saturation": [
+     0.6518390774726868,
+     0.6552661061286926,
+     0.7212752103805542
+    ]
+   }
+  },
+  "text_untouched_nonzero": {
+   "text0": true,
+   "text1": true
+  },
+  "nonzero_backward": {
+   "peak_GB": 11.77,
+   "n_params_tensors": 59,
+   "n_nonzero_grad": 59,
+   "zero_or_none_grad_tensors": [],
+   "all_finite": true,
+   "base_grads_all_None": true
+  }
+ },
+ "B": {
+  "zero_init_bitwise": {
+   "T9_common_driver_0606": true,
+   "T10_polarity_0001": true,
+   "T10_polarity_0084": true
+  },
+  "text_untouched": {
+   "text0": true,
+   "text1": true
+  },
+  "zero_init_backward": {
+   "fwd_sec": 2.08,
+   "bwd_sec": 1.7,
+   "peak_GB": 11.78,
+   "base_grads_all_None": true,
+   "module_grads_finite": true,
+   "n_params_tensors": 57,
+   "n_nonzero_grad": 53,
+   "nonzero_grad_tensors": [
+    "slots",
+    "mem.null",
+    "mem.inp.weight",
+    "mem.inp.bias",
+    "mem.pos.weight",
+    "mem.pos.bias",
+    "mem.sid.weight",
+    "mem.enc.layers.0.self_attn.in_proj_weight",
+    "mem.enc.layers.0.self_attn.in_proj_bias",
+    "mem.enc.layers.0.self_attn.out_proj.weight",
+    "mem.enc.layers.0.self_attn.out_proj.bias",
+    "mem.enc.layers.0.linear1.weight",
+    "mem.enc.layers.0.linear1.bias",
+    "mem.enc.layers.0.linear2.weight",
+    "mem.enc.layers.0.linear2.bias",
+    "mem.enc.layers.0.norm1.weight",
+    "mem.enc.layers.0.norm1.bias",
+    "mem.enc.layers.0.norm2.weight",
+    "mem.enc.layers.0.norm2.bias",
+    "mem.enc.layers.1.self_attn.in_proj_weight",
+    "mem.enc.layers.1.self_attn.in_proj_bias",
+    "mem.enc.layers.1.self_attn.out_proj.weight",
+    "mem.enc.layers.1.self_attn.out_proj.bias",
+    "mem.enc.layers.1.linear1.weight",
+    "mem.enc.layers.1.linear1.bias",
+    "mem.enc.layers.1.linear2.weight",
+    "mem.enc.layers.1.linear2.bias",
+    "mem.enc.layers.1.norm1.weight",
+    "mem.enc.layers.1.norm1.bias",
+    "mem.enc.layers.1.norm2.weight",
+    "mem.enc.layers.1.norm2.bias",
+    "pq.weight",
+    "pq.bias",
+    "pc.weight",
+    "pc.bias",
+    "qry.weight",
+    "qry.bias",
+    "attn.in_proj_weight",
+    "attn.in_proj_bias",
+    "attn.out_proj.weight",
+    "attn.out_proj.bias",
+    "score.0.weight",
+    "score.0.bias",
+    "score.2.weight",
+    "score.2.bias",
+    "jnt.0.weight",
+    "jnt.0.bias",
+    "jnt.2.weight",
+    "jnt.2.bias",
+    "mc.2.weight",
+    "mc.2.bias",
+    "mu.2.weight",
+    "mu.2.bias"
+   ]
+  },
+  "nonzero": {
+   "T9_common_driver_0606": {
+    "letters_ref": [
+     20.125,
+     19.875,
+     18.5
+    ],
+    "letters_on": [
+     20.125,
+     19.875,
+     18.5
+    ],
+    "full_vocab_maxabs_change": 0.0625,
+    "last_position_written": false,
+    "final_norm_input_last_pos_change": 0.31674930453300476,
+    "msg_norm": [
+     2.3432445526123047,
+     2.3928122520446777,
+     2.6045150756835938
+    ],
+    "res_norm": [
+     36.965579986572266,
+     37.88777160644531,
+     36.391841888427734
+    ],
+    "bound_ok": true,
+    "saturation": [
+     0.6338990926742554,
+     0.6315526366233826,
+     0.7156864404678345
+    ]
+   },
+   "T10_polarity_0001": {
+    "letters_ref": [
+     19.125,
+     19.75,
+     20.5
+    ],
+    "letters_on": [
+     19.125,
+     19.75,
+     20.5
+    ],
+    "full_vocab_maxabs_change": 0.078125,
+    "last_position_written": false,
+    "final_norm_input_last_pos_change": 0.3614954352378845,
+    "msg_norm": [
+     2.4326815605163574,
+     2.6649699211120605,
+     2.875338077545166
+    ],
+    "res_norm": [
+     36.309329986572266,
+     40.09424591064453,
+     37.3284797668457
+    ],
+    "bound_ok": true,
+    "saturation": [
+     0.6699880361557007,
+     0.6646763682365417,
+     0.7702800035476685
+    ]
+   },
+   "T10_polarity_0084": {
+    "letters_ref": [
+     19.25,
+     18.625,
+     20.25
+    ],
+    "letters_on": [
+     19.25,
+     18.75,
+     20.25
+    ],
+    "full_vocab_maxabs_change": 0.125,
+    "last_position_written": false,
+    "final_norm_input_last_pos_change": 0.35709208250045776,
+    "msg_norm": [
+     2.397996664047241,
+     2.743407964706421,
+     2.8463094234466553
+    ],
+    "res_norm": [
+     35.913787841796875,
+     41.246009826660156,
+     36.80630111694336
+    ],
+    "bound_ok": true,
+    "saturation": [
+     0.6677091717720032,
+     0.6651329398155212,
+     0.7733212113380432
+    ]
+   }
+  },
+  "text_untouched_nonzero": {
+   "text0": true,
+   "text1": true
+  },
+  "nonzero_backward": {
+   "peak_GB": 11.78,
+   "n_params_tensors": 57,
+   "n_nonzero_grad": 57,
+   "zero_or_none_grad_tensors": [],
+   "all_finite": true,
+   "base_grads_all_None": true
+  }
+ },
+ "C": {
+  "zero_init_bitwise": {
+   "T9_common_driver_0606": true,
+   "T10_polarity_0001": true,
+   "T10_polarity_0084": true
+  },
+  "text_untouched": {
+   "text0": true,
+   "text1": true
+  },
+  "zero_init_backward": {
+   "fwd_sec": 2.03,
+   "bwd_sec": 1.59,
+   "peak_GB": 11.78,
+   "base_grads_all_None": true,
+   "module_grads_finite": true,
+   "n_params_tensors": 51,
+   "n_nonzero_grad": 4,
+   "nonzero_grad_tensors": [
+    "mc.2.weight",
+    "mc.2.bias",
+    "mu.2.weight",
+    "mu.2.bias"
+   ]
+  },
+  "nonzero": {
+   "T9_common_driver_0606": {
+    "letters_ref": [
+     20.125,
+     19.875,
+     18.5
+    ],
+    "letters_on": [
+     20.125,
+     19.875,
+     18.5
+    ],
+    "full_vocab_maxabs_change": 0.0625,
+    "last_position_written": false,
+    "final_norm_input_last_pos_change": 0.3112088441848755,
+    "msg_norm": [
+     2.381265878677368,
+     2.4391658306121826,
+     2.7544915676116943
+    ],
+    "res_norm": [
+     36.965579986572266,
+     37.88777160644531,
+     36.391841888427734
+    ],
+    "bound_ok": true,
+    "saturation": [
+     0.6441846489906311,
+     0.6437870860099792,
+     0.7568981051445007
+    ]
+   },
+   "T10_polarity_0001": {
+    "letters_ref": [
+     19.125,
+     19.75,
+     20.5
+    ],
+    "letters_on": [
+     19.125,
+     19.75,
+     20.5
+    ],
+    "full_vocab_maxabs_change": 0.078125,
+    "last_position_written": false,
+    "final_norm_input_last_pos_change": 0.4669840335845947,
+    "msg_norm": [
+     2.396482229232788,
+     2.6618123054504395,
+     2.807677745819092
+    ],
+    "res_norm": [
+     36.309329986572266,
+     40.09424591064453,
+     37.3284797668457
+    ],
+    "bound_ok": true,
+    "saturation": [
+     0.6600183248519897,
+     0.6638888120651245,
+     0.7521543502807617
+    ]
+   },
+   "T10_polarity_0084": {
+    "letters_ref": [
+     19.25,
+     18.625,
+     20.25
+    ],
+    "letters_on": [
+     19.25,
+     18.75,
+     20.25
+    ],
+    "full_vocab_maxabs_change": 0.125,
+    "last_position_written": false,
+    "final_norm_input_last_pos_change": 0.34537583589553833,
+    "msg_norm": [
+     2.3940579891204834,
+     2.7732131481170654,
+     2.767359495162964
+    ],
+    "res_norm": [
+     35.913787841796875,
+     41.246009826660156,
+     36.80630111694336
+    ],
+    "bound_ok": true,
+    "saturation": [
+     0.6666125059127808,
+     0.6723591089248657,
+     0.7518711090087891
+    ]
+   }
+  },
+  "text_untouched_nonzero": {
+   "text0": true,
+   "text1": true
+  },
+  "nonzero_backward": {
+   "peak_GB": 11.77,
+   "n_params_tensors": 51,
+   "n_nonzero_grad": 51,
+   "zero_or_none_grad_tensors": [],
+   "all_finite": true,
+   "base_grads_all_None": true
+  }
+ },
+ "timing": [
+  {
+   "id": "T6_alias_0032",
+   "n_tokens": 440,
+   "train_step_sec": 0.333,
+   "eval_sec": 0.272
+  },
+  {
+   "id": "T9_common_driver_0491",
+   "n_tokens": 1965,
+   "train_step_sec": 1.525,
+   "eval_sec": 1.129
+  },
+  {
+   "id": "T9_common_driver_0606",
+   "n_tokens": 2777,
+   "train_step_sec": 25.481,
+   "eval_sec": 5.194
+  }
+ ],
+ "estimate": {
+  "train_epoch_sec": 2075.8790763728307,
+  "dev_eval_sec": 111.48206571591824,
+  "gate_eval_sec": 77.57738139862767,
+  "per_arm_per_epoch_sec": 2187.361142088749
+ },
+ "peak_GB_overall": 11.79
+}
