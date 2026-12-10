@@ -1,0 +1,46 @@
+{
+ "route_matrix": {
+  "singular_values": [
+   1.624650160943033,
+   1.547201379701942,
+   4.740293121536188e-16
+  ],
+  "finite": true,
+  "DDp_minus_C3_maxabs": 5.551115123125783e-16,
+  "Dp_finite": true
+ },
+ "perm6_max_abs_Ddelta_over_R_minus_C3r": 9.5367431640625e-07,
+ "perm6_max_abs_identity_error": 5.125999450683594e-06,
+ "swap": {
+  "p10_vs_p01": 0.0,
+  "p00_p11": 5.551115123125783e-17,
+  "role_messages_swapped": 8.881784197001252e-16,
+  "letter_r_unchanged": 8.881784197001252e-16,
+  "delta_unchanged": 5.551115123125783e-17
+ },
+ "cannot_move_increment_follows_maxabs": 0.0,
+ "synthetic_reachability_r=10": {
+  "cand1": [
+   24,
+   24
+  ],
+  "cand2": [
+   24,
+   24
+  ],
+  "cannot": [
+   24,
+   24
+  ]
+ },
+ "zero_init_delta_maxabs": 0.0,
+ "params": {
+  "A": 1218052,
+  "B": 1218052,
+  "C": 1217798,
+  "H_C": 257,
+  "C_rel_diff": -0.00020852968510375584,
+  "D": 1
+ },
+ "PASS": true
+}

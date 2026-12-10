@@ -1,0 +1,153 @@
+{
+ "route_matrix": {
+  "singular_values": [
+   1.624650160943033,
+   1.547201379701942,
+   4.740293121536188e-16
+  ],
+  "finite": true,
+  "DDp_minus_C3_maxabs": 5.551115123125783e-16,
+  "Dp_finite": true
+ },
+ "items": [
+  "T10_polarity_0001",
+  "T10_polarity_0084"
+ ],
+ "off_ctx_none_bitwise": {
+  "T10_polarity_0001": true,
+  "T10_polarity_0084": true,
+  "text0": true,
+  "text1": true
+ },
+ "capture_only_bitwise": {
+  "T10_polarity_0001": true,
+  "T10_polarity_0084": true
+ },
+ "zero_init_bitwise": {
+  "T10_polarity_0001": true,
+  "T10_polarity_0084": true,
+  "text0": true,
+  "text1": true
+ },
+ "nonzero": {
+  "T10_polarity_0001": {
+   "full_vocab_maxabs_change": 0.375,
+   "delta_norm": 0.39424824714660645,
+   "h_norm": 73.87255859375,
+   "r_letter": [
+    0.060287654399871826,
+    0.10935133695602417,
+    0.6166625022888184
+   ],
+   "perm": [
+    0,
+    1,
+    2
+   ],
+   "letters_ref": [
+    19.125,
+    19.75,
+    20.5
+   ],
+   "letters_real": [
+    19.0,
+    19.5,
+    20.875
+   ],
+   "letters_cached": [
+    18.960681915283203,
+    19.544958114624023,
+    20.812896728515625
+   ],
+   "cached_vs_real_maxabs": 0.062103271484375,
+   "same_argmax": true
+  },
+  "T10_polarity_0084": {
+   "full_vocab_maxabs_change": 0.5,
+   "delta_norm": 0.5657601952552795,
+   "h_norm": 73.10124969482422,
+   "r_letter": [
+    0.8364433646202087,
+    0.04840409755706787,
+    0.09625011682510376
+   ],
+   "perm": [
+    1,
+    2,
+    0
+   ],
+   "letters_ref": [
+    19.25,
+    18.625,
+    20.25
+   ],
+   "letters_real": [
+    19.75,
+    18.375,
+    20.0
+   ],
+   "letters_cached": [
+    19.763574600219727,
+    18.382034301757812,
+    20.067081451416016
+   ],
+   "cached_vs_real_maxabs": 0.06708145141601562,
+   "same_argmax": true
+  }
+ },
+ "nonzero_text_bitwise": {
+  "text0": true,
+  "text1": true
+ },
+ "synthetic_reachability_real_bf16": {
+  "cand1|T10_polarity_0001": {
+   "target_letter": "A",
+   "real_argmax_letter": "A",
+   "full_vocab_argmax_is_target": true,
+   "delta_norm": 7.452371120452881
+  },
+  "cand1|T10_polarity_0084": {
+   "target_letter": "B",
+   "real_argmax_letter": "B",
+   "full_vocab_argmax_is_target": true,
+   "delta_norm": 7.623080730438232
+  },
+  "cand2|T10_polarity_0001": {
+   "target_letter": "B",
+   "real_argmax_letter": "B",
+   "full_vocab_argmax_is_target": true,
+   "delta_norm": 7.7035136222839355
+  },
+  "cand2|T10_polarity_0084": {
+   "target_letter": "C",
+   "real_argmax_letter": "C",
+   "full_vocab_argmax_is_target": true,
+   "delta_norm": 7.334078788757324
+  },
+  "cannot|T10_polarity_0001": {
+   "target_letter": "C",
+   "real_argmax_letter": "C",
+   "full_vocab_argmax_is_target": true,
+   "delta_norm": 7.411462306976318
+  },
+  "cannot|T10_polarity_0084": {
+   "target_letter": "A",
+   "real_argmax_letter": "A",
+   "full_vocab_argmax_is_target": true,
+   "delta_norm": 7.374561309814453
+  }
+ },
+ "removed_bitwise": {
+  "T10_polarity_0001": true,
+  "T10_polarity_0084": true
+ },
+ "PASS": {
+  "off/ctx-none/removed bitwise": true,
+  "capture-only bitwise": true,
+  "zero-init bitwise": true,
+  "text untouched with non-zero module": true,
+  "non-zero changes logits": true,
+  "cached vs real <= 0.25 same argmax": true,
+  "synthetic routing reaches mapped letter (real bf16)": true
+ }
+}

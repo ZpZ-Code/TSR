@@ -1,0 +1,11 @@
+{
+ "base_vs_round4_real": {
+  "max_abs": 0.0,
+  "n_exact": 160,
+  "same_free_argmax": 160,
+  "n": 160
+ },
+ "n_forwards": 1000,
+ "wall_sec": 517.5,
+ "peak_mem_GB": 8.27
+}

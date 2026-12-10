@@ -1,0 +1,77 @@
+real base ALL H 76/80 U 4/80 A 45/80 O 8/80 W 27/80 BA 0.3063
+real base T10_polarity H 20/20 U 0/20 A 11/20 O 1/20 W 8/20 BA 0.2750
+real base T11_wrap H 20/20 U 0/20 A 11/20 O 0/20 W 9/20 BA 0.2750
+real base T12_increments H 16/20 U 4/20 A 9/20 O 7/20 W 4/20 BA 0.3250
+real base T14_tone H 20/20 U 0/20 A 14/20 O 0/20 W 6/20 BA 0.3500
+real base free I 0/80 0/80 freeBA 0.2938 macro 0.3063
+real A ALL H 13/80 U 67/80 A 16/80 O 52/80 W 12/80 BA 0.5188
+real A T10_polarity H 0/20 U 20/20 A 11/20 O 0/20 W 9/20 BA 0.7750
+real A T11_wrap H 6/20 U 14/20 A 3/20 O 15/20 W 2/20 BA 0.4250
+real A T12_increments H 1/20 U 19/20 A 0/20 O 20/20 W 0/20 BA 0.4750
+real A T14_tone H 6/20 U 14/20 A 2/20 O 17/20 W 1/20 BA 0.4000
+real A free I 0/80 0/80 freeBA 0.5250 macro 0.5187
+real B ALL H 4/80 U 76/80 A 9/80 O 70/80 W 1/80 BA 0.5312
+real B T10_polarity H 1/20 U 19/20 A 5/20 O 14/20 W 1/20 BA 0.6000
+real B T11_wrap H 0/20 U 20/20 A 0/20 O 20/20 W 0/20 BA 0.5000
+real B T12_increments H 1/20 U 19/20 A 1/20 O 19/20 W 0/20 BA 0.5000
+real B T14_tone H 2/20 U 18/20 A 3/20 O 17/20 W 0/20 BA 0.5250
+real B free I 0/80 0/80 freeBA 0.5375 macro 0.5312
+real C ALL H 3/80 U 77/80 A 11/80 O 59/80 W 10/80 BA 0.5500
+real C T10_polarity H 0/20 U 20/20 A 10/20 O 2/20 W 8/20 BA 0.7500
+real C T11_wrap H 1/20 U 19/20 A 0/20 O 20/20 W 0/20 BA 0.4750
+real C T12_increments H 0/20 U 20/20 A 0/20 O 20/20 W 0/20 BA 0.5000
+real C T14_tone H 2/20 U 18/20 A 1/20 O 17/20 W 2/20 BA 0.4750
+real C free I 0/80 0/80 freeBA 0.5375 macro 0.5500
+real D ALL H 2/80 U 78/80 A 4/80 O 75/80 W 1/80 BA 0.5125
+real D T10_polarity H 0/20 U 20/20 A 0/20 O 20/20 W 0/20 BA 0.5000
+real D T11_wrap H 0/20 U 20/20 A 0/20 O 20/20 W 0/20 BA 0.5000
+real D T12_increments H 0/20 U 20/20 A 0/20 O 20/20 W 0/20 BA 0.5000
+real D T14_tone H 2/20 U 18/20 A 4/20 O 15/20 W 1/20 BA 0.5500
+real D free I 0/80 0/80 freeBA 0.5250 macro 0.5125
+cached base ALL H 77/80 U 3/80 A 45/80 O 7/80 W 28/80 BA 0.3000
+cached base T10_polarity H 20/20 U 0/20 A 10/20 O 2/20 W 8/20 BA 0.2500
+cached base T11_wrap H 20/20 U 0/20 A 11/20 O 0/20 W 9/20 BA 0.2750
+cached base T12_increments H 17/20 U 3/20 A 10/20 O 5/20 W 5/20 BA 0.3250
+cached base T14_tone H 20/20 U 0/20 A 14/20 O 0/20 W 6/20 BA 0.3500
+cached base free I 0/80 0/80 freeBA 0.3000 macro 0.3000
+cached A ALL H 10/80 U 70/80 A 16/80 O 52/80 W 12/80 BA 0.5375
+cached A T10_polarity H 0/20 U 20/20 A 11/20 O 0/20 W 9/20 BA 0.7750
+cached A T11_wrap H 6/20 U 14/20 A 3/20 O 15/20 W 2/20 BA 0.4250
+cached A T12_increments H 1/20 U 19/20 A 0/20 O 20/20 W 0/20 BA 0.4750
+cached A T14_tone H 3/20 U 17/20 A 2/20 O 17/20 W 1/20 BA 0.4750
+cached A free I 0/80 0/80 freeBA 0.5375 macro 0.5375
+cached B ALL H 4/80 U 76/80 A 9/80 O 70/80 W 1/80 BA 0.5312
+cached B T10_polarity H 1/20 U 19/20 A 5/20 O 14/20 W 1/20 BA 0.6000
+cached B T11_wrap H 0/20 U 20/20 A 0/20 O 20/20 W 0/20 BA 0.5000
+cached B T12_increments H 1/20 U 19/20 A 1/20 O 19/20 W 0/20 BA 0.5000
+cached B T14_tone H 2/20 U 18/20 A 3/20 O 17/20 W 0/20 BA 0.5250
+cached B free I 0/80 0/80 freeBA 0.5312 macro 0.5312
+cached C ALL H 4/80 U 76/80 A 11/80 O 59/80 W 10/80 BA 0.5437
+cached C T10_polarity H 0/20 U 20/20 A 10/20 O 2/20 W 8/20 BA 0.7500
+cached C T11_wrap H 0/20 U 20/20 A 0/20 O 20/20 W 0/20 BA 0.5000
+cached C T12_increments H 0/20 U 20/20 A 0/20 O 20/20 W 0/20 BA 0.5000
+cached C T14_tone H 4/20 U 16/20 A 1/20 O 17/20 W 2/20 BA 0.4250
+cached C free I 0/80 0/80 freeBA 0.5437 macro 0.5437
+cached D ALL H 2/80 U 78/80 A 5/80 O 74/80 W 1/80 BA 0.5188
+cached D T10_polarity H 0/20 U 20/20 A 0/20 O 20/20 W 0/20 BA 0.5000
+cached D T11_wrap H 0/20 U 20/20 A 0/20 O 20/20 W 0/20 BA 0.5000
+cached D T12_increments H 0/20 U 20/20 A 0/20 O 20/20 W 0/20 BA 0.5000
+cached D T14_tone H 2/20 U 18/20 A 5/20 O 14/20 W 1/20 BA 0.5750
+cached D free I 0/80 0/80 freeBA 0.5188 macro 0.5188
+real_vs_cached {"base": {"3way_argmax_diff": [5, 160], "free_argmax_diff": [2, 160], "max_abs_letter_logit": 0.06955528259277344}, "A": {"3way_argmax_diff": [5, 160], "free_argmax_diff": [4, 160], "max_abs_letter_logit": 0.07788467407226562}, "B": {"3way_argmax_diff": [0, 160], "free_argmax_diff": [1, 160], "max_abs_letter_logit": 0.07770919799804688}, "C": {"3way_argmax_diff": [3, 160], "free_argmax_diff": [2, 160], "max_abs_letter_logit": 0.0723876953125}, "D": {"3way_argmax_diff": [1, 160], "free_argmax_diff": [4, 160], "max_abs_letter_logit": 0.0767669677734375}}
+norms {"base": {"delta_norm_mean": 0.0, "delta_norm_max": 0.0, "h_norm_mean": 70.69004237651825, "ratio_mean": 0.0, "free_argmax_changed_vs_base": [0, 160], "free_invalid": [0, 160]}, "A": {"delta_norm_mean": 1.845399803109467, "delta_norm_max": 4.256443977355957, "h_norm_mean": 70.69004237651825, "ratio_mean": 0.02617320444494995, "free_argmax_changed_vs_base": [113, 160], "free_invalid": [0, 160]}, "B": {"delta_norm_mean": 2.165632076468319, "delta_norm_max": 3.433823823928833, "h_norm_mean": 70.69004237651825, "ratio_mean": 0.030635111361691485, "free_argmax_changed_vs_base": [136, 160], "free_invalid": [0, 160]}, "C": {"delta_norm_mean": 1.6227558252983727, "delta_norm_max": 2.9945297241210938, "h_norm_mean": 70.69004237651825, "ratio_mean": 0.023006537143456948, "free_argmax_changed_vs_base": [126, 160], "free_invalid": [0, 160]}, "D": {"delta_norm_mean": 1.9031110510230065, "delta_norm_max": 1.996569037437439, "h_norm_mean": 70.69004237651825, "ratio_mean": 0.02692528570625808, "free_argmax_changed_vs_base": [139, 160], "free_invalid": [0, 160]}}
+screening {"BA_A-max(B,C,D)>=0.05": false, "H_base-H_A>=0.10": true, "Adet_loss<=0.02": false, "PASS": false}
+bootstrap_real {"BA_A-stronger": {"point": -0.03125, "ci95": [-0.07676776756672024, 0.012698279161223083]}, "BA_A-B": {"point": -0.012499999999999956, "ci95": [-0.06968253764349444, 0.04629458178044066]}, "BA_A-C": {"point": -0.03125, "ci95": [-0.07676776756672024, 0.012698279161223083]}, "BA_A-D": {"point": 0.006250000000000089, "ci95": [-0.05209034908020721, 0.06766213968957867]}, "BA_A-base": {"point": 0.21250000000000002, "ci95": [0.1528820597527789, 0.27791716867469884]}, "BA_C-base": {"point": 0.24375000000000002, "ci95": [0.18749252392344498, 0.2996636365191083]}, "BA_D-base": {"point": 0.20624999999999993, "ci95": [0.14932577810806086, 0.25979383213716173]}, "H_base-A": {"point": 0.7875, "ci95": [0.7045454545454545, 0.875]}, "Adet_base-A": {"point": 0.3625, "ci95": [0.26085467540202506, 0.45679894179894176]}, "stronger_of_BCD": "C"}
+candidate_clue {"AUROC>=0.65": false, "det_joint_acc>=0.40": false}
+by_cannot_letter {"base|A": {"U": [0, 31], "H": [31, 31], "centred_shift_ABC": [0.0, 0.0, 0.0], "n": 59}, "base|B": {"U": [2, 25], "H": [23, 25], "centred_shift_ABC": [0.0, 0.0, 0.0], "n": 59}, "base|C": {"U": [2, 24], "H": [22, 24], "centred_shift_ABC": [0.0, 0.0, 0.0], "n": 42}, "A|A": {"U": [28, 31], "H": [3, 31], "centred_shift_ABC": [1.7252824858757059, -0.859463276836158, -0.8658192090395478], "n": 59}, "A|B": {"U": [19, 25], "H": [6, 25], "centred_shift_ABC": [-0.6751412429378529, 1.3481638418079092, -0.6730225988700563], "n": 59}, "A|C": {"U": [20, 24], "H": [4, 24], "centred_shift_ABC": [-0.828373015873016, -0.8521825396825398, 1.6805555555555558], "n": 42}, "B|A": {"U": [30, 31], "H": [1, 31], "centred_shift_ABC": [1.9978813559322026, -0.9999999999999997, -0.9978813559322032], "n": 59}, "B|B": {"U": [24, 25], "H": [1, 25], "centred_shift_ABC": [-0.9618644067796607, 1.9173728813559314, -0.9555084745762709], "n": 59}, "B|C": {"U": [22, 24], "H": [2, 24], "centred_shift_ABC": [-1.0496031746031744, -1.0734126984126984, 2.1230158730158726], "n": 42}, "C|A": {"U": [31, 31], "H": [0, 31], "centred_shift_ABC": [1.5112994350282487, -0.7662429378531074, -0.7450564971751413], "n": 59}, "C|B": {"U": [24, 25], "H": [1, 25], "centred_shift_ABC": [-0.6864406779661015, 1.372881355932203, -0.6864406779661015], "n": 59}, "C|C": {"U": [22, 24], "H": [2, 24], "centred_shift_ABC": [-0.7976190476190477, -0.7946428571428571, 1.5922619047619047], "n": 42}, "D|A": {"U": [31, 31], "H": [0, 31], "centred_shift_ABC": [1.762005649717514, -0.8799435028248587, -0.8820621468926553], "n": 59}, "D|B": {"U": [24, 25], "H": [1, 25], "centred_shift_ABC": [-0.8749999999999997, 1.7521186440677958, -0.8771186440677963], "n": 59}, "D|C": {"U": [23, 24], "H": [1, 24], "centred_shift_ABC": [-0.8670634920634922, -0.8878968253968255, 1.7549603174603177], "n": 42}}
+rotations {"ids": ["T10_polarity_0017", "T10_polarity_0067", "T10_polarity_0093", "T10_polarity_0119", "T10_polarity_0158", "T11_wrap_0178", "T11_wrap_0238", "T11_wrap_0283", "T11_wrap_0292", "T11_wrap_0313", "T12_increments_0364", "T12_increments_0386", "T12_increments_0395", "T12_increments_0399", "T12_increments_0440", "T14_tone_0674", "T14_tone_0708", "T14_tone_0710", "T14_tone_0720", "T14_tone_0762"], "base": {"all3_semantic_agree": [17, 20], "correct_per_order": {"orig": [6, 20], "rot1": [7, 20], "rot2": [8, 20]}, "items_with_correctness_flip": [2, 20], "cannot_position_counts": {"orig|B": 7, "rot1|C": 7, "rot2|A": 7, "orig|A": 6, "rot1|B": 6, "rot2|C": 6, "orig|C": 7, "rot1|A": 7, "rot2|B": 7}}, "A": {"all3_semantic_agree": [18, 20], "correct_per_order": {"orig": [10, 20], "rot1": [10, 20], "rot2": [11, 20]}, "items_with_correctness_flip": [2, 20], "cannot_position_counts": {"orig|B": 7, "rot1|C": 7, "rot2|A": 7, "orig|A": 6, "rot1|B": 6, "rot2|C": 6, "orig|C": 7, "rot1|A": 7, "rot2|B": 7}, "role_msg_range_cannot_mean": 0.0, "role_msg_range_cand_mean": 0.0, "role_msg_abs_mean": 1.3470990077281992, "cannot_letter_centred_shift_mean": 1.5354166666666667, "cannot_letter_centred_shift_within_item_range_mean": 0.06250000000000003}, "B": {"all3_semantic_agree": [18, 20], "correct_per_order": {"orig": [10, 20], "rot1": [9, 20], "rot2": [8, 20]}, "items_with_correctness_flip": [2, 20], "cannot_position_counts": {"orig|B": 7, "rot1|C": 7, "rot2|A": 7, "orig|A": 6, "rot1|B": 6, "rot2|C": 6, "orig|C": 7, "rot1|A": 7, "rot2|B": 7}, "role_msg_range_cannot_mean": 0.0, "role_msg_range_cand_mean": 0.0, "role_msg_abs_mean": 1.2673332124948502, "cannot_letter_centred_shift_mean": 1.8868055555555554, "cannot_letter_centred_shift_within_item_range_mean": 0.058333333333333307}, "C": {"all3_semantic_agree": [20, 20], "correct_per_order": {"orig": [10, 20], "rot1": [10, 20], "rot2": [10, 20]}, "items_with_correctness_flip": [0, 20], "cannot_position_counts": {"orig|B": 7, "rot1|C": 7, "rot2|A": 7, "orig|A": 6, "rot1|B": 6, "rot2|C": 6, "orig|C": 7, "rot1|A": 7, "rot2|B": 7}, "role_msg_range_cannot_mean": 0.0, "role_msg_range_cand_mean": 0.0, "role_msg_abs_mean": 0.9646173623700937, "cannot_letter_centred_shift_mean": 1.5125, "cannot_letter_centred_shift_within_item_range_mean": 0.05625}, "D": {"all3_semantic_agree": [19, 20], "correct_per_order": {"orig": [10, 20], "rot1": [9, 20], "rot2": [9, 20]}, "items_with_correctness_flip": [1, 20], "cannot_position_counts": {"orig|B": 7, "ro
+A|ALL {'cand_AUROC': 0.5953125, 'det_joint_acc': [22, 80], 'share_pred_11': [92, 160], 'confusion_true(00,10,01,11)_x_pred(00,10,01,11)': [[0, 0, 0, 0], [0, 14, 9, 19], [0, 10, 8, 20], [0, 11, 16, 53]]}
+A|T10_polarity {'cand_AUROC': 0.835, 'det_joint_acc': [11, 20], 'share_pred_11': [19, 40], 'confusion_true(00,10,01,11)_x_pred(00,10,01,11)': [[0, 0, 0, 0], [0, 6, 6, 0], [0, 3, 5, 0], [0, 0, 1, 19]]}
+A|T11_wrap {'cand_AUROC': 0.5016666666666667, 'det_joint_acc': [8, 20], 'share_pred_11': [18, 40], 'confusion_true(00,10,01,11)_x_pred(00,10,01,11)': [[0, 0, 0, 0], [0, 6, 0, 3], [0, 3, 2, 6], [0, 6, 5, 9]]}
+A|T12_increments {'cand_AUROC': 0.47833333333333333, 'det_joint_acc': [0, 20], 'share_pred_11': [29, 40], 'confusion_true(00,10,01,11)_x_pred(00,10,01,11)': [[0, 0, 0, 0], [0, 0, 3, 7], [0, 2, 0, 8], [0, 2, 4, 14]]}
+A|T14_tone {'cand_AUROC': 0.46, 'det_joint_acc': [3, 20], 'share_pred_11': [26, 40], 'confusion_true(00,10,01,11)_x_pred(00,10,01,11)': [[0, 0, 0, 0], [0, 2, 0, 9], [0, 2, 1, 6], [0, 3, 6, 11]]}
+B|ALL {'cand_AUROC': 0.4794791666666667, 'det_joint_acc': [6, 80], 'share_pred_11': [144, 160], 'confusion_true(00,10,01,11)_x_pred(00,10,01,11)': [[0, 0, 0, 0], [0, 2, 1, 39], [0, 0, 4, 34], [0, 2, 7, 71]]}
+B|T10_polarity {'cand_AUROC': 0.36083333333333334, 'det_joint_acc': [0, 20], 'share_pred_11': [40, 40], 'confusion_true(00,10,01,11)_x_pred(00,10,01,11)': [[0, 0, 0, 0], [0, 0, 0, 12], [0, 0, 0, 8], [0, 0, 0, 20]]}
+B|T11_wrap {'cand_AUROC': 0.46166666666666667, 'det_joint_acc': [0, 20], 'share_pred_11': [40, 40], 'confusion_true(00,10,01,11)_x_pred(00,10,01,11)': [[0, 0, 0, 0], [0, 0, 0, 9], [0, 0, 0, 11], [0, 0, 0, 20]]}
+B|T12_increments {'cand_AUROC': 0.5675, 'det_joint_acc': [0, 20], 'share_pred_11': [40, 40], 'confusion_true(00,10,01,11)_x_pred(00,10,01,11)': [[0, 0, 0, 0], [0, 0, 0, 10], [0, 0, 0, 10], [0, 0, 0, 20]]}
+B|T14_tone {'cand_AUROC': 0.56, 'det_joint_acc': [6, 20], 'share_pred_11': [24, 40], 'confusion_true(00,10,01,11)_x_pred(00,10,01,11)': [[0, 0, 0, 0], [0, 2, 1, 8], [0, 0, 4, 5], [0, 2, 7, 11]]}

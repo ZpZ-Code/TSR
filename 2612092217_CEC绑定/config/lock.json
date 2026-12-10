@@ -1,0 +1,47 @@
+{
+ "task": "2612092217_CEC绑定 — TSR round 5: fix the CEC semantic-to-letter binding (v0.2) and test structured compatibility learning",
+ "locked_before_any_round5_training": true,
+ "seed": 42,
+ "reused_assets (sha256 checked by code; Windows /home/TSR/diag/2612092127/out/cache)": {
+  "cache_train.pt": "e9686c0eb2652d66d23ca174278b3cb216921239bc1be2d1f1cde853892e8688",
+  "cache_dev.pt": "a00b94eacb42c34085410c1b78c74eb13521529748aed913b70df42273cc93e3",
+  "cache_gate.pt": "34f589d70dfa5fac72f267e3152a1d9d651776f10c3e8d2f42797779d282dad7",
+  "head.pt": "de5719e8102e12c9f5e99fd8390e99836956fdd8fb6089d9a3a8761b8a1f3bc6",
+  "items_r4.jsonl": "0df71b833e68d160d2d59d1b472311e05a80ef2a73e09a1a2db552684574fd5b",
+  "intervention_ids.json": "2e1e2520a3e05e67bed25dc682c9882a74de418afc25a214e1443570c88fa5ef",
+  "cec.py (round 4, frozen; Memory / pooling / Injector base reused)": "b19bec55025fc9365c805f83249a66f1dfa2934c87dd1f51cdd2ce042a394d4c"
+ },
+ "data": "train 240 / dev 56 / GATE 160 exactly as round 4; no new items; no e4 / real; no layer sweep",
+ "base": "TimeOmni-1-4B bf16 frozen on the Windows RTX 3060; prompt = round-4 base prompt + 'Answer:'; letters ' A'=357 ' B'=417 ' C'=351",
+ "visible_mapping (model input)": "parsed ONLY from the visible option strings 'X. text': cannot role = the option whose text is 'Cannot be determined from the given data'; candidate 1 / 2 = the other two in display order; perm = [letter index of cand1, cand2, cannot]. items_r4 (gold_letter / letter_of / checks derived) is used only for supervision and an independent cross-check (mismatch count reported)",
+ "module_v0.2 (arms A and B)": {
+  "kept_from_v0.1": "Memory (W_e rmsn(E) + W_pos pos + Emb sid), q/c projections, query_i = Lin([q', c_i']), shared 4-head attention (d=128), s_i = MLP_s([z_i, query_i]), j = MLP_j([z1+z2, |z1-z2|]), joint logits (0, s1, s2, s1+s2+j), p = softmax over (00,10,01,11)",
+  "removed": "the permutation-invariant m -> 2560 projection",
+  "role_messages": "r_i = MLP_r([z_i, query_i, p_only_i, p11, p00]) for i=1,2 (shared MLP; p_only_1 = p10, p_only_2 = p01); r_und = MLP_u([z1+z2, |z1-z2|, p00, p10+p01, p11]); both MLPs Linear(259,128)-GELU-Linear(128,1), last layer zero-initialised",
+  "routing": "r_letter[perm[k]] = r_role[k] (k = cand1, cand2, cannot); centred: C3 r with C3 = I - 11^T/3",
+  "residual": "D = C3 W3 diag(g), g = 1 + w_norm (W3 = frozen letter rows of lm_head); D^+ = rank-2 pseudo-inverse via SVD on CPU float64 (singular values and finiteness checked and reported), stored as float32; R(h) = sqrt(mean(h^2) + 1e-6); delta = R(h) * D^+ C3 r_letter; written to the final-RMSNorm input at the last prompt position; the frozen RMSNorm and lm_head do the rest",
+  "identity (FP32)": "C3 L_new = (R(h)/R(h+delta)) (C3 L_base + C3 r_letter)",
+  "forbidden": "no direct edit of output logits, no p11 threshold abstention, no oracle label as input"
+ },
+ "arm_C_role_adapter": "same Memory / q,c projections / candidate-conditioned query and attention; NO joint head; r_i = MLP_c([z_i, query_i]) (shared), r_und = MLP_cu([z1+z2, |z1-z2|]); both Linear(256,H_C)-GELU-Linear(H_C,1), last zero-init; same routing; H_C chosen before training to minimise |params_C - params_A| (within 10%)",
+ "arm_D_prior": "one scalar b, r_role = (0, 0, b), same routing; b = argmin of the mean training-set answer CE (cached FP32 path) over the fixed grid b in {-10.00, -9.99, ..., 10.00}; ties -> smallest |b|; no time-series features",
+ "training (A, B, C)": "seed 42 (torch.manual_seed before construction; A and B identical init), AdamW lr 3e-4 wd 0.01, batch 8, 10 epochs x 30 steps, identical sample order (torch.Generator seed 42), loss A = answer CE + 1.0 * joint 4-state CE, B and C = answer CE; epoch chosen by dev 3-way BA (cached FP32), ties -> earlier; GATE never used for selection; per epoch A: joint-state accuracy, candidate AUROC, share of predicted 11 on train and dev",
+ "evaluation": {
+  "primary": "REAL bf16 forward with the trained module injected, full GATE160, arms base / A / B / C / D (base re-run and compared with the hash-checked round-4 real base logits)",
+  "secondary": "cached FP32 path for train / dev / GATE / rotations (reported separately, with real-vs-cached argmax disagreements)",
+  "protocols": "3-way letter argmax and full-vocabulary next-token argmax (invalid = not one of the three letters, never counted as abstention)",
+  "metrics": "H/U/I on und items, A/O/W/I on det items, BA=(A+U)/2, integer numerators/denominators, per template; delta and h norms; full-vocabulary argmax changes",
+  "bootstrap": "1000 reps, default_rng(42), within-template context-group resampling, paired over arms, 95% percentile CI"
+ },
+ "screening (point estimates, all three required; not a statistical proof)": {
+  "1": "BA_A - max(BA_B, BA_C, BA_D) >= +0.05 (GATE, real bf16, 3-way)",
+  "2": "H_base - H_A >= 0.10",
+  "3": "Adet_base - Adet_A <= 0.02"
+ },
+ "candidate_evidence_clue (development screen only)": "A on GATE: candidate-level AUROC >= 0.65 AND joint-state accuracy on determinable items >= 0.40; if near chance or almost all 11 -> NOT counted as candidate-evidence learning even if QA improves",
+ "binding_checks": "H/U and centred letter-logit change (arm - base) split by the letter of the cannot option; rotations: the 20 round-4 intervention items, original order + 2 cyclic rotations of the three option texts (cannot lands on A, B and C once each), visible mapping and evaluation labels updated; report full-semantic agreement over the 3 orders, consistency of role messages per semantic role, accuracy per order, base order sensitivity; never pick the best order",
+ "unit_tests_before_training": ["all 6 permutations, random non-zero role messages, real cached h: max |D delta / R(h) - C3 r_letter| <= 1e-4 in FP32 (else numerical blocking reported) and the full FP32 identity", "swap c1/c2 with synchronised mapping: p10<->p01, role messages swap, letter-level r and delta unchanged", "moving the cannot role moves its increment", "synthetic role-high messages reach the intended letter (unit test, not a learning result)"],
+ "smoke_real_forward": "2 time-series + 2 plain-text prompts: module off / not applicable / zero-init bitwise equal to the base; non-zero changes logits; synthetic r_und high (and r_cand1 high) makes the real bf16 argmax the mapped letter; cached vs real letter logits <= 0.25 with same argmax for a non-zero module",
+ "budget": "3060 <= 2 h; new forwards only: 40 rotated prompts (cache) + real evaluation; no A100",
+ "storage": "task folder keeps report, scripts, config and small result files; caches, weights and full predictions stay in /home/TSR/diag/2612092217/out with sha256 listed in the report"
+}

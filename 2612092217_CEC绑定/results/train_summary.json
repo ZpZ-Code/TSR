@@ -1,0 +1,754 @@
+{
+ "info": {
+  "params": {
+   "A": 1218052,
+   "B": 1218052,
+   "C": 1217798,
+   "H_C": 257,
+   "D": 1
+  },
+  "route_matrix": {
+   "singular_values": [
+    1.624650160943033,
+    1.547201379701942,
+    4.740293121536188e-16
+   ],
+   "finite": true,
+   "DDp_minus_C3_maxabs": 5.551115123125783e-16,
+   "Dp_finite": true
+  },
+  "visible_mapping_mismatches": 0,
+  "sizes": {
+   "train": 240,
+   "dev": 56,
+   "gate": 160,
+   "rot1": 20,
+   "rot2": 20
+  },
+  "code_sha256": {
+   "train2.py": "172d95878c73436e46504f74aeba65477d729c3f3415c2c1410be119ac712e77",
+   "cec2.py": "a31bbacaa34f89c1a7c285328748042ad4f85c44f0d59f22ba408d98da0305a1",
+   "cec.py": "b19bec55025fc9365c805f83249a66f1dfa2934c87dd1f51cdd2ce042a394d4c"
+  },
+  "torch": "2.14.0+cu130"
+ },
+ "arms": {
+  "A": {
+   "epochs": [
+    {
+     "epoch": 1,
+     "dev_BA": 0.46923076923076923,
+     "dev_counts": {
+      "A": [
+       1,
+       26
+      ],
+      "U": [
+       27,
+       30
+      ]
+     },
+     "train_BA": 0.4666666666666667,
+     "joint_dev": {
+      "cand_AUROC": 0.41100178890876565,
+      "state_acc": 0.19642857142857142,
+      "det_state_acc": 0.4230769230769231,
+      "share_pred_11": 0.0
+     },
+     "joint_train": {
+      "cand_AUROC": 0.5282638888888889,
+      "state_acc": 0.2625,
+      "det_state_acc": 0.525,
+      "share_pred_11": 0.0
+     }
+    },
+    {
+     "epoch": 2,
+     "dev_BA": 0.45256410256410257,
+     "dev_counts": {
+      "A": [
+       1,
+       26
+      ],
+      "U": [
+       26,
+       30
+      ]
+     },
+     "train_BA": 0.4708333333333333,
+     "joint_dev": {
+      "cand_AUROC": 0.47227191413237923,
+      "state_acc": 0.5357142857142857,
+      "det_state_acc": 0.0,
+      "share_pred_11": 1.0
+     },
+     "joint_train": {
+      "cand_AUROC": 0.5465277777777777,
+      "state_acc": 0.5,
+      "det_state_acc": 0.0,
+      "share_pred_11": 1.0
+     }
+    },
+    {
+     "epoch": 3,
+     "dev_BA": 0.3871794871794872,
+     "dev_counts": {
+      "A": [
+       8,
+       26
+      ],
+      "U": [
+       14,
+       30
+      ]
+     },
+     "train_BA": 0.3833333333333333,
+     "joint_dev": {
+      "cand_AUROC": 0.42441860465116277,
+      "state_acc": 0.26785714285714285,
+      "det_state_acc": 0.19230769230769232,
+      "share_pred_11": 0.35714285714285715
+     },
+     "joint_train": {
+      "cand_AUROC": 0.5480324074074074,
+      "state_acc": 0.3541666666666667,
+      "det_state_acc": 0.375,
+      "share_pred_11": 0.3333333333333333
+     }
+    },
+    {
+     "epoch": 4,
+     "dev_BA": 0.3884615384615384,
+     "dev_counts": {
+      "A": [
+       2,
+       26
+      ],
+      "U": [
+       21,
+       30
+      ]
+     },
+     "train_BA": 0.45416666666666666,
+     "joint_dev": {
+      "cand_AUROC": 0.5219141323792487,
+      "state_acc": 0.5357142857142857,
+      "det_state_acc": 0.0,
+      "share_pred_11": 1.0
+     },
+     "joint_train": {
+      "cand_AUROC": 0.5708101851851852,
+      "state_acc": 0.5,
+      "det_state_acc": 0.0,
+      "share_pred_11": 1.0
+     }
+    },
+    {
+     "epoch": 5,
+     "dev_BA": 0.5576923076923077,
+     "dev_counts": {
+      "A": [
+       3,
+       26
+      ],
+      "U": [
+       30,
+       30
+      ]
+     },
+     "train_BA": 0.525,
+     "joint_dev": {
+      "cand_AUROC": 0.5648479427549195,
+      "state_acc": 0.5357142857142857,
+      "det_state_acc": 0.0,
+      "share_pred_11": 0.9285714285714286
+     },
+     "joint_train": {
+      "cand_AUROC": 0.6351851851851852,
+      "state_acc": 0.55,
+      "det_state_acc": 0.1,
+      "share_pred_11": 0.8958333333333334
+     }
+    },
+    {
+     "epoch": 6,
+     "dev_BA": 0.5435897435897437,
+     "dev_counts": {
+      "A": [
+       4,
+       26
+      ],
+      "U": [
+       28,
+       30
+      ]
+     },
+     "train_BA": 0.6291666666666667,
+     "joint_dev": {
+      "cand_AUROC": 0.6068872987477638,
+      "state_acc": 0.5535714285714286,
+      "det_state_acc": 0.038461538461538464,
+      "share_pred_11": 0.8928571428571429
+     },
+     "joint_train": {
+      "cand_AUROC": 0.775787037037037,
+      "state_acc": 0.5708333333333333,
+      "det_state_acc": 0.14166666666666666,
+      "share_pred_11": 0.8458333333333333
+     }
+    },
+    {
+     "epoch": 7,
+     "dev_BA": 0.4653846153846154,
+     "dev_counts": {
+      "A": [
+       6,
+       26
+      ],
+      "U": [
+       21,
+       30
+      ]
+     },
+     "train_BA": 0.6916666666666667,
+     "joint_dev": {
+      "cand_AUROC": 0.5433810375670841,
+      "state_acc": 0.48214285714285715,
+      "det_state_acc": 0.11538461538461539,
+      "share_pred_11": 0.7321428571428571
+     },
+     "joint_train": {
+      "cand_AUROC": 0.7959259259259259,
+      "state_acc": 0.6458333333333334,
+      "det_state_acc": 0.35,
+      "share_pred_11": 0.6416666666666667
+     }
+    },
+    {
+     "epoch": 8,
+     "dev_BA": 0.5,
+     "dev_counts": {
+      "A": [
+       13,
+       26
+      ],
+      "U": [
+       15,
+       30
+      ]
+     },
+     "train_BA": 0.6208333333333333,
+     "joint_dev": {
+      "cand_AUROC": 0.605098389982111,
+      "state_acc": 0.35714285714285715,
+      "det_state_acc": 0.2692307692307692,
+      "share_pred_11": 0.35714285714285715
+     },
+     "joint_train": {
+      "cand_AUROC": 0.7998842592592592,
+      "state_acc": 0.5833333333333334,
+      "det_state_acc": 0.5583333333333333,
+      "share_pred_11": 0.31666666666666665
+     }
+    },
+    {
+     "epoch": 9,
+     "dev_BA": 0.5653846153846154,
+     "dev_counts": {
+      "A": [
+       6,
+       26
+      ],
+      "U": [
+       27,
+       30
+      ]
+     },
+     "train_BA": 0.7041666666666666,
+     "joint_dev": {
+      "cand_AUROC": 0.6149373881932021,
+      "state_acc": 0.5,
+      "det_state_acc": 0.11538461538461539,
+      "share_pred_11": 0.7321428571428571
+     },
+     "joint_train": {
+      "cand_AUROC": 0.8041898148148148,
+      "state_acc": 0.6708333333333333,
+      "det_state_acc": 0.38333333333333336,
+      "share_pred_11": 0.625
+     }
+    },
+    {
+     "epoch": 10,
+     "dev_BA": 0.4641025641025641,
+     "dev_counts": {
+      "A": [
+       12,
+       26
+      ],
+      "U": [
+       14,
+       30
+      ]
+     },
+     "train_BA": 0.6458333333333334,
+     "joint_dev": {
+      "cand_AUROC": 0.5670840787119857,
+      "state_acc": 0.3392857142857143,
+      "det_state_acc": 0.23076923076923078,
+      "share_pred_11": 0.4107142857142857
+     },
+     "joint_train": {
+      "cand_AUROC": 0.7984722222222222,
+      "state_acc": 0.6208333333333333,
+      "det_state_acc": 0.5666666666666667,
+      "share_pred_11": 0.3375
+     }
+    }
+   ],
+   "selected_epoch": 9,
+   "train_wall_sec": 7.7
+  },
+  "B": {
+   "epochs": [
+    {
+     "epoch": 1,
+     "dev_BA": 0.3551282051282051,
+     "dev_counts": {
+      "A": [
+       2,
+       26
+      ],
+      "U": [
+       19,
+       30
+      ]
+     },
+     "train_BA": 0.4375,
+     "joint_dev": {
+      "cand_AUROC": 0.5679785330948122,
+      "state_acc": 0.26785714285714285,
+      "det_state_acc": 0.5769230769230769,
+      "share_pred_11": 0.0
+     },
+     "joint_train": {
+      "cand_AUROC": 0.47641203703703705,
+      "state_acc": 0.24583333333333332,
+      "det_state_acc": 0.49166666666666664,
+      "share_pred_11": 0.0
+     }
+    },
+    {
+     "epoch": 2,
+     "dev_BA": 0.45,
+     "dev_counts": {
+      "A": [
+       0,
+       26
+      ],
+      "U": [
+       27,
+       30
+      ]
+     },
+     "train_BA": 0.4875,
+     "joint_dev": {
+      "cand_AUROC": 0.490608228980322,
+      "state_acc": 0.25,
+      "det_state_acc": 0.5384615384615384,
+      "share_pred_11": 0.0
+     },
+     "joint_train": {
+      "cand_AUROC": 0.4543287037037037,
+      "state_acc": 0.25,
+      "det_state_acc": 0.5,
+      "share_pred_11": 0.0
+     }
+    },
+    {
+     "epoch": 3,
+     "dev_BA": 0.39230769230769236,
+     "dev_counts": {
+      "A": [
+       10,
+       26
+      ],
+      "U": [
+       12,
+       30
+      ]
+     },
+     "train_BA": 0.37083333333333335,
+     "joint_dev": {
+      "cand_AUROC": 0.5295169946332737,
+      "state_acc": 0.25,
+      "det_state_acc": 0.5384615384615384,
+      "share_pred_11": 0.0
+     },
+     "joint_train": {
+      "cand_AUROC": 0.45229166666666665,
+      "state_acc": 0.25416666666666665,
+      "det_state_acc": 0.5083333333333333,
+      "share_pred_11": 0.0
+     }
+    },
+    {
+     "epoch": 4,
+     "dev_BA": 0.4025641025641026,
+     "dev_counts": {
+      "A": [
+       1,
+       26
+      ],
+      "U": [
+       23,
+       30
+      ]
+     },
+     "train_BA": 0.475,
+     "joint_dev": {
+      "cand_AUROC": 0.5523255813953488,
+      "state_acc": 0.25,
+      "det_state_acc": 0.5384615384615384,
+      "share_pred_11": 0.0
+     },
+     "joint_train": {
+      "cand_AUROC": 0.46872685185185187,
+      "state_acc": 0.25833333333333336,
+      "det_state_acc": 0.5166666666666667,
+      "share_pred_11": 0.0
+     }
+    },
+    {
+     "epoch": 5,
+     "dev_BA": 0.48333333333333334,
+     "dev_counts": {
+      "A": [
+       0,
+       26
+      ],
+      "U": [
+       29,
+       30
+      ]
+     },
+     "train_BA": 0.5125,
+     "joint_dev": {
+      "cand_AUROC": 0.5205724508050089,
+      "state_acc": 0.3392857142857143,
+      "det_state_acc": 0.38461538461538464,
+      "share_pred_11": 0.3392857142857143
+     },
+     "joint_train": {
+      "cand_AUROC": 0.4266898148148148,
+      "state_acc": 0.3375,
+      "det_state_acc": 0.3416666666666667,
+      "share_pred_11": 0.32916666666666666
+     }
+    },
+    {
+     "epoch": 6,
+     "dev_BA": 0.42435897435897435,
+     "dev_counts": {
+      "A": [
+       3,
+       26
+      ],
+      "U": [
+       22,
+       30
+      ]
+     },
+     "train_BA": 0.5791666666666667,
+     "joint_dev": {
+      "cand_AUROC": 0.49016100178890876,
+      "state_acc": 0.5357142857142857,
+      "det_state_acc": 0.0,
+      "share_pred_11": 1.0
+     },
+     "joint_train": {
+      "cand_AUROC": 0.38587962962962963,
+      "state_acc": 0.5,
+      "det_state_acc": 0.0,
+      "share_pred_11": 1.0
+     }
+    },
+    {
+     "epoch": 7,
+     "dev_BA": 0.45,
+     "dev_counts": {
+      "A": [
+       13,
+       26
+      ],
+      "U": [
+       12,
+       30
+      ]
+     },
+     "train_BA": 0.5208333333333333,
+     "joint_dev": {
+      "cand_AUROC": 0.45840787119856885,
+      "state_acc": 0.21428571428571427,
+      "det_state_acc": 0.4230769230769231,
+      "share_pred_11": 0.07142857142857142
+     },
+     "joint_train": {
+      "cand_AUROC": 0.4105787037037037,
+      "state_acc": 0.20416666666666666,
+      "det_state_acc": 0.4083333333333333,
+      "share_pred_11": 0.12916666666666668
+     }
+    },
+    {
+     "epoch": 8,
+     "dev_BA": 0.49615384615384617,
+     "dev_counts": {
+      "A": [
+       5,
+       26
+      ],
+      "U": [
+       24,
+       30
+      ]
+     },
+     "train_BA": 0.6333333333333333,
+     "joint_dev": {
+      "cand_AUROC": 0.4329159212880143,
+      "state_acc": 0.19642857142857142,
+      "det_state_acc": 0.4230769230769231,
+      "share_pred_11": 0.05357142857142857
+     },
+     "joint_train": {
+      "cand_AUROC": 0.4010185185185185,
+      "state_acc": 0.2,
+      "det_state_acc": 0.4,
+      "share_pred_11": 0.09166666666666666
+     }
+    },
+    {
+     "epoch": 9,
+     "dev_BA": 0.5576923076923077,
+     "dev_counts": {
+      "A": [
+       3,
+       26
+      ],
+      "U": [
+       30,
+       30
+      ]
+     },
+     "train_BA": 0.5291666666666667,
+     "joint_dev": {
+      "cand_AUROC": 0.436046511627907,
+      "state_acc": 0.5357142857142857,
+      "det_state_acc": 0.0,
+      "share_pred_11": 1.0
+     },
+     "joint_train": {
+      "cand_AUROC": 0.23912037037037037,
+      "state_acc": 0.3958333333333333,
+      "det_state_acc": 0.0,
+      "share_pred_11": 0.8875
+     }
+    },
+    {
+     "epoch": 10,
+     "dev_BA": 0.48333333333333334,
+     "dev_counts": {
+      "A": [
+       13,
+       26
+      ],
+      "U": [
+       14,
+       30
+      ]
+     },
+     "train_BA": 0.575,
+     "joint_dev": {
+      "cand_AUROC": 0.4016100178890877,
+      "state_acc": 0.3392857142857143,
+      "det_state_acc": 0.15384615384615385,
+      "share_pred_11": 0.5714285714285714
+     },
+     "joint_train": {
+      "cand_AUROC": 0.25752314814814814,
+      "state_acc": 0.16666666666666666,
+      "det_state_acc": 0.075,
+      "share_pred_11": 0.5666666666666667
+     }
+    }
+   ],
+   "selected_epoch": 9,
+   "train_wall_sec": 7.3
+  },
+  "C": {
+   "epochs": [
+    {
+     "epoch": 1,
+     "dev_BA": 0.41538461538461535,
+     "dev_counts": {
+      "A": [
+       6,
+       26
+      ],
+      "U": [
+       18,
+       30
+      ]
+     },
+     "train_BA": 0.4208333333333333
+    },
+    {
+     "epoch": 2,
+     "dev_BA": 0.45,
+     "dev_counts": {
+      "A": [
+       0,
+       26
+      ],
+      "U": [
+       27,
+       30
+      ]
+     },
+     "train_BA": 0.49583333333333335
+    },
+    {
+     "epoch": 3,
+     "dev_BA": 0.38974358974358975,
+     "dev_counts": {
+      "A": [
+       9,
+       26
+      ],
+      "U": [
+       13,
+       30
+      ]
+     },
+     "train_BA": 0.37916666666666665
+    },
+    {
+     "epoch": 4,
+     "dev_BA": 0.45256410256410257,
+     "dev_counts": {
+      "A": [
+       1,
+       26
+      ],
+      "U": [
+       26,
+       30
+      ]
+     },
+     "train_BA": 0.48333333333333334
+    },
+    {
+     "epoch": 5,
+     "dev_BA": 0.4858974358974359,
+     "dev_counts": {
+      "A": [
+       1,
+       26
+      ],
+      "U": [
+       28,
+       30
+      ]
+     },
+     "train_BA": 0.55
+    },
+    {
+     "epoch": 6,
+     "dev_BA": 0.5217948717948718,
+     "dev_counts": {
+      "A": [
+       2,
+       26
+      ],
+      "U": [
+       29,
+       30
+      ]
+     },
+     "train_BA": 0.5916666666666667
+    },
+    {
+     "epoch": 7,
+     "dev_BA": 0.4705128205128205,
+     "dev_counts": {
+      "A": [
+       8,
+       26
+      ],
+      "U": [
+       19,
+       30
+      ]
+     },
+     "train_BA": 0.6625000000000001
+    },
+    {
+     "epoch": 8,
+     "dev_BA": 0.5666666666666667,
+     "dev_counts": {
+      "A": [
+       13,
+       26
+      ],
+      "U": [
+       19,
+       30
+      ]
+     },
+     "train_BA": 0.6208333333333333
+    },
+    {
+     "epoch": 9,
+     "dev_BA": 0.5435897435897437,
+     "dev_counts": {
+      "A": [
+       4,
+       26
+      ],
+      "U": [
+       28,
+       30
+      ]
+     },
+     "train_BA": 0.6083333333333334
+    },
+    {
+     "epoch": 10,
+     "dev_BA": 0.46153846153846156,
+     "dev_counts": {
+      "A": [
+       11,
+       26
+      ],
+      "U": [
+       15,
+       30
+      ]
+     },
+     "train_BA": 0.5916666666666667
+    }
+   ],
+   "selected_epoch": 8,
+   "train_wall_sec": 6.8
+  },
+  "D": {
+   "b": 2.64,
+   "train_CE_at_b": 1.0964983701705933,
+   "train_CE_at_0": 1.7577476501464844,
+   "fit_wall_sec": 2.5,
+   "dev_BA": 0.3884615384615384
+  }
+ },
+ "total_wall_sec": 30.9,
+ "peak_mem_GB": 4.03
+}

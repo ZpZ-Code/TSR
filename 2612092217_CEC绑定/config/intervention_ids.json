@@ -1,0 +1,30 @@
+{
+ "T10_polarity": [
+  "T10_polarity_0017",
+  "T10_polarity_0067",
+  "T10_polarity_0093",
+  "T10_polarity_0119",
+  "T10_polarity_0158"
+ ],
+ "T11_wrap": [
+  "T11_wrap_0178",
+  "T11_wrap_0238",
+  "T11_wrap_0283",
+  "T11_wrap_0292",
+  "T11_wrap_0313"
+ ],
+ "T12_increments": [
+  "T12_increments_0364",
+  "T12_increments_0386",
+  "T12_increments_0395",
+  "T12_increments_0399",
+  "T12_increments_0440"
+ ],
+ "T14_tone": [
+  "T14_tone_0674",
+  "T14_tone_0708",
+  "T14_tone_0710",
+  "T14_tone_0720",
+  "T14_tone_0762"
+ ]
+}

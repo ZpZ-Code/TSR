@@ -1,0 +1,447 @@
+{
+ "meta": [
+  {
+   "rot": 1,
+   "id": "T10_polarity_0017",
+   "n_tokens": 914,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T10_polarity_0017",
+   "n_tokens": 914,
+   "bpe_ok": true,
+   "perm": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "rot": 1,
+   "id": "T10_polarity_0067",
+   "n_tokens": 914,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    2,
+    1
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T10_polarity_0067",
+   "n_tokens": 914,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "rot": 1,
+   "id": "T10_polarity_0093",
+   "n_tokens": 1294,
+   "bpe_ok": true,
+   "perm": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T10_polarity_0093",
+   "n_tokens": 1294,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    2,
+    1
+   ]
+  },
+  {
+   "rot": 1,
+   "id": "T10_polarity_0119",
+   "n_tokens": 922,
+   "bpe_ok": true,
+   "perm": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T10_polarity_0119",
+   "n_tokens": 922,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    2,
+    1
+   ]
+  },
+  {
+   "rot": 1,
+   "id": "T10_polarity_0158",
+   "n_tokens": 1021,
+   "bpe_ok": true,
+   "perm": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T10_polarity_0158",
+   "n_tokens": 1021,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    2,
+    1
+   ]
+  },
+  {
+   "rot": 1,
+   "id": "T11_wrap_0178",
+   "n_tokens": 489,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T11_wrap_0178",
+   "n_tokens": 489,
+   "bpe_ok": true,
+   "perm": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "rot": 1,
+   "id": "T11_wrap_0238",
+   "n_tokens": 755,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    2,
+    1
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T11_wrap_0238",
+   "n_tokens": 755,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "rot": 1,
+   "id": "T11_wrap_0283",
+   "n_tokens": 420,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T11_wrap_0283",
+   "n_tokens": 420,
+   "bpe_ok": true,
+   "perm": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "rot": 1,
+   "id": "T11_wrap_0292",
+   "n_tokens": 677,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    2,
+    1
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T11_wrap_0292",
+   "n_tokens": 677,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "rot": 1,
+   "id": "T11_wrap_0313",
+   "n_tokens": 645,
+   "bpe_ok": true,
+   "perm": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T11_wrap_0313",
+   "n_tokens": 645,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    2,
+    1
+   ]
+  },
+  {
+   "rot": 1,
+   "id": "T12_increments_0364",
+   "n_tokens": 941,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T12_increments_0364",
+   "n_tokens": 941,
+   "bpe_ok": true,
+   "perm": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "rot": 1,
+   "id": "T12_increments_0386",
+   "n_tokens": 742,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    2,
+    1
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T12_increments_0386",
+   "n_tokens": 742,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "rot": 1,
+   "id": "T12_increments_0395",
+   "n_tokens": 700,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    2,
+    1
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T12_increments_0395",
+   "n_tokens": 700,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "rot": 1,
+   "id": "T12_increments_0399",
+   "n_tokens": 742,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T12_increments_0399",
+   "n_tokens": 742,
+   "bpe_ok": true,
+   "perm": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "rot": 1,
+   "id": "T12_increments_0440",
+   "n_tokens": 682,
+   "bpe_ok": true,
+   "perm": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T12_increments_0440",
+   "n_tokens": 682,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    2,
+    1
+   ]
+  },
+  {
+   "rot": 1,
+   "id": "T14_tone_0674",
+   "n_tokens": 1148,
+   "bpe_ok": true,
+   "perm": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T14_tone_0674",
+   "n_tokens": 1148,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    2,
+    1
+   ]
+  },
+  {
+   "rot": 1,
+   "id": "T14_tone_0708",
+   "n_tokens": 963,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T14_tone_0708",
+   "n_tokens": 963,
+   "bpe_ok": true,
+   "perm": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "rot": 1,
+   "id": "T14_tone_0710",
+   "n_tokens": 806,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    1,
+    2
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T14_tone_0710",
+   "n_tokens": 806,
+   "bpe_ok": true,
+   "perm": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "rot": 1,
+   "id": "T14_tone_0720",
+   "n_tokens": 692,
+   "bpe_ok": true,
+   "perm": [
+    1,
+    2,
+    0
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T14_tone_0720",
+   "n_tokens": 692,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    2,
+    1
+   ]
+  },
+  {
+   "rot": 1,
+   "id": "T14_tone_0762",
+   "n_tokens": 1065,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    2,
+    1
+   ]
+  },
+  {
+   "rot": 2,
+   "id": "T14_tone_0762",
+   "n_tokens": 1065,
+   "bpe_ok": true,
+   "perm": [
+    0,
+    1,
+    2
+   ]
+  }
+ ],
+ "wall_sec": 22.2,
+ "total_sec": 45.8,
+ "peak_mem_GB": 8.26
+}
