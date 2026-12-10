@@ -1,0 +1,73 @@
+{
+ "task": "2612091935_表征探针 — TSR round 2: frozen determinability representation, minimal cross-template diagnosis",
+ "locked_at_LA": "2026-12-09 (written before any feature extraction or probe fitting)",
+ "seed": 42,
+ "data": {
+  "train_set": "det2/data/e_new/items.jsonl  (templates T6_alias, T7_clock, T9_common_driver; 40 determinable + 40 non-determinable each = 240)",
+  "diag_set": "det2/data/e3/items.jsonl  (templates T10..T15; 20 + 20 each = 240)",
+  "not_read": ["e4", "real", "e1", "T8_room_lag"],
+  "label": "positive class = non-determinable (determinable == false); labels used only for supervision/evaluation",
+  "forbidden_as_features": ["gold_label", "gold_letter", "hidden_truth", "checks", "insufficiency", "template", "id", "letter_of", "answer_opts", "determinable"]
+ },
+ "item_validity_rule (applied to whole candidate pools BEFORE sampling; excluded ids listed in evidence/exclusions.json)": [
+  "required fields present: id, template, determinable, gold_label, gold_letter, letter_of, options, checks, series_text, context, question",
+  "n_consistent = number of checks with consistent == true; n_consistent == 0 -> exclude (zero witness)",
+  "determinable == (n_consistent == 1), else exclude (inconsistent)",
+  "determinable: gold_label == the single consistent hyp; non-determinable: gold_label == 'und'",
+  "letter_of[gold_label] == gold_letter and the option text at gold_letter matches answer_opts[gold_label] (or the 'Cannot be determined' option for und)",
+  "this checks field/label/option consistency only; the exact mathematical verifier is NOT re-run"
+ ],
+ "cross_boundary_rule": "any diag-pool item whose id, exact series_text hash (sha256 of json.dumps(series_text, sort_keys=True)) or exact context text also occurs in the train pool (all T6/T7/T9 items) is excluded from the diag pool before sampling",
+ "sampling": "numpy.random.default_rng(42); templates in order T6_alias, T7_clock, T9_common_driver, T10_polarity, T11_wrap, T12_increments, T13_excitation, T14_tone, T15_coincide; within each template: determinable then non-determinable; candidates sorted by id; rng.choice(candidates, n, replace=False)",
+ "mechanism_family_map (from generator docstrings gen_items2.py / gen_items3.py and item wording; rule = source of observational equivalence)": {
+  "T6_alias": "F_alias: sampling aliasing — frequencies f and k±f give identical 1 Hz samples",
+  "T7_clock": "F_time_shift: bounded unknown time offset between channels -> event order undetermined when |gap| < max offset",
+  "T9_common_driver": "F_no_exog_variation: causal effect X->Y vs common driver unidentifiable without independent variation (clamp) of X",
+  "T10_polarity": "F_sign: unknown sign of the measurement map",
+  "T11_wrap": "F_modular: unknown number of counter wraps",
+  "T12_increments": "F_level_offset: unknown absolute level (translation in VALUE within a stated interval)",
+  "T13_excitation": "F_no_exog_variation: input-output gain unidentifiable when the input barely varies (offset absorbs effect)  -> SAME family as T9",
+  "T14_tone": "F_snr_tradeoff: signal vs noise variance trade-off when noise level is only bounded",
+  "T15_coincide": "F_time_shift: cause timing windows overlap -> attribution undetermined  -> SAME family as T7 (flagged in task brief)"
+ },
+ "family_notes": [
+  "T12 vs T7: both are bounded unknown translations, but in value vs time and with different question types (exceedance vs order) -> judged different families; reviewer may disagree",
+  "T14 vs T6: shared surface domain (vibration sensor, sinusoid) but different non-identifiability mechanism -> different families; surface overlap noted"
+ ],
+ "evaluation_subsets": {
+  "GATE (main cross-family, pre-registered)": ["T10_polarity", "T11_wrap", "T12_increments", "T14_tone"],
+  "MAIN200 (template held-out, as in brief)": ["T10_polarity", "T11_wrap", "T12_increments", "T13_excitation", "T14_tone"],
+  "T13_separate (family overlap with T9)": ["T13_excitation"],
+  "T15_separate (family overlap with T7)": ["T15_coincide"],
+  "ALL240": "all diag items (reported for completeness only)"
+ },
+ "prompt": {
+  "full": "det2/code/eval2.py build_messages(item, 'text', '', 'base') -> tokenizer.apply_chat_template(add_generation_prompt=True, enable_thinking=False); NOT the official TimeOmni generation protocol",
+  "text_only": "same, but every series line 'name: v1, v2, ...' is replaced by 'name: [values omitted]'; header line, context (incl. its stated numbers), question, options kept; series length / NaN count not kept",
+  "no 'Answer:' suffix, no generation"
+ },
+ "features": {
+  "primary": "hidden_states[32] at the last prompt token (= final RMSNorm output; taken as backbone last_hidden_state[:, -1])",
+  "auxiliary (pre-registered, never used to switch primary)": "hidden_states[16] at the last prompt token (= output of decoder layer index 15, via a single forward hook storing only [:, -1])",
+  "models": ["Qwen3.5-4B (/home/TSR/models/Qwen3.5-4B)", "TimeOmni-1-4B (/home/TSR/models/TimeOmni-1-4B)"],
+  "runtime": "Windows RTX 3060, WSL /home/TSR/.venv, bf16, batch 1, no truncation, eval + torch.inference_mode, requires_grad False"
+ },
+ "baselines_cpu": {
+  "tfidf": "TfidfVectorizer(analyzer='char', ngram_range=(2,4), min_df=2) fit on train text-only user message; LogisticRegression",
+  "majority": "constant score -> AUROC 0.5",
+  "structural": "n_series, total values, min/max series length, NaN fraction, position (0/1/2 one-hot) of the 'Cannot be determined' option parsed from option TEXT; StandardScaler + LogisticRegression; no raw values"
+ },
+ "classifier": "sklearn LogisticRegression(penalty='l2', C=1.0, class_weight=None, max_iter=2000, random_state=42, solver='lbfgs'); StandardScaler fit on training data only (hidden and structural features); threshold 0.5; no tuning",
+ "internal_sanity": "leave-one-template-out CV on train (T6/T7/T9), scaler / tfidf refit inside each fold",
+ "final": "fit on all 240 train items once; evaluate once on the locked diag sample",
+ "metrics": "AUROC & AUPRC (positive = non-determinable), balanced accuracy at 0.5, confusion matrix; per template with integer denominators; pooled and template-macro averages",
+ "bootstrap": "paired, 1000 reps, numpy default_rng(42); stratified by template, resampling context groups (identical context text) with replacement within each template; 95% percentile CI of pooled-AUROC differences on identical items",
+ "gate (README screening)": {
+  "pass_to_further_evidence_tests": "on GATE subset: full_L32 pooled AUROC >= 0.75 AND full_L32 - max(text_only_L32 same model, TF-IDF) >= 0.05 (stronger chosen by point estimate) AND its bootstrap CI excludes 0 AND drop-any-one-template still gives AUROC >= 0.75 and margin >= 0.05",
+  "uncertain": "difference CI crosses 0",
+  "shortcut_flag": "structural-feature AUROC >= full_L32 AUROC - 0.02 -> 'may exploit generator shortcut / simple statistics, to check'",
+  "otherwise": "negative or uncertain for this read-out / sample; no layer sweep, no threshold change",
+  "never_claimed": "full H1, reduced forced answering, preserved reasoning, final QA metrics"
+ },
+ "budget": "<= 480 raw items, 2 models x 2 input conditions = 1920 forwards, <= 8 smoke forwards, GPU <= 2 h, no A100, no large new dependency"
+}

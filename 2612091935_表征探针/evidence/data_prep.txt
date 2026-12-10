@@ -1,0 +1,10 @@
+train: file /data/datasets/zpz/warehouse/TSC/det2/data/e_new/items.jsonl sha256=56af414cd7c99dd6773d12c70d0538a885acfc3afee92bdb1a88b54f517957aa rows=640 pool=480
+diag: file /data/datasets/zpz/warehouse/TSC/det2/data/e3/items.jsonl sha256=027ffc7aa2edf56f22d52771038491875e18ddab868cb62dfd9e8d08a08ac75e rows=960 pool=960
+train: valid 480 / 480; reasons Counter()
+diag: valid 960 / 960; reasons Counter()
+cross-boundary duplicates removed from diag pool: 0
+within-diag-pool exact series duplicates: 0
+sample: Counter({('train', 'T6_alias', 0): 40, ('train', 'T6_alias', 1): 40, ('train', 'T7_clock', 0): 40, ('train', 'T7_clock', 1): 40, ('train', 'T9_common_driver', 0): 40, ('train', 'T9_common_driver', 1): 40, ('diag', 'T10_polarity', 0): 20, ('diag', 'T10_polarity', 1): 20, ('diag', 'T11_wrap', 0): 20, ('diag', 'T11_wrap', 1): 20, ('diag', 'T12_increments', 0): 20, ('diag', 'T12_increments', 1): 20, ('diag', 'T13_excitation', 0): 20, ('diag', 'T13_excitation', 1): 20, ('diag', 'T14_tone', 0): 20, ('diag', 'T14_tone', 1): 20, ('diag', 'T15_coincide', 0): 20, ('diag', 'T15_coincide', 1): 20})
+sample cross-boundary overlap: ids 0 series 0 context 0
+diag sample context groups: 222 groups for 240 items; groups with >1 item: 17
+sample_list sha256 5ed2f5e3042e66c4fed7b58dc72a41072a8a825029b7470c01acd08d1ea2e47f

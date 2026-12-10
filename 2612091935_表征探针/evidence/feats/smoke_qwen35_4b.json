@@ -1,0 +1,57 @@
+{
+ "env": {
+  "torch": "2.14.0+cu130",
+  "transformers": "5.22.2",
+  "python": "3.12.3",
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "model": "/home/TSR/models/Qwen3.5-4B",
+  "backbone_class": "Qwen3_5TextModel",
+  "load_sec": 11.3,
+  "tokenizer_json_sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+  "chat_template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+  "extract_py_sha256": "2de7042d57be78a51d95b5a17fd9929a0dfd8bdfedd2445c84c65af8e8be8060",
+  "prompts_py_sha256": "8501a03540fd908e9277be5560243d66b6c393481a8ddfee73bd8c803c4b8a5a",
+  "eval2_py_sha256": "da93c830da61402d06ca891774c3f2b37d5e192a8094f8c2aa58ddad78ffe9fa"
+ },
+ "checks": [
+  {
+   "id": "T10_polarity_0000",
+   "n_tokens": 1038,
+   "n_hidden_states": 33,
+   "last_token_id": 271,
+   "last_token_str": "\n\n",
+   "prompt_tail": "B, or C.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+   "dim": [
+    2560,
+    2560
+   ],
+   "L16_maxabs_vs_fullforward": 0.0,
+   "L16_cos": 1.0000008344650269,
+   "L32_maxabs_vs_fullforward": 0.0,
+   "L32_cos": 1.0000004768371582,
+   "L32_equals_lasthidden_vs_hs32": true,
+   "L16_cos_vs_round1": 1.0000008344650269,
+   "L32_cos_vs_round1": 1.0000004768371582
+  },
+  {
+   "id": "T10_polarity_0080",
+   "n_tokens": 1173,
+   "n_hidden_states": 33,
+   "last_token_id": 271,
+   "last_token_str": "\n\n",
+   "prompt_tail": "B, or C.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+   "dim": [
+    2560,
+    2560
+   ],
+   "L16_maxabs_vs_fullforward": 0.0,
+   "L16_cos": 1.0000008344650269,
+   "L32_maxabs_vs_fullforward": 0.0,
+   "L32_cos": 1.0000004768371582,
+   "L32_equals_lasthidden_vs_hs32": true,
+   "L16_cos_vs_round1": 1.0000008344650269,
+   "L32_cos_vs_round1": 1.0000004768371582
+  }
+ ],
+ "peak_mem_GB": 8.56
+}

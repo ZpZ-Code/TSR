@@ -1,0 +1,62 @@
+START 2026-12-09 19:41:17
+Loading weights:   0%|          | 0/426 [00:00<?, ?it/s]Loading weights:  47%|████▋     | 200/426 [00:00<00:00, 1991.60it/s]Loading weights:  95%|█████████▍| 404/426 [00:00<00:00, 2019.13it/s]Loading weights: 100%|██████████| 426/426 [00:00<00:00, 2039.33it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+qwen35_4b full 0/480 n_tok=716 25.78s
+qwen35_4b full 40/480 n_tok=740 0.48s
+qwen35_4b full 80/480 n_tok=1927 1.21s
+qwen35_4b full 120/480 n_tok=1938 1.22s
+qwen35_4b full 160/480 n_tok=2467 1.53s
+qwen35_4b full 200/480 n_tok=2691 1.67s
+qwen35_4b full 240/480 n_tok=1250 0.78s
+qwen35_4b full 280/480 n_tok=670 0.46s
+qwen35_4b full 320/480 n_tok=632 0.40s
+qwen35_4b full 360/480 n_tok=1364 0.85s
+qwen35_4b full 400/480 n_tok=1009 0.63s
+qwen35_4b full 440/480 n_tok=752 0.48s
+qwen35_4b full done 480 failed 0 wall 393s
+qwen35_4b text_only 0/480 n_tok=205 0.17s
+qwen35_4b text_only 40/480 n_tok=205 0.17s
+qwen35_4b text_only 80/480 n_tok=221 0.17s
+qwen35_4b text_only 120/480 n_tok=220 0.17s
+qwen35_4b text_only 160/480 n_tok=279 0.22s
+qwen35_4b text_only 200/480 n_tok=279 0.22s
+qwen35_4b text_only 240/480 n_tok=233 0.17s
+qwen35_4b text_only 280/480 n_tok=207 0.18s
+qwen35_4b text_only 320/480 n_tok=193 0.16s
+qwen35_4b text_only 360/480 n_tok=234 0.17s
+qwen35_4b text_only 400/480 n_tok=204 0.17s
+qwen35_4b text_only 440/480 n_tok=225 0.17s
+qwen35_4b text_only done 480 failed 0 wall 81s
+ALL_DONE qwen35_4b
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights:  39%|███▉      | 167/427 [00:00<00:00, 1529.87it/s]Loading weights:  82%|████████▏ | 350/427 [00:00<00:00, 1698.78it/s]Loading weights: 100%|██████████| 427/427 [00:00<00:00, 1761.14it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+timeomni4b full 0/480 n_tok=716 24.28s
+timeomni4b full 40/480 n_tok=740 0.48s
+timeomni4b full 80/480 n_tok=1927 1.22s
+timeomni4b full 120/480 n_tok=1938 1.22s
+timeomni4b full 160/480 n_tok=2467 1.53s
+timeomni4b full 200/480 n_tok=2691 1.67s
+timeomni4b full 240/480 n_tok=1250 0.78s
+timeomni4b full 280/480 n_tok=670 0.46s
+timeomni4b full 320/480 n_tok=632 0.40s
+timeomni4b full 360/480 n_tok=1364 0.85s
+timeomni4b full 400/480 n_tok=1009 -1.89s
+timeomni4b full 440/480 n_tok=752 0.48s
+timeomni4b full done 480 failed 0 wall 392s
+timeomni4b text_only 0/480 n_tok=205 0.17s
+timeomni4b text_only 40/480 n_tok=205 0.17s
+timeomni4b text_only 80/480 n_tok=221 0.17s
+timeomni4b text_only 120/480 n_tok=220 0.17s
+timeomni4b text_only 160/480 n_tok=279 0.22s
+timeomni4b text_only 200/480 n_tok=279 0.22s
+timeomni4b text_only 240/480 n_tok=233 0.17s
+timeomni4b text_only 280/480 n_tok=207 0.17s
+timeomni4b text_only 320/480 n_tok=193 0.16s
+timeomni4b text_only 360/480 n_tok=234 0.17s
+timeomni4b text_only 400/480 n_tok=204 0.17s
+timeomni4b text_only 440/480 n_tok=225 0.17s
+timeomni4b text_only done 480 failed 0 wall 81s
+ALL_DONE timeomni4b
+END 2026-12-09 19:57:32
