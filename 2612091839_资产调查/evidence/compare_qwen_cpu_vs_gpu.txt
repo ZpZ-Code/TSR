@@ -1,0 +1,8 @@
+T10_polarity_0000 last: min cos 0.9996 (layer 32) mean 0.9999 | ser: min cos 0.9999 (layer 32) mean 1.0000 | ans: min cos 0.9998 (layer 19) mean 0.9999
+T10_polarity_0080 last: min cos 0.9997 (layer 32) mean 0.9999 | ser: min cos 0.9999 (layer 32) mean 1.0000 | ans: min cos 0.9999 (layer 26) mean 0.9999
+R_unit-temp_0000 last: min cos 0.9998 (layer 32) mean 0.9999 | ser: min cos 0.9999 (layer 32) mean 1.0000 | ans: min cos 0.9998 (layer 19) mean 0.9999
+R_unit-temp_0040 last: min cos 0.9998 (layer 32) mean 0.9999 | ser: min cos 0.9999 (layer 32) mean 1.0000 | ans: min cos 0.9999 (layer 19) mean 0.9999
+T10_polarity_0000 max |dP| = 0.0146 argmax B B same gen prefix(80ch): True
+T10_polarity_0080 max |dP| = 0.0142 argmax A A same gen prefix(80ch): True
+R_unit-temp_0000 max |dP| = 0.0053 argmax A A same gen prefix(80ch): True
+R_unit-temp_0040 max |dP| = 0.0063 argmax C C same gen prefix(80ch): True

@@ -1,0 +1,26 @@
+== e1: n=400 det_frac=0.5 opts={3: 400} series_len={'min': 40, 'med': 135, 'max': 584, 'mean': 158.0} tokens={'min': 241, 'med': 823, 'max': 3505, 'mean': 1241.3} img=400 checks=0
+   templates: {'T1_trend_vs_cycle': '40/40', 'T2_shift_vs_pulse': '40/40', 'T3_lead_lag': '40/40', 'T4_gap_exceedance': '40/40', 'T5_rain_vs_internal': '40/40'}
+   insufficiency: {'short window': 80, 'right censoring': 80, 'periodic ambiguity': 80, 'unobserved driver': 80, 'missing data': 80}
+   gold_letter: {'A': 140, 'C': 139, 'B': 121}  und_letter: {'B': 140, 'A': 136, 'C': 124}
+== e_new: n=640 det_frac=0.5 opts={3: 640} series_len={'min': 40, 'med': 142, 'max': 180, 'mean': 130.6} tokens={'min': 242, 'med': 1709, 'max': 2523, 'mean': 1512.4} img=0 checks=640
+   templates: {'T6_alias': '80/80', 'T7_clock': '80/80', 'T8_room_lag': '80/80', 'T9_common_driver': '80/80'}
+   insufficiency: {'aliasing': 160, 'clock offset': 160, 'periodic ambiguity': 160, 'common driver': 160}
+   gold_letter: {'B': 218, 'C': 211, 'A': 211}  und_letter: {'B': 218, 'A': 211, 'C': 211}
+== e3: n=960 det_frac=0.5 opts={3: 960} series_len={'min': 24, 'med': 94, 'max': 160, 'mean': 95.0} tokens={'min': 187, 'med': 663, 'max': 1984, 'mean': 731.7} img=0 checks=960
+   templates: {'T10_polarity': '80/80', 'T11_wrap': '80/80', 'T12_increments': '80/80', 'T13_excitation': '80/80', 'T14_tone': '80/80', 'T15_coincide': '80/80'}
+   insufficiency: {'sign symmetry': 160, 'modular symmetry': 160, 'translation symmetry': 160, 'no excitation': 160, 'noise level unknown': 160, 'timing confound': 160}
+   gold_letter: {'A': 347, 'C': 325, 'B': 288}  und_letter: {'A': 326, 'B': 321, 'C': 313}
+== e4: n=960 det_frac=0.5 opts={3: 960} series_len={'min': 6, 'med': 80, 'max': 239, 'mean': 91.7} tokens={'min': 91, 'med': 505, 'max': 1337, 'mean': 568.6} img=960 checks=960
+   templates: {'T16_swap': '80/80', 'T17_monotone': '80/80', 'T18_timescale': '80/80', 'T19_unit': '80/80', 'T20_buffer': '80/80', 'T21_deadband': '80/80'}
+   insufficiency: {'label permutation': 160, 'unknown monotone calibration': 160, 'time-scale symmetry': 160, 'unit symmetry': 160, 'within-batch permutation': 160, 'event-triggered sampling': 160}
+   gold_letter: {'C': 325, 'A': 320, 'B': 315}  und_letter: {'B': 332, 'A': 329, 'C': 299}
+== real: n=880 det_frac=0.5 opts={3: 880} series_len={'min': 24, 'med': 109, 'max': 240, 'mean': 114.3} tokens={'min': 145, 'med': 517, 'max': 1729, 'mean': 578.2} img=0 checks=880
+   templates: {'R_buffer-energy': '40/40', 'R_buffer-landslide': '40/40', 'R_buffer-temp': '40/40', 'R_clip-landslide': '40/40', 'R_clip-temp': '40/40', 'R_deadband-energy': '40/40', 'R_deadband-landslide': '40/40', 'R_deadband-temp': '40/40', 'R_increments-landslide': '40/40', 'R_unit-temp': '40/40', 'R_wrap-energy': '40/40'}
+   insufficiency: {'within-batch permutation': 240, 'event-triggered sampling': 240, 'saturation': 160, 'unit symmetry': 80, 'modular symmetry': 80, 'translation symmetry': 80}
+   gold_letter: {'C': 318, 'A': 281, 'B': 281}  und_letter: {'C': 318, 'A': 306, 'B': 256}
+== train: n=1200 det_frac=0.5 opts={3: 1200} series_len={'min': 40, 'med': 115, 'max': 598, 'mean': 147.0} tokens={'min': 241, 'med': 653, 'max': 3589, 'mean': 859.5} img=0 checks=0
+   templates: {'T1_trend_vs_cycle': '200/200', 'T2_shift_vs_pulse': '200/200', 'T4_gap_exceedance': '200/200'}
+   insufficiency: {'short window': 400, 'right censoring': 400, 'missing data': 400}
+   gold_letter: {'A': 427, 'B': 397, 'C': 376}  und_letter: {'A': 409, 'C': 407, 'B': 384}
+_overlap 
+overlap: {'e1~train': {'same_id': 80, 'same_series': 0}}

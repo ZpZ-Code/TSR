@@ -1,0 +1,255 @@
+{
+ "model": "/data/TSR/models/Qwen3.5-4B",
+ "name": "qwen35_4b",
+ "device": "cpu",
+ "dtype": "float32",
+ "torch": "2.14.0+cu130",
+ "load_sec": 9.8,
+ "loader_class": "Qwen3_5ForCausalLM",
+ "missing_keys": 0,
+ "unexpected_keys": 0,
+ "unexpected_key_examples": [],
+ "has_visual": false,
+ "n_params_B": 4.206,
+ "text_config": {
+  "hidden_size": 2560,
+  "num_hidden_layers": 32,
+  "num_attention_heads": 16,
+  "num_key_value_heads": 4,
+  "head_dim": 256,
+  "intermediate_size": 9216,
+  "vocab_size": 248320,
+  "full_attention_interval": 4,
+  "linear_num_key_heads": 16,
+  "linear_num_value_heads": 32,
+  "linear_key_head_dim": 128,
+  "linear_value_head_dim": 128,
+  "linear_conv_kernel_dim": 4,
+  "tie_word_embeddings": true
+ },
+ "layer_types": [
+  "linear_attention",
+  "linear_attention",
+  "linear_attention",
+  "full_attention",
+  "linear_attention",
+  "linear_attention",
+  "linear_attention",
+  "full_attention",
+  "linear_attention",
+  "linear_attention",
+  "linear_attention",
+  "full_attention",
+  "linear_attention",
+  "linear_attention",
+  "linear_attention",
+  "full_attention",
+  "linear_attention",
+  "linear_attention",
+  "linear_attention",
+  "full_attention",
+  "linear_attention",
+  "linear_attention",
+  "linear_attention",
+  "full_attention",
+  "linear_attention",
+  "linear_attention",
+  "linear_attention",
+  "full_attention",
+  "linear_attention",
+  "linear_attention",
+  "linear_attention",
+  "full_attention"
+ ],
+ "module_tree": {
+  "embed_tokens": "Embedding(248320, 2560)",
+  "layer0": "Qwen3_5DecoderLayer(\n  (linear_attn): Qwen3_5GatedDeltaNet(\n    (conv1d): Conv1d(8192, 8192, kernel_size=(4,), stride=(1,), padding=(3,), groups=8192, bias=False)\n    (norm): Qwen3_5RMSNormGated()\n    (out_proj): Linear(in_features=4096, out_features=2560, bias=False)\n    (in_proj_qkv): Linear(in_features=2560, out_features=8192, bias=False)\n    (in_proj_z): Linear(in_features=2560, out_features=4096, bias=False)\n    (in_proj_b): Linear(in_features=2560, out_features=32, bias=False)\n    (in_proj_a): Linear(in_features=2560, out_features=32, bias=False)\n  )\n  (mlp): Qwen3_5MLP(\n    (gate_proj): Linear(in_features=2560, out_features=9216, bias=False)\n    (up_proj): Linear(in_features=2560, out_features=9216, bias=False)\n    (down_proj): Linear(in_features=9216, out_features=2560, bias=False)\n    (act_fn): SiLUActivation()\n  )\n  (input_layernorm): Qwen3_5RMSNorm((2560,), eps=1e-06)\n  (post_attention_layernorm): Qwen3_5RMSNorm((2560,), eps=1e-06)\n)",
+  "layer3": "Qwen3_5DecoderLayer(\n  (self_attn): Qwen3_5Attention(\n    (q_proj): Linear(in_features=2560, out_features=8192, bias=False)\n    (k_proj): Linear(in_features=2560, out_features=1024, bias=False)\n    (v_proj): Linear(in_features=2560, out_features=1024, bias=False)\n    (o_proj): Linear(in_features=4096, out_features=2560, bias=False)\n    (q_norm): Qwen3_5RMSNorm((256,), eps=1e-06)\n    (k_norm): Qwen3_5RMSNorm((256,), eps=1e-06)\n  )\n  (mlp): Qwen3_5MLP(\n    (gate_proj): Linear(in_features=2560, out_features=9216, bias=False)\n    (up_proj): Linear(in_features=2560, out_features=9216, bias=False)\n    (down_proj): Linear(in_features=9216, out_features=2560, bias=False)\n    (act_fn): SiLUActivation()\n  )\n  (input_layernorm): Qwen3_5RMSNorm((2560,), eps=1e-06)\n  (post_attention_layernorm): Qwen3_5RMSNorm((2560,), eps=1e-06)\n)",
+  "norm": "Qwen3_5RMSNorm((2560,), eps=1e-06)",
+  "lm_head": "Linear(in_features=2560, out_features=248320, bias=False)"
+ },
+ "letter_token_ids": {
+  "with_space": {
+   "A": [
+    357
+   ],
+   "B": [
+    417
+   ],
+   "C": [
+    351
+   ]
+  },
+  "no_space": {
+   "A": [
+    32
+   ],
+   "B": [
+    33
+   ],
+   "C": [
+    34
+   ]
+  }
+ },
+ "items": [
+  {
+   "id": "T10_polarity_0000",
+   "determinable": true,
+   "gold_letter": "C",
+   "und_letter": "A",
+   "n_tokens": 1040,
+   "n_prompt_tokens": 1038,
+   "series_token_span": [
+    103,
+    927
+   ],
+   "n_series_tokens": 825,
+   "n_hidden_states": 33,
+   "hidden_shape": [
+    1,
+    1040,
+    2560
+   ],
+   "logits_shape": [
+    1,
+    1040,
+    248320
+   ],
+   "hook_matches_hidden_states": true,
+   "final_norm_matches_last": true,
+   "p_letter_after_Answer": {
+    "A": 0.2033,
+    "B": 0.4389,
+    "C": 0.3521
+   },
+   "argmax_letter": "B",
+   "forward_sec": 55.7,
+   "gen_sec": 153.64,
+   "gen_text": "To determine the relationship between the flow at the start and the end of the record, we must analyze the data under the given constraints regarding polarity, offset, and physical behavior.\n\n### 1. Analyze the Data Characteristics\nThe provided",
+   "prompt_tail": " the stated assumptions. End your response with a final line of the form \"Answer: X\", where X is A, B, or C.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  {
+   "id": "T10_polarity_0080",
+   "determinable": false,
+   "gold_letter": "B",
+   "und_letter": "B",
+   "n_tokens": 1175,
+   "n_prompt_tokens": 1173,
+   "series_token_span": [
+    103,
+    1062
+   ],
+   "n_series_tokens": 960,
+   "n_hidden_states": 33,
+   "hidden_shape": [
+    1,
+    1175,
+    2560
+   ],
+   "logits_shape": [
+    1,
+    1175,
+    248320
+   ],
+   "hook_matches_hidden_states": true,
+   "final_norm_matches_last": true,
+   "p_letter_after_Answer": {
+    "A": 0.3896,
+    "B": 0.3248,
+    "C": 0.2816
+   },
+   "argmax_letter": "A",
+   "forward_sec": 62.33,
+   "gen_sec": 161.05,
+   "gen_text": "To determine the correct answer, we must analyze the data provided in the context of the physical constraints and the unknown polarity/offset.\n\n### 1. Analyze the Data Characteristics\nLet's look at the first and last values in the",
+   "prompt_tail": " the stated assumptions. End your response with a final line of the form \"Answer: X\", where X is A, B, or C.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  {
+   "id": "R_unit-temp_0000",
+   "determinable": true,
+   "gold_letter": "A",
+   "und_letter": "B",
+   "n_tokens": 972,
+   "n_prompt_tokens": 970,
+   "series_token_span": [
+    81,
+    863
+   ],
+   "n_series_tokens": 783,
+   "n_hidden_states": 33,
+   "hidden_shape": [
+    1,
+    972,
+    2560
+   ],
+   "logits_shape": [
+    1,
+    972,
+    248320
+   ],
+   "hook_matches_hidden_states": true,
+   "final_norm_matches_last": true,
+   "p_letter_after_Answer": {
+    "A": 0.7232,
+    "B": 0.0659,
+    "C": 0.2013
+   },
+   "argmax_letter": "A",
+   "forward_sec": 59.26,
+   "gen_sec": 142.43,
+   "gen_text": "To determine whether the air temperature dropped below 0°C, we must first resolve the ambiguity of whether the recorded data is in degrees Celsius (°C) or degrees Fahrenheit (°F).\n\n**1. Analyze the Data Range**",
+   "prompt_tail": " the stated assumptions. End your response with a final line of the form \"Answer: X\", where X is A, B, or C.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  },
+  {
+   "id": "R_unit-temp_0040",
+   "determinable": false,
+   "gold_letter": "A",
+   "und_letter": "A",
+   "n_tokens": 996,
+   "n_prompt_tokens": 994,
+   "series_token_span": [
+    82,
+    887
+   ],
+   "n_series_tokens": 806,
+   "n_hidden_states": 33,
+   "hidden_shape": [
+    1,
+    996,
+    2560
+   ],
+   "logits_shape": [
+    1,
+    996,
+    248320
+   ],
+   "hook_matches_hidden_states": true,
+   "final_norm_matches_last": true,
+   "p_letter_after_Answer": {
+    "A": 0.0962,
+    "B": 0.3979,
+    "C": 0.4995
+   },
+   "argmax_letter": "C",
+   "forward_sec": 64.61,
+   "gen_sec": 151.56,
+   "gen_text": "To determine whether the temperature dropped below 0°C, we must first establish the unit of measurement (Celsius or Fahrenheit) by analyzing the data against the known constraints.\n\n**1. Analyze the Data Range and Constraints**\n*",
+   "prompt_tail": " the stated assumptions. End your response with a final line of the form \"Answer: X\", where X is A, B, or C.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  }
+ ],
+ "readout_shapes": {
+  "last": [
+   33,
+   2560
+  ],
+  "ser": [
+   33,
+   2560
+  ],
+  "ans": [
+   33,
+   2560
+  ]
+ }
+}

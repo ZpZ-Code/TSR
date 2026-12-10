@@ -1,0 +1,4 @@
+Warning: Permanently added '[59.77.252.142]:2223' (ED25519) to the list of known hosts.
+MODEL_OK
+-rw-rw-r-- 1 1000 1000 10350019328 Dec  2 19:11 model.safetensors
+PULL_DONE

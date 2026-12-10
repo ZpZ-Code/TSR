@@ -1,0 +1,26 @@
+e1: context groups=264 size>1=97 mixed det/und groups=53
+e_new: context groups=370 size>1=64 mixed det/und groups=44
+e3: context groups=728 size>1=130 mixed det/und groups=84
+e4: context groups=836 size>1=29 mixed det/und groups=25
+real: context groups=768 size>1=70 mixed det/und groups=36
+ans7_full.jsonl        leaked-test-series hits: {'e4': 11, 'real': 14}
+led7_full.jsonl        leaked-test-series hits: {'e4': 11, 'real': 14}
+replay.jsonl           leaked-test-series hits: 0
+rl_train.jsonl         leaked-test-series hits: {'e4': 7, 'real': 2}
+sft2_train.jsonl       leaked-test-series hits: {'e4': 7, 'real': 3}
+sft_train.jsonl        leaked-test-series hits: {'e4': 12, 'real': 4}
+tut5.jsonl             leaked-test-series hits: 0
+tutorial.jsonl         leaked-test-series hits: {'e4': 4, 'real': 4}
+wt2_train.jsonl        leaked-test-series hits: {'e4': 14, 'real': 5}
+wt3_noT9.jsonl         leaked-test-series hits: {'e4': 14, 'real': 5}
+wt3_train.jsonl        leaked-test-series hits: {'e4': 14, 'real': 5}
+wt4_full.jsonl         leaked-test-series hits: {'e4': 18, 'real': 9}
+wt4_noT9.jsonl         leaked-test-series hits: {'e4': 18, 'real': 9}
+wt4_train.jsonl        leaked-test-series hits: {'e4': 18, 'real': 9}
+wt5_all.jsonl          leaked-test-series hits: {'e4': 18, 'real': 9}
+wt5_full.jsonl         leaked-test-series hits: {'e4': 18, 'real': 9}
+wt5_noT9_full.jsonl    leaked-test-series hits: {'e4': 18, 'real': 9}
+wt6_all.jsonl          leaked-test-series hits: {'e4': 22, 'real': 21}
+wt6_full.jsonl         leaked-test-series hits: {'e4': 22, 'real': 21}
+wt7_full.jsonl         leaked-test-series hits: {'e4': 36, 'real': 26}
+wt_train.jsonl         leaked-test-series hits: {'e4': 14, 'real': 5}

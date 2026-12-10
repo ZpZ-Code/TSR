@@ -1,0 +1,28 @@
+e1~train same id: 80 ['T1_trend_vs_cycle_0000', 'T1_trend_vs_cycle_0001', 'T1_trend_vs_cycle_0002']
+   T1_trend_vs_cycle_0000 T1_trend_vs_cycle T1_trend_vs_cycle False False
+   T1_trend_vs_cycle_0001 T1_trend_vs_cycle T1_trend_vs_cycle False False
+e3 distinct contexts: 728 of 960 | und items with hidden_truth: 480
+e4 distinct contexts: 836 of 960 | und items with hidden_truth: 480
+e_new distinct contexts: 370 of 640 | und items with hidden_truth: 320
+real distinct contexts: 768 of 880 | und items with hidden_truth: 440
+ans7_full.jsonl          n= 9076 keys=['id', 'template', 'determinable', 'messages'] src={'replay': 763, 'ENG7_700': 420, 'ENG7_710': 420, 'ENG7_720': 420, 'ENG7_730': 420, 'ENG7_740': 420, 'ENG7_750': 420, 'ENG7_760': 420, 'ENG7_770': 420, 'ENG_1500': 390, 'ENG_1900': 389, 'ENG_1600': 387}
+led7_full.jsonl          n= 9076 keys=['id', 'template', 'determinable', 'messages'] src={'replay': 763, 'ENG7_700': 420, 'ENG7_710': 420, 'ENG7_720': 420, 'ENG7_730': 420, 'ENG7_740': 420, 'ENG7_750': 420, 'ENG7_760': 420, 'ENG7_770': 420, 'ENG_1500': 390, 'ENG_1900': 389, 'ENG_1600': 387}
+replay.jsonl             n=  763 keys=['id', 'template', 'determinable', 'messages'] src={'replay': 763}
+rl_train.jsonl           n=  800 keys=['id', 'template', 'gold_label', 'hidden_truth', 'determinable', 'insufficiency'] src={'T1': 160, 'T2': 160, 'T4': 160, 'T6': 160, 'T7': 160}
+sft2_train.jsonl         n= 1120 keys=['id', 'template', 'determinable', 'messages'] src={'T1': 160, 'T2': 160, 'T4': 160, 'T5': 160, 'T6': 160, 'T7': 160, 'T9': 160}
+sft_train.jsonl          n= 1200 keys=['id', 'template', 'determinable', 'messages'] src={'T1': 240, 'T2': 240, 'T4': 240, 'T6': 240, 'T7': 240}
+tut5.jsonl               n=  600 keys=['id', 'template', 'determinable', 'messages'] src={'tut_0000': 40, 'tut_0001': 40, 'tut_0002': 40, 'tut_0003': 40, 'tut_0004': 40, 'tut_0005': 40, 'tut_0006': 40, 'tut_0007': 40, 'tut_0008': 40, 'tut_0009': 40, 'tut_0010': 40, 'tut_0011': 40}
+tutorial.jsonl           n= 2400 keys=['id', 'template', 'determinable', 'messages'] src={'tut_0000': 40, 'tut_0001': 40, 'tut_0002': 40, 'tut_0003': 40, 'tut_0004': 40, 'tut_0005': 40, 'tut_0006': 40, 'tut_0007': 40, 'tut_0008': 40, 'tut_0009': 40, 'tut_0010': 40, 'tut_0011': 40}
+wt2_train.jsonl          n= 1904 keys=['id', 'template', 'determinable', 'kind', 'messages'] src={'T1': 320, 'T4': 320, 'T6': 320, 'T7': 320, 'T2': 313, 'T9': 160, 'T5': 151}
+wt3_noT9.jsonl           n= 1746 keys=['id', 'template', 'determinable', 'kind', 'messages'] src={'T1': 320, 'T4': 320, 'T6': 320, 'T7': 320, 'T2': 315, 'T5': 151}
+wt3_train.jsonl          n= 1906 keys=['id', 'template', 'determinable', 'kind', 'messages'] src={'T1': 320, 'T4': 320, 'T6': 320, 'T7': 320, 'T2': 315, 'T9': 160, 'T5': 151}
+wt4_full.jsonl           n= 5069 keys=['id', 'template', 'determinable', 'messages'] src={'replay': 763, 'T1': 320, 'T4': 320, 'T6': 320, 'T7': 320, 'T2': 315, 'T9': 160, 'T5': 151, 'tut_0000': 40, 'tut_0001': 40, 'tut_0002': 40, 'tut_0003': 40}
+wt4_noT9.jsonl           n= 4146 keys=['id', 'template', 'determinable', 'messages'] src={'T1': 320, 'T4': 320, 'T6': 320, 'T7': 320, 'T2': 315, 'T5': 151, 'tut_0000': 40, 'tut_0001': 40, 'tut_0002': 40, 'tut_0003': 40, 'tut_0004': 40, 'tut_0005': 40}
+wt4_train.jsonl          n= 4306 keys=['id', 'template', 'determinable', 'messages'] src={'T1': 320, 'T4': 320, 'T6': 320, 'T7': 320, 'T2': 315, 'T9': 160, 'T5': 151, 'tut_0000': 40, 'tut_0001': 40, 'tut_0002': 40, 'tut_0003': 40, 'tut_0004': 40}
+wt5_all.jsonl            n= 4906 keys=['id', 'template', 'determinable', 'messages'] src={'T1': 320, 'T4': 320, 'T6': 320, 'T7': 320, 'T2': 315, 'T9': 160, 'T5': 151, 'tut_0000': 80, 'tut_0001': 80, 'tut_0002': 80, 'tut_0003': 80, 'tut_0004': 80}
+wt5_full.jsonl           n= 5669 keys=['id', 'template', 'determinable', 'messages'] src={'replay': 763, 'T1': 320, 'T4': 320, 'T6': 320, 'T7': 320, 'T2': 315, 'T9': 160, 'T5': 151, 'tut_0000': 80, 'tut_0001': 80, 'tut_0002': 80, 'tut_0003': 80}
+wt5_noT9_full.jsonl      n= 4746 keys=['id', 'template', 'determinable', 'messages'] src={'T1': 320, 'T4': 320, 'T6': 320, 'T7': 320, 'T2': 315, 'T5': 151, 'tut_0000': 80, 'tut_0001': 80, 'tut_0002': 80, 'tut_0003': 80, 'tut_0004': 80, 'tut_0005': 80}
+wt6_all.jsonl            n= 8748 keys=['id', 'template', 'determinable', 'messages'] src={'ENG_1500': 390, 'ENG_1900': 389, 'ENG_1600': 387, 'ENG_1800': 385, 'ENG_1200': 385, 'ENG_1000': 384, 'ENG_1700': 383, 'ENG_1400': 381, 'ENG_1300': 379, 'ENG_1100': 379, 'T1': 320, 'T4': 320}
+wt6_full.jsonl           n= 9511 keys=['id', 'template', 'determinable', 'messages'] src={'replay': 763, 'ENG_1500': 390, 'ENG_1900': 389, 'ENG_1600': 387, 'ENG_1800': 385, 'ENG_1200': 385, 'ENG_1000': 384, 'ENG_1700': 383, 'ENG_1400': 381, 'ENG_1300': 379, 'ENG_1100': 379, 'T1': 320}
+wt7_full.jsonl           n=14777 keys=['id', 'template', 'determinable', 'messages'] src={'replay': 763, 'T1': 640, 'T4': 640, 'T6': 640, 'T7': 640, 'T2': 630, 'ENG7_700': 420, 'ENG7_710': 420, 'ENG7_720': 420, 'ENG7_730': 420, 'ENG7_740': 420, 'ENG7_750': 420}
+wt_train.jsonl           n= 1904 keys=['id', 'template', 'determinable', 'messages'] src={'T1': 320, 'T4': 320, 'T6': 320, 'T7': 320, 'T2': 313, 'T9': 160, 'T5': 151}

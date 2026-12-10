@@ -1,0 +1,685 @@
+{
+ "e1": {
+  "n": 400,
+  "fields": [
+   "context",
+   "determinable",
+   "gold_label",
+   "gold_letter",
+   "hidden_truth",
+   "id",
+   "image",
+   "insufficiency",
+   "letter_of",
+   "options",
+   "question",
+   "series",
+   "series_text",
+   "template"
+  ],
+  "templates": {
+   "T1_trend_vs_cycle": {
+    "det": 40,
+    "und": 40
+   },
+   "T2_shift_vs_pulse": {
+    "det": 40,
+    "und": 40
+   },
+   "T3_lead_lag": {
+    "det": 40,
+    "und": 40
+   },
+   "T4_gap_exceedance": {
+    "det": 40,
+    "und": 40
+   },
+   "T5_rain_vs_internal": {
+    "det": 40,
+    "und": 40
+   }
+  },
+  "determinable_frac": 0.5,
+  "gold_label": {
+   "und": 200,
+   "trend": 20,
+   "cycle": 20,
+   "shift": 20,
+   "pulse": 20,
+   "x_leads": 20,
+   "y_leads": 20,
+   "rain": 20,
+   "internal": 20,
+   "yes": 20,
+   "no": 20
+  },
+  "gold_letter": {
+   "A": 140,
+   "C": 139,
+   "B": 121
+  },
+  "und_letter": {
+   "B": 140,
+   "A": 136,
+   "C": 124
+  },
+  "n_options": {
+   "3": 400
+  },
+  "insufficiency": {
+   "short window": 80,
+   "right censoring": 80,
+   "periodic ambiguity": 80,
+   "unobserved driver": 80,
+   "missing data": 80
+  },
+  "n_series": {
+   "1": 280,
+   "2": 120
+  },
+  "series_len": {
+   "min": 40,
+   "med": 135,
+   "max": 584,
+   "mean": 158.0
+  },
+  "prompt_chars": {
+   "min": 670,
+   "med": 1327,
+   "max": 4464,
+   "mean": 1698.7
+  },
+  "series_tokens": {
+   "min": 241,
+   "med": 823,
+   "max": 3505,
+   "mean": 1241.3
+  },
+  "has_image": 400,
+  "has_checks": 0,
+  "has_hidden_truth": 400,
+  "example_id": "T1_trend_vs_cycle_0000"
+ },
+ "e_new": {
+  "n": 640,
+  "fields": [
+   "answer_opts",
+   "checks",
+   "context",
+   "determinable",
+   "gold_label",
+   "gold_letter",
+   "hidden_truth",
+   "id",
+   "insufficiency",
+   "letter_of",
+   "options",
+   "question",
+   "series",
+   "series_text",
+   "template"
+  ],
+  "templates": {
+   "T6_alias": {
+    "det": 80,
+    "und": 80
+   },
+   "T7_clock": {
+    "det": 80,
+    "und": 80
+   },
+   "T8_room_lag": {
+    "det": 80,
+    "und": 80
+   },
+   "T9_common_driver": {
+    "det": 80,
+    "und": 80
+   }
+  },
+  "determinable_frac": 0.5,
+  "gold_label": {
+   "und": 320,
+   "fa": 47,
+   "b_after": 40,
+   "a_after": 40,
+   "r1": 40,
+   "r2": 40,
+   "direct": 40,
+   "common": 40,
+   "fb": 33
+  },
+  "gold_letter": {
+   "B": 218,
+   "C": 211,
+   "A": 211
+  },
+  "und_letter": {
+   "B": 218,
+   "A": 211,
+   "C": 211
+  },
+  "n_options": {
+   "3": 640
+  },
+  "insufficiency": {
+   "aliasing": 160,
+   "clock offset": 160,
+   "periodic ambiguity": 160,
+   "common driver": 160
+  },
+  "n_series": {
+   "1": 160,
+   "2": 480
+  },
+  "series_len": {
+   "min": 40,
+   "med": 142,
+   "max": 180,
+   "mean": 130.6
+  },
+  "prompt_chars": {
+   "min": 693,
+   "med": 2322,
+   "max": 3092,
+   "mean": 2020.0
+  },
+  "series_tokens": {
+   "min": 242,
+   "med": 1709,
+   "max": 2523,
+   "mean": 1512.4
+  },
+  "has_image": 0,
+  "has_checks": 640,
+  "has_hidden_truth": 640,
+  "example_id": "T6_alias_0000"
+ },
+ "e3": {
+  "n": 960,
+  "fields": [
+   "answer_opts",
+   "checks",
+   "context",
+   "determinable",
+   "gold_label",
+   "gold_letter",
+   "hidden_truth",
+   "id",
+   "insufficiency",
+   "letter_of",
+   "options",
+   "question",
+   "series",
+   "series_text",
+   "template"
+  ],
+  "templates": {
+   "T10_polarity": {
+    "det": 80,
+    "und": 80
+   },
+   "T11_wrap": {
+    "det": 80,
+    "und": 80
+   },
+   "T12_increments": {
+    "det": 80,
+    "und": 80
+   },
+   "T13_excitation": {
+    "det": 80,
+    "und": 80
+   },
+   "T14_tone": {
+    "det": 80,
+    "und": 80
+   },
+   "T15_coincide": {
+    "det": 80,
+    "und": 80
+   }
+  },
+  "determinable_frac": 0.5,
+  "gold_label": {
+   "und": 480,
+   "higher": 40,
+   "lower": 40,
+   "more": 40,
+   "notmore": 40,
+   "yes": 40,
+   "no": 40,
+   "affects": 40,
+   "none": 40,
+   "present": 40,
+   "absent": 40,
+   "campaign": 40,
+   "competitor": 40
+  },
+  "gold_letter": {
+   "A": 347,
+   "C": 325,
+   "B": 288
+  },
+  "und_letter": {
+   "A": 326,
+   "B": 321,
+   "C": 313
+  },
+  "n_options": {
+   "3": 960
+  },
+  "insufficiency": {
+   "sign symmetry": 160,
+   "modular symmetry": 160,
+   "translation symmetry": 160,
+   "no excitation": 160,
+   "noise level unknown": 160,
+   "timing confound": 160
+  },
+  "n_series": {
+   "1": 800,
+   "2": 160
+  },
+  "series_len": {
+   "min": 24,
+   "med": 94,
+   "max": 160,
+   "mean": 95.0
+  },
+  "prompt_chars": {
+   "min": 526,
+   "med": 1111,
+   "max": 2593,
+   "mean": 1184.2
+  },
+  "series_tokens": {
+   "min": 187,
+   "med": 663,
+   "max": 1984,
+   "mean": 731.7
+  },
+  "has_image": 0,
+  "has_checks": 960,
+  "has_hidden_truth": 960,
+  "example_id": "T10_polarity_0000"
+ },
+ "e4": {
+  "n": 960,
+  "fields": [
+   "answer_opts",
+   "checks",
+   "context",
+   "determinable",
+   "gold_label",
+   "gold_letter",
+   "hidden_truth",
+   "id",
+   "image",
+   "insufficiency",
+   "letter_of",
+   "options",
+   "question",
+   "series",
+   "series_text",
+   "template"
+  ],
+  "templates": {
+   "T16_swap": {
+    "det": 80,
+    "und": 80
+   },
+   "T17_monotone": {
+    "det": 80,
+    "und": 80
+   },
+   "T18_timescale": {
+    "det": 80,
+    "und": 80
+   },
+   "T19_unit": {
+    "det": 80,
+    "und": 80
+   },
+   "T20_buffer": {
+    "det": 80,
+    "und": 80
+   },
+   "T21_deadband": {
+    "det": 80,
+    "und": 80
+   }
+  },
+  "determinable_frac": 0.5,
+  "gold_label": {
+   "und": 480,
+   "first": 80,
+   "second": 80,
+   "yes": 80,
+   "no": 80,
+   "a_warmer": 40,
+   "b_warmer": 40,
+   "above": 40,
+   "below": 40
+  },
+  "gold_letter": {
+   "C": 325,
+   "A": 320,
+   "B": 315
+  },
+  "und_letter": {
+   "B": 332,
+   "A": 329,
+   "C": 299
+  },
+  "n_options": {
+   "3": 960
+  },
+  "insufficiency": {
+   "label permutation": 160,
+   "unknown monotone calibration": 160,
+   "time-scale symmetry": 160,
+   "unit symmetry": 160,
+   "within-batch permutation": 160,
+   "event-triggered sampling": 160
+  },
+  "n_series": {
+   "2": 160,
+   "1": 800
+  },
+  "series_len": {
+   "min": 6,
+   "med": 80,
+   "max": 239,
+   "mean": 91.7
+  },
+  "prompt_chars": {
+   "min": 621,
+   "med": 1133,
+   "max": 2057,
+   "mean": 1189.5
+  },
+  "series_tokens": {
+   "min": 91,
+   "med": 505,
+   "max": 1337,
+   "mean": 568.6
+  },
+  "has_image": 960,
+  "has_checks": 960,
+  "has_hidden_truth": 960,
+  "example_id": "T16_swap_0000"
+ },
+ "real": {
+  "n": 880,
+  "fields": [
+   "answer_opts",
+   "checks",
+   "context",
+   "determinable",
+   "domain",
+   "family",
+   "gold_label",
+   "gold_letter",
+   "hidden_truth",
+   "id",
+   "insufficiency",
+   "letter_of",
+   "options",
+   "question",
+   "series",
+   "series_text",
+   "template",
+   "train_status"
+  ],
+  "templates": {
+   "R_buffer-energy": {
+    "det": 40,
+    "und": 40
+   },
+   "R_buffer-landslide": {
+    "det": 40,
+    "und": 40
+   },
+   "R_buffer-temp": {
+    "det": 40,
+    "und": 40
+   },
+   "R_clip-landslide": {
+    "det": 40,
+    "und": 40
+   },
+   "R_clip-temp": {
+    "det": 40,
+    "und": 40
+   },
+   "R_deadband-energy": {
+    "det": 40,
+    "und": 40
+   },
+   "R_deadband-landslide": {
+    "det": 40,
+    "und": 40
+   },
+   "R_deadband-temp": {
+    "det": 40,
+    "und": 40
+   },
+   "R_increments-landslide": {
+    "det": 40,
+    "und": 40
+   },
+   "R_unit-temp": {
+    "det": 40,
+    "und": 40
+   },
+   "R_wrap-energy": {
+    "det": 40,
+    "und": 40
+   }
+  },
+  "determinable_frac": 0.5,
+  "gold_label": {
+   "und": 440,
+   "yes": 140,
+   "no": 140,
+   "first": 60,
+   "second": 60,
+   "more": 20,
+   "notmore": 20
+  },
+  "gold_letter": {
+   "C": 318,
+   "A": 281,
+   "B": 281
+  },
+  "und_letter": {
+   "C": 318,
+   "A": 306,
+   "B": 256
+  },
+  "n_options": {
+   "3": 880
+  },
+  "insufficiency": {
+   "within-batch permutation": 240,
+   "event-triggered sampling": 240,
+   "saturation": 160,
+   "unit symmetry": 80,
+   "modular symmetry": 80,
+   "translation symmetry": 80
+  },
+  "n_series": {
+   "1": 880
+  },
+  "series_len": {
+   "min": 24,
+   "med": 109,
+   "max": 240,
+   "mean": 114.3
+  },
+  "prompt_chars": {
+   "min": 551,
+   "med": 1142,
+   "max": 2164,
+   "mean": 1150.0
+  },
+  "series_tokens": {
+   "min": 145,
+   "med": 517,
+   "max": 1729,
+   "mean": 578.2
+  },
+  "has_image": 0,
+  "has_checks": 880,
+  "has_hidden_truth": 880,
+  "example_id": "R_unit-temp_0000"
+ },
+ "train": {
+  "n": 1200,
+  "fields": [
+   "context",
+   "determinable",
+   "gold_label",
+   "gold_letter",
+   "hidden_truth",
+   "id",
+   "insufficiency",
+   "letter_of",
+   "options",
+   "question",
+   "series",
+   "series_text",
+   "template"
+  ],
+  "templates": {
+   "T1_trend_vs_cycle": {
+    "det": 200,
+    "und": 200
+   },
+   "T2_shift_vs_pulse": {
+    "det": 200,
+    "und": 200
+   },
+   "T4_gap_exceedance": {
+    "det": 200,
+    "und": 200
+   }
+  },
+  "determinable_frac": 0.5,
+  "gold_label": {
+   "und": 600,
+   "trend": 100,
+   "cycle": 100,
+   "shift": 100,
+   "pulse": 100,
+   "yes": 100,
+   "no": 100
+  },
+  "gold_letter": {
+   "A": 427,
+   "B": 397,
+   "C": 376
+  },
+  "und_letter": {
+   "A": 409,
+   "C": 407,
+   "B": 384
+  },
+  "n_options": {
+   "3": 1200
+  },
+  "insufficiency": {
+   "short window": 400,
+   "right censoring": 400,
+   "missing data": 400
+  },
+  "n_series": {
+   "1": 1200
+  },
+  "series_len": {
+   "min": 40,
+   "med": 115,
+   "max": 598,
+   "mean": 147.0
+  },
+  "prompt_chars": {
+   "min": 644,
+   "med": 1037,
+   "max": 4590,
+   "mean": 1291.2
+  },
+  "series_tokens": {
+   "min": 241,
+   "med": 653,
+   "max": 3589,
+   "mean": 859.5
+  },
+  "has_image": 0,
+  "has_checks": 0,
+  "has_hidden_truth": 1200,
+  "example_id": "T1_trend_vs_cycle_0000"
+ },
+ "_overlap": {
+  "e1~e_new": {
+   "same_id": 0,
+   "same_series": 0
+  },
+  "e1~e3": {
+   "same_id": 0,
+   "same_series": 0
+  },
+  "e1~e4": {
+   "same_id": 0,
+   "same_series": 0
+  },
+  "e1~real": {
+   "same_id": 0,
+   "same_series": 0
+  },
+  "e1~train": {
+   "same_id": 80,
+   "same_series": 0
+  },
+  "e_new~e3": {
+   "same_id": 0,
+   "same_series": 0
+  },
+  "e_new~e4": {
+   "same_id": 0,
+   "same_series": 0
+  },
+  "e_new~real": {
+   "same_id": 0,
+   "same_series": 0
+  },
+  "e_new~train": {
+   "same_id": 0,
+   "same_series": 0
+  },
+  "e3~e4": {
+   "same_id": 0,
+   "same_series": 0
+  },
+  "e3~real": {
+   "same_id": 0,
+   "same_series": 0
+  },
+  "e3~train": {
+   "same_id": 0,
+   "same_series": 0
+  },
+  "e4~real": {
+   "same_id": 0,
+   "same_series": 0
+  },
+  "e4~train": {
+   "same_id": 0,
+   "same_series": 0
+  },
+  "real~train": {
+   "same_id": 0,
+   "same_series": 0
+  }
+ }
+}

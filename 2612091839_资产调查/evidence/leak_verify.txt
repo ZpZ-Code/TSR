@@ -1,0 +1,9 @@
+wt7_full: full-series hits 0 prefix-only hits 103
+('PREFIX', 'e4', 'T21_deadband_0822', 'ENG_1400279', '9.88, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN,')
+('PREFIX', 'e4', 'T21_deadband_0831', 'ENG_1400279', '9.88, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN,')
+('PREFIX', 'e4', 'T21_deadband_0839', 'ENG_1400279', '9.88, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN,')
+('PREFIX', 'e4', 'T21_deadband_0957', 'ENG_1400279', '9.88, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN,')
+('PREFIX', 'real', 'R_deadband-landslide_0546', 'ENG_1700117', '-1.62, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN')
+('PREFIX', 'real', 'R_deadband-landslide_0525', 'ENG_1500214', '4.84, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN,')
+('PREFIX', 'real', 'R_deadband-temp_0381', 'ENG_1400078', '2.88, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN,')
+('PREFIX', 'real', 'R_deadband-landslide_0524', 'ENG_1400274', '3.88, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN, NaN,')
