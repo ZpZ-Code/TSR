@@ -1,0 +1,26 @@
+{
+ "info": {
+  "arm": "base",
+  "register_init": {
+   "emb_mean_rms": 0.004915289580821991,
+   "emb_token_rms_median": 0.012884457595646381,
+   "emb_token_norm_median": 0.651907742023468,
+   "seed": 42,
+   "reg_c_norm": 0.6511296033859253,
+   "reg_s_norm": 0.6502917408943176,
+   "reg_c_rms": 0.012869078665971756,
+   "reg_s_rms": 0.012852517887949944
+  },
+  "unfrozen_layers": [],
+  "layer_types": [],
+  "n_unfrozen_original_params": 0,
+  "n_new_params": 23045,
+  "n_frozen_tensors": 426,
+  "base_model_sha256": "9c5a46ab3f0764725189e9ec881b85847fdb7208e99fdbde0917ecda80b64202",
+  "frozen_hash_sec": 0.0
+ },
+ "timing": {
+  "setup_sec": 13.2,
+  "total_min": 4.94
+ }
+}

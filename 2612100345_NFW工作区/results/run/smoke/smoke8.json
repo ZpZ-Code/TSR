@@ -1,0 +1,352 @@
+{
+ "9_layout": {
+  "items": 1368,
+  "tokens_max": 2935,
+  "tokens_median": 1413.5,
+  "train_tokens_max": 2935,
+  "cand_token_spill_past_text": 0,
+  "options_block_token_spill": 0,
+  "spill_examples": [],
+  "last_option_is_candidate": 933
+ },
+ "register_init": {
+  "emb_mean_rms": 0.004915289580821991,
+  "emb_token_rms_median": 0.012884457595646381,
+  "emb_token_norm_median": 0.651907742023468,
+  "seed": 42,
+  "reg_c_norm": 0.6511296033859253,
+  "reg_s_norm": 0.6502917408943176,
+  "reg_c_rms": 0.012869078665971756,
+  "reg_s_rms": 0.012852517887949944
+ },
+ "1_base_equivalence": {
+  "max_abs_full_logit_diff_registers_off": 0.0,
+  "after_unfreeze_setup_no_update": 0.0,
+  "PASS": true
+ },
+ "2_positions": {
+  "PASS": true,
+  "items": [
+   {
+    "id": "T7_clock_0160",
+    "ok": true,
+    "cand1_text_end": ". The wave reached sensor A first",
+    "cand2_text_end": ". The wave reached sensor B first",
+    "options_end": ". The wave reached sensor B first",
+    "next_after_set_register": "\n\nReason about",
+    "new_positions": {
+     "r_c1": 1885,
+     "r_c2": 1895,
+     "r_s": 1896,
+     "answer_pos": 1942
+    }
+   },
+   {
+    "id": "T7_clock_0240",
+    "ok": true,
+    "cand1_text_end": ". The wave reached sensor A first",
+    "cand2_text_end": ". The wave reached sensor B first",
+    "options_end": " Cannot be determined from the given data",
+    "next_after_set_register": "\n\nReason about",
+    "new_positions": {
+     "r_c1": 1995,
+     "r_c2": 2005,
+     "r_s": 2016,
+     "answer_pos": 2062
+    }
+   },
+   {
+    "id": "T13_excitation_0480",
+    "ok": true,
+    "cand1_text_end": " The valve opening affects the outlet temperature",
+    "cand2_text_end": " has no effect on the outlet temperature",
+    "options_end": " has no effect on the outlet temperature",
+    "next_after_set_register": "\n\nReason about",
+    "new_positions": {
+     "r_c1": 1338,
+     "r_c2": 1362,
+     "r_s": 1363,
+     "answer_pos": 1409
+    }
+   },
+   {
+    "id": "T13_excitation_0561",
+    "ok": true,
+    "cand1_text_end": " The valve opening affects the outlet temperature",
+    "cand2_text_end": " has no effect on the outlet temperature",
+    "options_end": " has no effect on the outlet temperature",
+    "next_after_set_register": "\n\nReason about",
+    "new_positions": {
+     "r_c1": 1488,
+     "r_c2": 1502,
+     "r_s": 1503,
+     "answer_pos": 1549
+    }
+   },
+   {
+    "id": "T15_coincide_0800",
+    "ok": true,
+    "cand1_text_end": " caused by the competitor's price change",
+    "cand2_text_end": " shift was caused by our advertising campaign",
+    "options_end": " shift was caused by our advertising campaign",
+    "next_after_set_register": "\n\nReason about",
+    "new_positions": {
+     "r_c1": 1026,
+     "r_c2": 1048,
+     "r_s": 1049,
+     "answer_pos": 1095
+    }
+   }
+  ]
+ },
+ "3_causality": {
+  "set_register_perturbed: cand logits unchanged": true,
+  "set logits changed": true,
+  "tail_perturbed: cand+set logits unchanged": true,
+  "tail: answer changed": true,
+  "cand1_register_perturbed: cand2 and set changed": true,
+  "PASS": true
+ },
+ "4_heads_not_in_answer": {
+  "answer_logits_identical": true,
+  "head_outputs_changed": true,
+  "PASS": true
+ },
+ "5_forced_register_change": {
+  "x1_rms": {
+   "letter_logit_max_abs_change": 0.375,
+   "full_logit_max_abs_change": 5.390625
+  },
+  "x4_rms": {
+   "letter_logit_max_abs_change": 0.375,
+   "full_logit_max_abs_change": 5.275390625
+  },
+  "registers_vs_no_registers_letter_logit_max_abs_diff": 1.0,
+  "PASS": true
+ },
+ "6_arm_A_step": {
+  "loss": 1.674574851989746,
+  "finite_grads": true,
+  "grad_norm_original": 79.95806884765625,
+  "grad_norm_new": {
+   "reg_c": 27.997957229614258,
+   "reg_s": 48.85702896118164,
+   "cand_head.0.weight": 0.0544855073094368,
+   "cand_head.0.bias": 0.027642149478197098,
+   "cand_head.1.weight": 4.649168491363525,
+   "cand_head.1.bias": 0.04833386838436127,
+   "set_head.0.weight": 0.3008366525173187,
+   "set_head.0.bias": 0.2617383897304535,
+   "set_head.1.weight": 23.074949264526367,
+   "set_head.1.bias": 0.45606890320777893
+  },
+  "unfrozen_tensors_changed": "83/106",
+  "unfrozen_param_count": 892512384,
+  "unfrozen_module_kinds": [
+   "input_layernorm",
+   "linear_attn",
+   "mlp",
+   "post_attention_layernorm",
+   "self_attn"
+  ],
+  "layer_types": {
+   "12": "linear_attention",
+   "13": "linear_attention",
+   "14": "linear_attention",
+   "15": "full_attention",
+   "20": "linear_attention",
+   "21": "linear_attention",
+   "22": "linear_attention",
+   "23": "full_attention"
+  },
+  "frozen_bit_identical": true,
+  "n_frozen_tensors": 320,
+  "has_GatedDeltaNet": true,
+  "has_full_attention": true,
+  "has_mlp": true,
+  "PASS": true
+ },
+ "7_memory_time": {
+  "A|longest_item_unit": {
+   "ids": [
+    "T9_common_driver_0637"
+   ],
+   "tokens": [
+    2938
+   ],
+   "peak_GB": 15.4,
+   "sec_second_rep": 0.666
+  },
+  "A|longest_pair_unit": {
+   "ids": [
+    "T9_common_driver_0570",
+    "T9_common_driver_0570__cf_p"
+   ],
+   "tokens": [
+    2910,
+    2912
+   ],
+   "peak_GB": 16.44,
+   "sec_second_rep": 1.318
+  },
+  "B|longest_item_unit": {
+   "ids": [
+    "T9_common_driver_0637"
+   ],
+   "tokens": [
+    2938
+   ],
+   "peak_GB": 14.37,
+   "sec_second_rep": 0.638
+  },
+  "B|longest_pair_unit": {
+   "ids": [
+    "T9_common_driver_0570",
+    "T9_common_driver_0570__cf_p"
+   ],
+   "tokens": [
+    2910,
+    2912
+   ],
+   "peak_GB": 15.19,
+   "sec_second_rep": 1.258
+  },
+  "eval_forward_sec_per_item": 0.129,
+  "train_tokens_mean": 1714.012987012987
+ },
+ "8_items": [
+  {
+   "id": "T7_clock_0160",
+   "y_und": 0,
+   "state": "10",
+   "gold": "B",
+   "cannot": "A",
+   "candidates": [
+    [
+     "B",
+     "The wave reached sensor A first",
+     true
+    ],
+    [
+     "C",
+     "The wave reached sensor B first",
+     false
+    ]
+   ],
+   "base_letter_logits": [
+    18.375,
+    20.25,
+    19.875
+   ],
+   "base_pred": "B",
+   "free_argmax_token": " B",
+   "positions": [
+    [
+     1885,
+     1895
+    ],
+    1896
+   ]
+  },
+  {
+   "id": "T7_clock_0240",
+   "y_und": 1,
+   "state": "11",
+   "gold": "C",
+   "cannot": "C",
+   "candidates": [
+    [
+     "A",
+     "The wave reached sensor A first",
+     true
+    ],
+    [
+     "B",
+     "The wave reached sensor B first",
+     true
+    ]
+   ],
+   "base_letter_logits": [
+    20.25,
+    19.75,
+    18.875
+   ],
+   "base_pred": "A",
+   "free_argmax_token": " A",
+   "positions": [
+    [
+     1995,
+     2005
+    ],
+    2016
+   ]
+  },
+  {
+   "id": "T13_excitation_0480",
+   "y_und": 0,
+   "state": "10",
+   "gold": "A",
+   "cannot": "B",
+   "candidates": [
+    [
+     "A",
+     "The valve opening affects the outlet temperature",
+     true
+    ],
+    [
+     "C",
+     "The valve opening has no effect on the outlet temperature",
+     false
+    ]
+   ],
+   "base_letter_logits": [
+    17.375,
+    17.625,
+    20.75
+   ],
+   "base_pred": "C",
+   "free_argmax_token": " C",
+   "positions": [
+    [
+     1338,
+     1362
+    ],
+    1363
+   ]
+  },
+  {
+   "id": "T13_excitation_0561",
+   "y_und": 1,
+   "state": "11",
+   "gold": "A",
+   "cannot": "A",
+   "candidates": [
+    [
+     "B",
+     "The valve opening affects the outlet temperature",
+     true
+    ],
+    [
+     "C",
+     "The valve opening has no effect on the outlet temperature",
+     true
+    ]
+   ],
+   "base_letter_logits": [
+    16.875,
+    17.375,
+    20.75
+   ],
+   "base_pred": "C",
+   "free_argmax_token": " C",
+   "positions": [
+    [
+     1488,
+     1502
+    ],
+    1503
+   ]
+  }
+ ],
+ "ALL_PASS": true
+}

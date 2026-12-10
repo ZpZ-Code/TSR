@@ -1,0 +1,30 @@
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights:  55%|█████▍    | 234/427 [00:00<00:00, 2318.83it/s]Loading weights: 100%|██████████| 427/427 [00:00<00:00, 2280.65it/s]
+/data/TSR/diag/2612100345/code/nfw.py:78: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  out, stats = [], {"emb_mean_rms": float(mu.pow(2).mean().sqrt()), "emb_token_rms_median": float(tgt),
+setup {"arm": "B", "register_init": {"emb_mean_rms": 0.004915289580821991, "emb_token_rms_median": 0.012884457595646381, "emb_token_norm_median": 0.651907742023468, "seed": 42, "reg_c_norm": 0.6511296033859253, "reg_s_norm": 0.6502917408943176, "reg_c_rms": 0.012869078665971756, "reg_s_rms": 0.012852517887949944}, "unfrozen_layers": [], "layer_types": [], "n_unfrozen_original_params": 0, "n_new_params": 28165, "n_frozen_tensors": 426, "base_model_sha256": "9c5a46ab3f0764725189e9ec881b85847fdb7208e99fdbde0917ecda80b64202"}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+ep 1 step 10/216 ce 1.493 bce 0.630 sce 1.141 gn 7.68 3.1 min peak 10.0 GB
+ep 1 step 20/216 ce 0.851 bce 0.657 sce 1.450 gn 19.63 5.0 min peak 10.0 GB
+ep 1 step 30/216 ce 1.869 bce 0.472 sce 0.913 gn 13.99 6.7 min peak 10.2 GB
+ep 1 step 40/216 ce 1.389 bce 0.652 sce 1.236 gn 16.11 8.3 min peak 10.2 GB
+ep 1 step 50/216 ce 1.414 bce 0.629 sce 1.173 gn 14.01 10.0 min peak 10.2 GB
+ep 1 step 60/216 ce 1.539 bce 0.672 sce 1.111 gn 25.94 11.5 min peak 10.2 GB
+ep 1 step 70/216 ce 1.241 bce 0.612 sce 1.104 gn 13.27 13.3 min peak 10.2 GB
+ep 1 step 80/216 ce 1.279 bce 0.776 sce 1.486 gn 19.69 14.8 min peak 10.2 GB
+ep 1 step 90/216 ce 1.194 bce 0.453 sce 1.300 gn 19.93 16.5 min peak 10.2 GB
+ep 1 step 100/216 ce 0.978 bce 0.595 sce 1.083 gn 14.76 18.2 min peak 10.2 GB
+EPOCH {"epoch": 1, "dev15_BA": 0.30625, "dev15_counts": {"A": [30, 80], "U": [19, 80]}, "idev6_BA": 0.3303030303030303, "steps": 108, "train_sec": 1105.9, "eval_sec": 122.3, "weight_update": {}, "reg_norms": {"reg_c": 0.6912702918052673, "reg_s": 0.6754330396652222}}
+ep 2 step 110/216 ce 1.001 bce 0.726 sce 1.440 gn 15.10 21.7 min peak 10.2 GB
+ep 2 step 120/216 ce 1.006 bce 0.495 sce 1.008 gn 14.22 23.3 min peak 10.2 GB
+ep 2 step 130/216 ce 1.224 bce 0.668 sce 1.165 gn 17.65 24.9 min peak 10.2 GB
+ep 2 step 140/216 ce 1.188 bce 0.575 sce 1.055 gn 14.76 26.6 min peak 10.2 GB
+ep 2 step 150/216 ce 0.902 bce 0.504 sce 0.949 gn 10.37 28.3 min peak 10.2 GB
+ep 2 step 160/216 ce 1.095 bce 0.563 sce 1.103 gn 13.14 30.0 min peak 10.2 GB
+ep 2 step 170/216 ce 1.276 bce 0.710 sce 1.375 gn 17.75 31.6 min peak 10.2 GB
+ep 2 step 180/216 ce 1.304 bce 0.774 sce 1.480 gn 28.79 33.2 min peak 10.2 GB
+ep 2 step 190/216 ce 1.132 bce 0.564 sce 1.310 gn 16.42 34.9 min peak 10.2 GB
+ep 2 step 200/216 ce 1.131 bce 0.563 sce 1.130 gn 13.24 36.4 min peak 10.2 GB
+ep 2 step 210/216 ce 0.987 bce 0.533 sce 0.903 gn 10.87 38.1 min peak 10.2 GB
+EPOCH {"epoch": 2, "dev15_BA": 0.29375, "dev15_counts": {"A": [30, 80], "U": [17, 80]}, "idev6_BA": 0.4082719082719083, "steps": 108, "train_sec": 1054.6, "eval_sec": 120.8, "weight_update": {}, "reg_norms": {"reg_c": 0.714016318321228, "reg_s": 0.6889888644218445}}
+ALL_DONE {"setup_sec": 56.2, "final_eval_sec": 29.9, "total_min": 42.25, "peak_GB": 10.17} selected 1 frozen_unchanged True

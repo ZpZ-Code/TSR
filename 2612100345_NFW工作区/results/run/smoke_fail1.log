@@ -1,0 +1,46 @@
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights:  63%|██████▎   | 269/427 [00:00<00:00, 2630.37it/s]Loading weights: 100%|██████████| 427/427 [00:00<00:00, 2537.39it/s]
+9 {"items": 1368, "tokens_max": 2935, "tokens_median": 1413.5, "train_tokens_max": 2935, "cand_token_spill_past_text": 0, "options_block_token_spill": 0, "spill_examples": [], "last_option_is_candidate": 933}
+/data/TSR/diag/2612100345/code/nfw.py:78: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  out, stats = [], {"emb_mean_rms": float(mu.pow(2).mean().sqrt()), "emb_token_rms_median": float(tgt),
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+1 {'max_abs_full_logit_diff_registers_off': 0.0, 'after_unfreeze_setup_no_update': 0.0, 'PASS': True}
+2 True {"id": "T7_clock_0160", "ok": true, "cand1_text_end": ". The wave reached sensor A first", "cand2_text_end": ". The wave reached sensor B first", "options_end": ". The wave reached sensor B first", "next_after_set_register": "\n\nReason about", "new_positions": {"r_c1": 1885, "r_c2": 1895, "r_s": 1896, "answer_pos": 1942}}
+3 {'set_register_perturbed: cand logits unchanged': True, 'set logits changed': True, 'tail_perturbed: cand+set logits unchanged': True, 'tail: answer changed': True, 'cand1_register_perturbed: cand2 and set changed': True, 'PASS': True}
+4 {'answer_logits_identical': True, 'head_outputs_changed': True, 'PASS': True}
+5 {'x1_rms': {'letter_logit_max_abs_change': 0.375, 'full_logit_max_abs_change': 5.390625}, 'x4_rms': {'letter_logit_max_abs_change': 0.375, 'full_logit_max_abs_change': 5.275390625}, 'registers_vs_no_registers_letter_logit_max_abs_diff': 1.0, 'PASS': True}
+Traceback (most recent call last):
+  File "/data/TSR/diag/2612100345/code/smoke8.py", line 172, in <module>
+    loss.backward()
+  File "/data/TSR/env/lib/python3.12/site-packages/torch/_tensor.py", line 623, in backward
+    torch.autograd.backward(
+  File "/data/TSR/env/lib/python3.12/site-packages/torch/autograd/__init__.py", line 395, in backward
+    _engine_run_backward(
+  File "/data/TSR/env/lib/python3.12/site-packages/torch/autograd/graph.py", line 1072, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/TSR/env/lib/python3.12/site-packages/torch/utils/checkpoint.py", line 1373, in unpack_hook
+    frame.check_recomputed_tensors_match(gid)
+  File "/data/TSR/env/lib/python3.12/site-packages/torch/utils/checkpoint.py", line 1038, in check_recomputed_tensors_match
+    raise CheckpointError(
+torch.utils.checkpoint.CheckpointError: torch.utils.checkpoint: A different number of tensors was saved during the original forward and recomputation.
+Number of tensors saved during forward: 56
+Number of tensors saved during recomputation: 55.
+
+Tip: To see a more detailed error message, either pass `debug=True` to
+`torch.utils.checkpoint.checkpoint(...)` or wrap the code block
+with `with torch.utils.checkpoint.set_checkpoint_debug_enabled(True):` to
+enable checkpoint‑debug mode globally.
+
+If this error occurs under torch.compile with automatic_dynamic_shapes enabled,
+it may be because the recomputation selected a different compiled graph than the
+forward pass (e.g., a dynamic graph instead of the original static graph).
+To fix this, either:
+  - Use torch._dynamo.mark_dynamic() to explicitly mark varying dimensions as
+    dynamic upfront, avoiding the static-to-dynamic transition.
+  - Call torch._C._dynamo.eval_frame._set_lru_cache(False) to disable LRU cache
+    reordering, which can change which graph is checked first between forward
+    and recompute.
+See https://github.com/pytorch/pytorch/issues/166926 for more details and
+workaround examples.
+

@@ -1,0 +1,445 @@
+{
+ "block": false,
+ "n_train_pairs": 108,
+ "templates_with_pairs": [
+  "T7_clock",
+  "T8_room_lag",
+  "T9_common_driver",
+  "T13_excitation"
+ ],
+ "per_template": {
+  "T6_alias": {
+   "feasible_items": 0,
+   "eligible_items": 128,
+   "chosen": 0,
+   "why_not": {
+    "no value in the plausible range flips a candidate while keeping >= 1 consistent and away from the boundary": 128
+   },
+   "pairs": 0,
+   "directions": {},
+   "flipped_candidate_new_label": {},
+   "values_from": {},
+   "values_to": [],
+   "state_by_value_end": {
+    "orig": {},
+    "variant": {}
+   },
+   "param_value_alone_AUROC": {
+    "y_und": 0.5,
+    "cand1": 0.5,
+    "cand2": 0.5
+   },
+   "param_value_alone_AUROC_within_pairs": {
+    "y_und": null
+   }
+  },
+  "T7_clock": {
+   "feasible_items": 96,
+   "eligible_items": 128,
+   "chosen": 30,
+   "why_not": {
+    "no value in the plausible range flips a candidate while keeping >= 1 consistent and away from the boundary": 32
+   },
+   "pairs": 30,
+   "directions": {
+    "11->10": 9,
+    "10->11": 7,
+    "11->01": 5,
+    "01->11": 9
+   },
+   "flipped_candidate_new_label": {
+    "->inconsistent": 14,
+    "->consistent": 16
+   },
+   "values_from": {
+    "16.0": 5,
+    "29.0": 2,
+    "21.0": 3,
+    "18.0": 2,
+    "11.0": 4,
+    "23.0": 1,
+    "12.0": 1,
+    "13.0": 2,
+    "20.0": 4,
+    "22.0": 1,
+    "17.0": 1,
+    "27.0": 1,
+    "8.0": 1,
+    "25.0": 1,
+    "9.0": 1
+   },
+   "values_to": [
+    5,
+    5,
+    5,
+    6,
+    6,
+    7,
+    7,
+    8,
+    9,
+    9,
+    9,
+    10,
+    10,
+    11,
+    22,
+    25,
+    26,
+    30,
+    30,
+    30,
+    31,
+    33,
+    37,
+    38,
+    38,
+    39,
+    40,
+    40,
+    40,
+    40
+   ],
+   "state_by_value_end": {
+    "orig": {
+     "11": 14,
+     "10": 7,
+     "01": 9
+    },
+    "variant": {
+     "10": 9,
+     "11": 16,
+     "01": 5
+    }
+   },
+   "param_value_alone_AUROC": {
+    "y_und": 0.6950320512820513,
+    "cand1": 0.5859912445278299,
+    "cand2": 0.6733462615815557
+   },
+   "param_value_alone_AUROC_within_pairs": {
+    "y_und": 0.9338888888888889
+   }
+  },
+  "T8_room_lag": {
+   "feasible_items": 47,
+   "eligible_items": 101,
+   "chosen": 30,
+   "why_not": {
+    "no value in the plausible range flips a candidate while keeping >= 1 consistent and away from the boundary": 54
+   },
+   "pairs": 30,
+   "directions": {
+    "11->10": 16,
+    "11->01": 14
+   },
+   "flipped_candidate_new_label": {
+    "->inconsistent": 30
+   },
+   "values_from": {
+    "20.0": 30
+   },
+   "values_to": [
+    6,
+    9,
+    9,
+    9,
+    9,
+    9,
+    10,
+    10,
+    10,
+    10,
+    11,
+    11,
+    11,
+    11,
+    12,
+    12,
+    12,
+    12,
+    12,
+    13,
+    13,
+    13,
+    14,
+    14,
+    14,
+    14,
+    15,
+    16,
+    16,
+    17
+   ],
+   "state_by_value_end": {
+    "orig": {
+     "11": 30
+    },
+    "variant": {
+     "10": 16,
+     "01": 14
+    }
+   },
+   "param_value_alone_AUROC": {
+    "y_und": 0.6807228915662651,
+    "cand1": 0.5983305036785512,
+    "cand2": 0.5962532299741602
+   },
+   "param_value_alone_AUROC_within_pairs": {
+    "y_und": 1.0
+   }
+  },
+  "T9_common_driver": {
+   "feasible_items": 18,
+   "eligible_items": 128,
+   "chosen": 18,
+   "why_not": {
+    "no value in the plausible range flips a candidate while keeping >= 1 consistent and away from the boundary": 110
+   },
+   "pairs": 18,
+   "directions": {
+    "11->01": 9,
+    "11->10": 9
+   },
+   "flipped_candidate_new_label": {
+    "->inconsistent": 18
+   },
+   "values_from": {
+    "0.3": 18
+   },
+   "values_to": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.06,
+    0.07,
+    0.08,
+    0.12,
+    0.14,
+    0.17
+   ],
+   "state_by_value_end": {
+    "orig": {
+     "11": 18
+    },
+    "variant": {
+     "01": 9,
+     "10": 9
+    }
+   },
+   "param_value_alone_AUROC": {
+    "y_und": 0.608433734939759,
+    "cand1": 0.5724898154804697,
+    "cand2": 0.5589349376114082
+   },
+   "param_value_alone_AUROC_within_pairs": {
+    "y_und": 1.0
+   }
+  },
+  "T10_polarity": {
+   "feasible_items": 0,
+   "eligible_items": 126,
+   "chosen": 0,
+   "why_not": {
+    "no value in the plausible range flips a candidate while keeping >= 1 consistent and away from the boundary": 126
+   },
+   "pairs": 0,
+   "directions": {},
+   "flipped_candidate_new_label": {},
+   "values_from": {},
+   "values_to": [],
+   "state_by_value_end": {
+    "orig": {},
+    "variant": {}
+   },
+   "param_value_alone_AUROC": {
+    "y_und": 0.5,
+    "cand1": 0.5,
+    "cand2": 0.5
+   },
+   "param_value_alone_AUROC_within_pairs": {
+    "y_und": null
+   }
+  },
+  "T13_excitation": {
+   "feasible_items": 35,
+   "eligible_items": 128,
+   "chosen": 30,
+   "why_not": {
+    "no value in the plausible range flips a candidate while keeping >= 1 consistent and away from the boundary": 93
+   },
+   "pairs": 30,
+   "directions": {
+    "11->10": 6,
+    "01->11": 11,
+    "10->11": 10,
+    "11->01": 3
+   },
+   "flipped_candidate_new_label": {
+    "->inconsistent": 9,
+    "->consistent": 21
+   },
+   "values_from": {
+    "0.5": 30
+   },
+   "values_to": [
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.05,
+    0.1,
+    0.1,
+    0.2,
+    0.25,
+    0.25,
+    0.25,
+    0.4,
+    0.95,
+    1.35,
+    1.4,
+    1.4,
+    1.6,
+    1.6,
+    1.8,
+    1.8,
+    1.95
+   ],
+   "state_by_value_end": {
+    "orig": {
+     "11": 9,
+     "01": 11,
+     "10": 10
+    },
+    "variant": {
+     "10": 6,
+     "11": 21,
+     "01": 3
+    }
+   },
+   "param_value_alone_AUROC": {
+    "y_und": 0.3293918918918919,
+    "cand1": 0.40545876887340304,
+    "cand2": 0.3591898297780651
+   },
+   "param_value_alone_AUROC_within_pairs": {
+    "y_und": 0.105
+   }
+  },
+  "T15_coincide": {
+   "feasible_items": 119,
+   "eligible_items": 160,
+   "chosen": 20,
+   "why_not": {
+    "no value in the plausible range flips a candidate while keeping >= 1 consistent and away from the boundary": 41
+   },
+   "pairs": 20,
+   "directions": {
+    "01->11": 4,
+    "11->10": 4,
+    "10->11": 5,
+    "11->01": 7
+   },
+   "flipped_candidate_new_label": {
+    "->consistent": 9,
+    "->inconsistent": 11
+   },
+   "values_from": {
+    "35.0": 1,
+    "24.0": 2,
+    "36.0": 1,
+    "72.0": 2,
+    "39.0": 1,
+    "54.0": 1,
+    "33.0": 1,
+    "15.0": 1,
+    "92.0": 1,
+    "20.0": 1,
+    "23.0": 1,
+    "21.0": 1,
+    "67.0": 1,
+    "34.0": 1,
+    "48.0": 1,
+    "30.0": 1,
+    "10.0": 1,
+    "31.0": 1
+   },
+   "values_to": [
+    10,
+    16,
+    19,
+    19,
+    21,
+    23,
+    26,
+    26,
+    27,
+    30,
+    34,
+    36,
+    37,
+    39,
+    45,
+    53,
+    67,
+    68,
+    75,
+    77
+   ],
+   "state_by_value_end": {
+    "orig": {
+     "01": 4,
+     "11": 11,
+     "10": 5
+    },
+    "variant": {
+     "11": 9,
+     "10": 4,
+     "01": 7
+    }
+   },
+   "param_value_alone_AUROC": {
+    "y_und": 0.545,
+    "cand1": 0.5626959247648903,
+    "cand2": 0.492831541218638
+   },
+   "param_value_alone_AUROC_within_pairs": {
+    "y_und": 0.545
+   }
+  }
+ },
+ "rule": {
+  "one parameter": {
+   "T6_alias": "noise standard deviation",
+   "T7_clock": "maximum clock offset of B (samples)",
+   "T8_room_lag": "maximum duct delay (hours)",
+   "T9_common_driver": "maximum change of the driver per step",
+   "T10_polarity": "pump ramp limit per minute",
+   "T13_excitation": "minimum |gain| of model (1)",
+   "T15_coincide": "campaign start week"
+  },
+  "eps": 0.01,
+  "flip_min": 0.05,
+  "cap_train": 30,
+  "cap_dev": 20,
+  "seed": 42
+ }
+}

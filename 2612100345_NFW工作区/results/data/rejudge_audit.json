@@ -1,0 +1,44 @@
+{
+ "rejudge": {
+  "T10_polarity": {
+   "agree": 160
+  },
+  "T11_wrap": {
+   "agree": 40
+  },
+  "T12_increments": {
+   "agree": 40
+  },
+  "T13_excitation": {
+   "agree": 160
+  },
+  "T14_tone": {
+   "agree": 40
+  },
+  "T15_coincide": {
+   "agree": 160
+  },
+  "T6_alias": {
+   "agree": 160
+  },
+  "T7_clock": {
+   "agree": 160
+  },
+  "T8_room_lag": {
+   "agree": 160
+  },
+  "T9_common_driver": {
+   "agree": 160
+  }
+ },
+ "excluded": {},
+ "exclusion_rule": "any candidate label differs from round 7 -> dropped; state 00 -> dropped",
+ "roles": {
+  "train": 739,
+  "idev6": 221,
+  "holdout": 120,
+  "dev15": 160,
+  "train_cf": 108,
+  "dev15_cf": 20
+ }
+}

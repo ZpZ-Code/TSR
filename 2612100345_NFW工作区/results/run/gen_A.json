@@ -1,0 +1,732 @@
+{
+ "arm": "A",
+ "ckpt": "ckpt_A_ep1.pt",
+ "n": 20,
+ "same_tokens": 20,
+ "max_prefill_diff": 0.03125,
+ "max_step_diff": 0.3125,
+ "argmax_mismatch_steps": 1,
+ "items": [
+  {
+   "id": "T15_coincide_0800",
+   "prefill_vs_eval_max_abs": 0.015625,
+   "cached_tokens": [
+    417,
+    271,
+    33,
+    13,
+    417,
+    271,
+    33,
+    13
+   ],
+   "nocache_tokens": [
+    417,
+    271,
+    33,
+    13,
+    417,
+    271,
+    33,
+    13
+   ],
+   "same_tokens": true,
+   "text": " B\n\nB. B\n\nB.",
+   "step_logit_max_abs_diff": [
+    0.078125,
+    0.068359375,
+    0.09375,
+    0.0703125,
+    0.125,
+    0.09375,
+    0.09375,
+    0.078125
+   ]
+  },
+  {
+   "id": "T15_coincide_0801",
+   "prefill_vs_eval_max_abs": 0.03125,
+   "cached_tokens": [
+    351,
+    271,
+    33,
+    13,
+    561,
+    6206,
+    557,
+    8613
+   ],
+   "nocache_tokens": [
+    351,
+    271,
+    33,
+    13,
+    561,
+    6206,
+    557,
+    8613
+   ],
+   "same_tokens": true,
+   "text": " C\n\nB. The shift was caused",
+   "step_logit_max_abs_diff": [
+    0.0625,
+    0.0625,
+    0.125,
+    0.0703125,
+    0.078125,
+    0.125,
+    0.125,
+    0.09375
+   ]
+  },
+  {
+   "id": "T15_coincide_0802",
+   "prefill_vs_eval_max_abs": 0.03125,
+   "cached_tokens": [
+    417,
+    271,
+    33,
+    13,
+    417,
+    271,
+    33,
+    13
+   ],
+   "nocache_tokens": [
+    417,
+    271,
+    33,
+    13,
+    417,
+    271,
+    33,
+    13
+   ],
+   "same_tokens": true,
+   "text": " B\n\nB. B\n\nB.",
+   "step_logit_max_abs_diff": [
+    0.078125,
+    0.125,
+    0.078125,
+    0.09375,
+    0.109375,
+    0.125,
+    0.125,
+    0.125
+   ]
+  },
+  {
+   "id": "T15_coincide_0803",
+   "prefill_vs_eval_max_abs": 0.03125,
+   "cached_tokens": [
+    417,
+    271,
+    33,
+    13,
+    417,
+    271,
+    33,
+    13
+   ],
+   "nocache_tokens": [
+    417,
+    271,
+    33,
+    13,
+    417,
+    271,
+    33,
+    13
+   ],
+   "same_tokens": true,
+   "text": " B\n\nB. B\n\nB.",
+   "step_logit_max_abs_diff": [
+    0.125,
+    0.09375,
+    0.125,
+    0.078125,
+    0.125,
+    0.0625,
+    0.09375,
+    0.0703125
+   ]
+  },
+  {
+   "id": "T15_coincide_0804",
+   "prefill_vs_eval_max_abs": 0.03125,
+   "cached_tokens": [
+    351,
+    271,
+    33,
+    13,
+    561,
+    41424,
+    579,
+    3240
+   ],
+   "nocache_tokens": [
+    351,
+    271,
+    33,
+    13,
+    561,
+    41424,
+    579,
+    3240
+   ],
+   "same_tokens": true,
+   "text": " C\n\nB. The competitor's price",
+   "step_logit_max_abs_diff": [
+    0.125,
+    0.078125,
+    0.078125,
+    0.0703125,
+    0.078125,
+    0.09375,
+    0.125,
+    0.078125
+   ]
+  },
+  {
+   "id": "T15_coincide_0805",
+   "prefill_vs_eval_max_abs": 0.03125,
+   "cached_tokens": [
+    357,
+    271,
+    32,
+    13,
+    357,
+    198,
+    33,
+    13
+   ],
+   "nocache_tokens": [
+    357,
+    271,
+    32,
+    13,
+    357,
+    198,
+    33,
+    13
+   ],
+   "same_tokens": true,
+   "text": " A\n\nA. A\nB.",
+   "step_logit_max_abs_diff": [
+    0.078125,
+    0.09375,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.09375,
+    0.125,
+    "ARGMAX_MISMATCH"
+   ]
+  },
+  {
+   "id": "T15_coincide_0806",
+   "prefill_vs_eval_max_abs": 0.015625,
+   "cached_tokens": [
+    351,
+    271,
+    33,
+    13,
+    561,
+    41424,
+    579,
+    3240
+   ],
+   "nocache_tokens": [
+    351,
+    271,
+    33,
+    13,
+    561,
+    41424,
+    579,
+    3240
+   ],
+   "same_tokens": true,
+   "text": " C\n\nB. The competitor's price",
+   "step_logit_max_abs_diff": [
+    0.0703125,
+    0.125,
+    0.09375,
+    0.125,
+    0.078125,
+    0.09375,
+    0.125,
+    0.078125
+   ]
+  },
+  {
+   "id": "T15_coincide_0807",
+   "prefill_vs_eval_max_abs": 0.015625,
+   "cached_tokens": [
+    351,
+    271,
+    33,
+    13,
+    561,
+    6206,
+    557,
+    8613
+   ],
+   "nocache_tokens": [
+    351,
+    271,
+    33,
+    13,
+    561,
+    6206,
+    557,
+    8613
+   ],
+   "same_tokens": true,
+   "text": " C\n\nB. The shift was caused",
+   "step_logit_max_abs_diff": [
+    0.068359375,
+    0.0625,
+    0.09375,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.078125
+   ]
+  },
+  {
+   "id": "T15_coincide_0808",
+   "prefill_vs_eval_max_abs": 0.03125,
+   "cached_tokens": [
+    357,
+    271,
+    32,
+    13,
+    357,
+    198,
+    33,
+    13
+   ],
+   "nocache_tokens": [
+    357,
+    271,
+    32,
+    13,
+    357,
+    198,
+    33,
+    13
+   ],
+   "same_tokens": true,
+   "text": " A\n\nA. A\nB.",
+   "step_logit_max_abs_diff": [
+    0.125,
+    0.09375,
+    0.125,
+    0.1015625,
+    0.125,
+    0.09375,
+    0.125,
+    0.125
+   ]
+  },
+  {
+   "id": "T15_coincide_0809",
+   "prefill_vs_eval_max_abs": 0.015625,
+   "cached_tokens": [
+    357,
+    271,
+    32,
+    13,
+    357,
+    198,
+    33,
+    13
+   ],
+   "nocache_tokens": [
+    357,
+    271,
+    32,
+    13,
+    357,
+    198,
+    33,
+    13
+   ],
+   "same_tokens": true,
+   "text": " A\n\nA. A\nB.",
+   "step_logit_max_abs_diff": [
+    0.125,
+    0.0859375,
+    0.125,
+    0.125,
+    0.125,
+    0.078125,
+    0.109375,
+    0.0625
+   ]
+  },
+  {
+   "id": "T15_coincide_0810",
+   "prefill_vs_eval_max_abs": 0.03125,
+   "cached_tokens": [
+    351,
+    271,
+    33,
+    13,
+    561,
+    6206,
+    557,
+    8613
+   ],
+   "nocache_tokens": [
+    351,
+    271,
+    33,
+    13,
+    561,
+    6206,
+    557,
+    8613
+   ],
+   "same_tokens": true,
+   "text": " C\n\nB. The shift was caused",
+   "step_logit_max_abs_diff": [
+    0.09375,
+    0.09375,
+    0.125,
+    0.125,
+    0.125,
+    0.125,
+    0.09375,
+    0.125
+   ]
+  },
+  {
+   "id": "T15_coincide_0811",
+   "prefill_vs_eval_max_abs": 0.03125,
+   "cached_tokens": [
+    417,
+    271,
+    33,
+    13,
+    417,
+    271,
+    33,
+    13
+   ],
+   "nocache_tokens": [
+    417,
+    271,
+    33,
+    13,
+    417,
+    271,
+    33,
+    13
+   ],
+   "same_tokens": true,
+   "text": " B\n\nB. B\n\nB.",
+   "step_logit_max_abs_diff": [
+    0.125,
+    0.09375,
+    0.09375,
+    0.078125,
+    0.09765625,
+    0.078125,
+    0.125,
+    0.125
+   ]
+  },
+  {
+   "id": "T15_coincide_0812",
+   "prefill_vs_eval_max_abs": 0.03125,
+   "cached_tokens": [
+    417,
+    271,
+    33,
+    13,
+    561,
+    41424,
+    579,
+    3240
+   ],
+   "nocache_tokens": [
+    417,
+    271,
+    33,
+    13,
+    561,
+    41424,
+    579,
+    3240
+   ],
+   "same_tokens": true,
+   "text": " B\n\nB. The competitor's price",
+   "step_logit_max_abs_diff": [
+    0.0625,
+    0.09375,
+    0.09375,
+    0.09375,
+    0.09375,
+    0.09375,
+    0.125,
+    0.125
+   ]
+  },
+  {
+   "id": "T15_coincide_0813",
+   "prefill_vs_eval_max_abs": 0.03125,
+   "cached_tokens": [
+    351,
+    271,
+    33,
+    13,
+    561,
+    41424,
+    579,
+    3240
+   ],
+   "nocache_tokens": [
+    351,
+    271,
+    33,
+    13,
+    561,
+    41424,
+    579,
+    3240
+   ],
+   "same_tokens": true,
+   "text": " C\n\nB. The competitor's price",
+   "step_logit_max_abs_diff": [
+    0.0625,
+    0.078125,
+    0.125,
+    0.125,
+    0.125,
+    0.3125,
+    0.25,
+    0.25390625
+   ]
+  },
+  {
+   "id": "T15_coincide_0814",
+   "prefill_vs_eval_max_abs": 0.03125,
+   "cached_tokens": [
+    417,
+    271,
+    33,
+    13,
+    417,
+    271,
+    33,
+    13
+   ],
+   "nocache_tokens": [
+    417,
+    271,
+    33,
+    13,
+    417,
+    271,
+    33,
+    13
+   ],
+   "same_tokens": true,
+   "text": " B\n\nB. B\n\nB.",
+   "step_logit_max_abs_diff": [
+    0.125,
+    0.09375,
+    0.125,
+    0.09375,
+    0.125,
+    0.064453125,
+    0.125,
+    0.0625
+   ]
+  },
+  {
+   "id": "T15_coincide_0815",
+   "prefill_vs_eval_max_abs": 0.03125,
+   "cached_tokens": [
+    357,
+    271,
+    32,
+    13,
+    357,
+    198,
+    33,
+    13
+   ],
+   "nocache_tokens": [
+    357,
+    271,
+    32,
+    13,
+    357,
+    198,
+    33,
+    13
+   ],
+   "same_tokens": true,
+   "text": " A\n\nA. A\nB.",
+   "step_logit_max_abs_diff": [
+    0.125,
+    0.0625,
+    0.125,
+    0.125,
+    0.09375,
+    0.125,
+    0.125,
+    0.07421875
+   ]
+  },
+  {
+   "id": "T15_coincide_0816",
+   "prefill_vs_eval_max_abs": 0.03125,
+   "cached_tokens": [
+    357,
+    271,
+    32,
+    13,
+    357,
+    198,
+    33,
+    13
+   ],
+   "nocache_tokens": [
+    357,
+    271,
+    32,
+    13,
+    357,
+    198,
+    33,
+    13
+   ],
+   "same_tokens": true,
+   "text": " A\n\nA. A\nB.",
+   "step_logit_max_abs_diff": [
+    0.0625,
+    0.0625,
+    0.078125,
+    0.09375,
+    0.125,
+    0.125,
+    0.125,
+    0.078125
+   ]
+  },
+  {
+   "id": "T15_coincide_0817",
+   "prefill_vs_eval_max_abs": 0.03125,
+   "cached_tokens": [
+    417,
+    271,
+    33,
+    13,
+    417,
+    271,
+    33,
+    13
+   ],
+   "nocache_tokens": [
+    417,
+    271,
+    33,
+    13,
+    417,
+    271,
+    33,
+    13
+   ],
+   "same_tokens": true,
+   "text": " B\n\nB. B\n\nB.",
+   "step_logit_max_abs_diff": [
+    0.125,
+    0.09375,
+    0.125,
+    0.09375,
+    0.125,
+    0.078125,
+    0.0859375,
+    0.078125
+   ]
+  },
+  {
+   "id": "T15_coincide_0818",
+   "prefill_vs_eval_max_abs": 0.03125,
+   "cached_tokens": [
+    357,
+    271,
+    32,
+    13,
+    357,
+    198,
+    33,
+    13
+   ],
+   "nocache_tokens": [
+    357,
+    271,
+    32,
+    13,
+    357,
+    198,
+    33,
+    13
+   ],
+   "same_tokens": true,
+   "text": " A\n\nA. A\nB.",
+   "step_logit_max_abs_diff": [
+    0.125,
+    0.0625,
+    0.09375,
+    0.09375,
+    0.125,
+    0.125,
+    0.09375,
+    0.09375
+   ]
+  },
+  {
+   "id": "T15_coincide_0819",
+   "prefill_vs_eval_max_abs": 0.015625,
+   "cached_tokens": [
+    357,
+    271,
+    32,
+    13,
+    357,
+    198,
+    33,
+    13
+   ],
+   "nocache_tokens": [
+    357,
+    271,
+    32,
+    13,
+    357,
+    198,
+    33,
+    13
+   ],
+   "same_tokens": true,
+   "text": " A\n\nA. A\nB.",
+   "step_logit_max_abs_diff": [
+    0.125,
+    0.078125,
+    0.125,
+    0.125,
+    0.125,
+    0.103515625,
+    0.125,
+    0.09375
+   ]
+  }
+ ]
+}

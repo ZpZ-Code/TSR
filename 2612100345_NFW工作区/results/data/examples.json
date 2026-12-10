@@ -1,0 +1,192 @@
+{
+ "T6_alias": {
+  "context": "A vibration sensor samples a rotating machine exactly once per second (t = 0, 1, 2, ... seconds; 56 samples). The vibration is a pure sinusoid at the machine's rotation frequency, plus a constant offset and Gaussian measurement noise (standard deviation 0.1). According to the maintenance log the machine was running at one of two speeds: 1.55 Hz or 0.05 Hz. Consistency rule: a frequency is consistent with the data if a least-squares fit of a constant offset plus a sinusoid at that frequency (amplitude and phase free) leaves a residual sum of squares of at most sd^2 x Q(n - 3), where sd is the noise standard deviation, n = 56 is the number of samples and Q(m) is the 99.9% quantile of the chi-square distribution with m degrees of freedom; here this bound is 0.906.",
+  "question": "At which rotation frequency was the machine running during this recording?",
+  "options": [
+   "A. Cannot be determined from the given data",
+   "B. 1.55 Hz",
+   "C. 0.05 Hz"
+  ],
+  "state": "01"
+ },
+ "T7_clock": {
+  "context": "Two seismic sensors A and B record ground motion from the same earthquake, sampled every 0.01 s (140 samples each). Each series is shown on its own sensor's clock. Sensor A's clock is exact; sensor B's clock has an unknown constant offset of at most 18 samples (in either direction). The wave arrival is the first clear motion above the background noise (noise standard deviation 0.05). The true arrival times at A and B are not equal. Consistency rule: on each sensor the arrival sample is the first sample whose absolute value exceeds 0.5 (ten noise standard deviations); an answer is consistent if some constant clock offset of B within the stated bound makes it true.",
+  "question": "Which sensor did the wave reach first?",
+  "options": [
+   "A. Cannot be determined from the given data",
+   "B. The wave reached sensor A first",
+   "C. The wave reached sensor B first"
+  ],
+  "state": "10",
+  "cf_example": {
+   "orig_id": "T7_clock_0243",
+   "variant": {
+    "param": "maximum clock offset of B (samples)",
+    "from": 16.0,
+    "to": 7,
+    "flipped": [
+     "The wave reached sensor A first"
+    ],
+    "flip_idx": [
+     1
+    ],
+    "direction": "11->10"
+   },
+   "orig_state": "11",
+   "variant_state": "10",
+   "variant_context": "Two seismic sensors A and B record ground motion from the same earthquake, sampled every 0.01 s (131 samples each). Each series is shown on its own sensor's clock. Sensor A's clock is exact; sensor B's clock has an unknown constant offset of at most 7 samples (in either direction). The wave arrival is the first clear motion above the background noise (noise standard deviation 0.05). The true arrival times at A and B are not equal. Consistency rule: on each sensor the arrival sample is the first sample whose absolute value exceeds 0.5 (ten noise standard deviations); an answer is consistent if some constant clock offset of B within the stated bound makes it true."
+  }
+ },
+ "T8_room_lag": {
+  "context": "Hourly air temperatures (deg C) in two rooms of an office building over 4 days (96 hours). Heat reaches one room through a duct from the other, so one room's temperature is an exact delayed copy of the other's, with a delay between 1 and 20 hours; each sensor adds independent Gaussian noise (standard deviation 0.05). Consistency rule: a room is consistent with leading if, for some delay d in the stated range, the sum over the overlapping hours of (follower(t) - leader(t - d))^2 is at most 2 x sd^2 x Q(n - d), where sd is the sensor noise standard deviation, n is the number of hours and Q(m) is the 99.9% quantile of the chi-square distribution with m degrees of freedom.",
+  "question": "Which room's temperature leads?",
+  "options": [
+   "A. Cannot be determined from the given data",
+   "B. Room 2 leads (Room 1 follows it)",
+   "C. Room 1 leads (Room 2 follows it)"
+  ],
+  "state": "01",
+  "cf_example": {
+   "orig_id": "T8_room_lag_0478",
+   "variant": {
+    "param": "maximum duct delay (hours)",
+    "from": 20.0,
+    "to": 10,
+    "flipped": [
+     "Room 1 leads (Room 2 follows it)"
+    ],
+    "flip_idx": [
+     1
+    ],
+    "direction": "11->10"
+   },
+   "orig_state": "11",
+   "variant_state": "10",
+   "variant_context": "Hourly air temperatures (deg C) in two rooms of an office building over 3 days (72 hours). Heat reaches one room through a duct from the other, so one room's temperature is an exact delayed copy of the other's, with a delay between 1 and 10 hours; each sensor adds independent Gaussian noise (standard deviation 0.05). Consistency rule: a room is consistent with leading if, for some delay d in the stated range, the sum over the overlapping hours of (follower(t) - leader(t - d))^2 is at most 2 x sd^2 x Q(n - d), where sd is the sensor noise standard deviation, n is the number of hours and Q(m) is the 99.9% quantile of the chi-square distribution with m degrees of freedom."
+  }
+ },
+ "T9_common_driver": {
+  "context": "Two process variables X and Y in a chemical plant (177 steps, measurement noise standard deviation 0.05). Exactly one of two structures holds: (1) X directly drives Y: Y(t) = X(t - d) for a fixed delay d between 1 and 15 steps; or (2) X has no effect on Y, and both follow an unmeasured upstream variable Z that changes by at most 0.3 per step: X(t) = Z(t) and Y(t) = Z(t - d) for a fixed delay d between 1 and 15 steps. Operators sometimes clamp X at a fixed setpoint for a while; a clamp shows as a flat segment in X and changes X only, not Z. Consistency rule: structure (1) is consistent if, for some delay d in the stated range, the sum over the overlapping steps of (Y(t) - X(t - d))^2 is at most 2 x sd^2 x Q(n - d), where sd is the measurement noise standard deviation, n is the number of steps and Q(m) is the 99.9% quantile of the chi-square distribution with m degrees of freedom; structure (2) is consistent if no step-to-step change of Y exceeds the driver's maximum change plus six noise standard deviations, i.e. 0.3 + 6 x 0.05 = 0.600.",
+  "question": "Does X directly drive Y?",
+  "options": [
+   "A. X directly drives Y",
+   "B. X does not affect Y; both follow an unmeasured common driver",
+   "C. Cannot be determined from the given data"
+  ],
+  "state": "10",
+  "cf_example": {
+   "orig_id": "T9_common_driver_0636",
+   "variant": {
+    "param": "maximum change of the driver per step",
+    "from": 0.3,
+    "to": 0.05,
+    "flipped": [
+     "X does not affect Y; both follow an unmeasured common driver"
+    ],
+    "flip_idx": [
+     0
+    ],
+    "direction": "11->01"
+   },
+   "orig_state": "11",
+   "variant_state": "01",
+   "variant_context": "Two process variables X and Y in a chemical plant (160 steps, measurement noise standard deviation 0.05). Exactly one of two structures holds: (1) X directly drives Y: Y(t) = X(t - d) for a fixed delay d between 1 and 15 steps; or (2) X has no effect on Y, and both follow an unmeasured upstream variable Z that changes by at most 0.05 per step: X(t) = Z(t) and Y(t) = Z(t - d) for a fixed delay d between 1 and 15 steps. Operators sometimes clamp X at a fixed setpoint for a while; a clamp shows as a flat segment in X and changes X only, not Z. Consistency rule: structure (1) is consistent if, for some delay d in the stated range, the sum over the overlapping steps of (Y(t) - X(t - d))^2 is at most 2 x sd^2 x Q(n - d), where sd is the measurement noise standard deviation, n is the number of steps and Q(m) is the 99.9% quantile of the chi-square distribution with m degrees of freedom; structure (2) is consistent if no step-to-step change of Y exceeds the driver's maximum change plus six noise standard deviations, i.e. 0.05 + 6 x 0.05 = 0.350."
+  }
+ },
+ "T10_polarity": {
+  "context": "A flow meter on a water main was re-wired during maintenance and its polarity is now unknown: the logged value is either +flow or -flow, plus an unknown constant zero offset, plus Gaussian noise (standard deviation 0.05). 135 readings, one per minute. Physics of this main: the flow can only rise gradually (by at most 0.1 per minute, because the pumps ramp up slowly), but it can drop abruptly when a valve closes. Consistency rule: 'end' and 'start' mean the mean of the last 5 and of the first 5 readings; a polarity is consistent if, after undoing it, no one-minute increase of the logged flow exceeds the ramp limit plus six noise standard deviations, i.e. 0.1 + 6 x 0.05 = 0.400; an answer is consistent if a consistent polarity makes it true.",
+  "question": "Compare the flow at the end of the record with the flow at the start.",
+  "options": [
+   "A. Cannot be determined from the given data",
+   "B. The flow at the end of the record is lower than at the start",
+   "C. The flow at the end of the record is higher than at the start"
+  ],
+  "state": "01"
+ },
+ "T13_excitation": {
+  "context": "A heat exchanger: the cooling-valve opening (%, logged exactly) and the outlet temperature (deg C, Gaussian noise standard deviation 0.1) were recorded for 73 minutes. Exactly one of two models holds: (1) temperature(t) = c + k * valve(t) with an unknown constant c and an unknown gain k with 0.5 <= |k| <= 3.0; or (2) temperature(t) = c (the valve has no effect). No other disturbance acts on the temperature. Consistency rule: a model is consistent if its least-squares fit (constant c free; for model (1) the gain is searched over 251 evenly spaced values from 0.5 to 3 and the same on the negative side) leaves a residual sum of squares of at most sd^2 x Q(n - p), where sd is the temperature noise standard deviation, n = 73 is the number of minutes, p = 2 for model (1) and 1 for model (2), and Q(m) is the 99.9% quantile of the chi-square distribution with m degrees of freedom; here the bounds are 1.136 for model (1) and 1.148 for model (2).",
+  "question": "Does the valve opening affect the outlet temperature?",
+  "options": [
+   "A. The valve opening affects the outlet temperature",
+   "B. Cannot be determined from the given data",
+   "C. The valve opening has no effect on the outlet temperature"
+  ],
+  "state": "10",
+  "cf_example": {
+   "orig_id": "T13_excitation_0563",
+   "variant": {
+    "param": "minimum |gain| of model (1)",
+    "from": 0.5,
+    "to": 1.6,
+    "flipped": [
+     "The valve opening affects the outlet temperature"
+    ],
+    "flip_idx": [
+     1
+    ],
+    "direction": "11->10"
+   },
+   "orig_state": "11",
+   "variant_state": "10",
+   "variant_context": "A heat exchanger: the cooling-valve opening (%, logged exactly) and the outlet temperature (deg C, Gaussian noise standard deviation 0.1) were recorded for 110 minutes. Exactly one of two models holds: (1) temperature(t) = c + k * valve(t) with an unknown constant c and an unknown gain k with 1.6 <= |k| <= 3.0; or (2) temperature(t) = c (the valve has no effect). No other disturbance acts on the temperature. Consistency rule: a model is consistent if its least-squares fit (constant c free; for model (1) the gain is searched over 251 evenly spaced values from 1.6 to 3 and the same on the negative side) leaves a residual sum of squares of at most sd^2 x Q(n - p), where sd is the temperature noise standard deviation, n = 110 is the number of minutes, p = 2 for model (1) and 1 for model (2), and Q(m) is the 99.9% quantile of the chi-square distribution with m degrees of freedom; here the bounds are 1.592 for model (1) and 1.604 for model (2)."
+  }
+ },
+ "T15_coincide": {
+  "context": "Weekly sales of a product for 104 weeks (week 0 is the first value; Gaussian noise standard deviation 0.2). The sales level shifted once by at least 1.0 (up or down) and is otherwise constant. Exactly one of two events caused the shift, and the shift starts in the same week as its cause: our advertising campaign, which started in week 39; or a competitor's price change, whose exact week is unknown but was between week 89 and week 93 (inclusive). Consistency rule: a shift starting in week t0 is consistent if fitting one constant level before week t0 and another constant level from week t0 on leaves a residual sum of squares of at most sd^2 x Q(n - 2) and the fitted shift has magnitude at least 0.4 (the stated minimum shift minus three noise standard deviations), where sd is the noise standard deviation, n = 104 is the number of weeks and Q(m) is the 99.9% quantile of the chi-square distribution with m degrees of freedom; here the bound is 6.075. A cause is consistent if some week it allows gives a consistent shift.",
+  "question": "Which event caused the sales shift?",
+  "options": [
+   "A. The shift was caused by the competitor's price change",
+   "B. Cannot be determined from the given data",
+   "C. The shift was caused by our advertising campaign"
+  ],
+  "state": "01",
+  "cf_example": {
+   "orig_id": "T15_coincide_0842",
+   "variant": {
+    "param": "campaign start week",
+    "from": 35.0,
+    "to": 39,
+    "flipped": [
+     "The shift was caused by our advertising campaign"
+    ],
+    "flip_idx": [
+     0
+    ],
+    "direction": "01->11"
+   },
+   "orig_state": "01",
+   "variant_state": "11",
+   "variant_context": "Weekly sales of a product for 60 weeks (week 0 is the first value; Gaussian noise standard deviation 0.2). The sales level shifted once by at least 1.0 (up or down) and is otherwise constant. Exactly one of two events caused the shift, and the shift starts in the same week as its cause: our advertising campaign, which started in week 39; or a competitor's price change, whose exact week is unknown but was between week 35 and week 39 (inclusive). Consistency rule: a shift starting in week t0 is consistent if fitting one constant level before week t0 and another constant level from week t0 on leaves a residual sum of squares of at most sd^2 x Q(n - 2) and the fitted shift has magnitude at least 0.4 (the stated minimum shift minus three noise standard deviations), where sd is the noise standard deviation, n = 60 is the number of weeks and Q(m) is the 99.9% quantile of the chi-square distribution with m degrees of freedom; here the bound is 3.882. A cause is consistent if some week it allows gives a consistent shift."
+  }
+ },
+ "T11_wrap": {
+  "context": "A production-line part counter has a 3-digit display: it counts up and wraps from 999 back to 000. It is read once per hour (59 readings, exact, no noise). The line never produces more than 3000 parts per hour, and the counter never counts down. Consistency rule: an answer is consistent if some sequence of hourly production counts that respects the stated limits reproduces every reading.",
+  "question": "How many parts were produced between the first and the last reading, compared with 30280?",
+  "options": [
+   "A. Cannot be determined from the given data",
+   "B. At most 30280 parts were produced over the record",
+   "C. More than 30280 parts were produced over the record"
+  ],
+  "state": "01"
+ },
+ "T12_increments": {
+  "context": "A reservoir's daily level CHANGES (in m, exact, from the inflow/outflow meters) are given for 74 days. The level gauge itself was broken; the level at the start of the record was between 39.3 m and 44.3 m. Consistency rule: an answer is consistent if some starting level in the stated interval makes it true; the level on each day is the starting level plus the sum of the changes so far.",
+  "question": "Did the reservoir level exceed 40.0 m during the record (including the start)?",
+  "options": [
+   "A. The level exceeded 40.0 m at some point",
+   "B. Cannot be determined from the given data",
+   "C. The level never exceeded 40.0 m"
+  ],
+  "state": "10"
+ },
+ "T14_tone": {
+  "context": "A vibration sensor on a pump (135 samples, one per second). A damaged bearing would add a tone at exactly 0.203 cycles per sample with amplitude at least 0.3 (phase unknown); a healthy bearing adds nothing. Besides a constant offset, the only other content is Gaussian sensor noise whose standard deviation is not known exactly, only that it is at most 0.5. Consistency rule: 'present' is consistent if a least-squares fit of a constant offset plus the tone (amplitude at least the stated minimum, phase free) leaves a residual sum of squares of at most sd^2 x Q(n - 3), and 'absent' is consistent if a constant fit leaves at most sd^2 x Q(n - 1), with sd the largest allowed noise standard deviation, n = 135 the number of samples and Q(m) the 99.9% quantile of the chi-square distribution with m degrees of freedom; here the bounds are 46.988 and 47.583.",
+  "question": "Is the bearing tone present in this record?",
+  "options": [
+   "A. The bearing tone (amplitude at least 0.3) is present",
+   "B. The bearing tone is absent",
+   "C. Cannot be determined from the given data"
+  ],
+  "state": "10"
+ }
+}

@@ -1,0 +1,7 @@
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights:  56%|█████▋    | 241/427 [00:00<00:00, 2368.64it/s]Loading weights: 100%|██████████| 427/427 [00:00<00:00, 2333.56it/s]
+/data/TSR/diag/2612100345/code/nfw.py:78: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  out, stats = [], {"emb_mean_rms": float(mu.pow(2).mean().sqrt()), "emb_token_rms_median": float(tgt),
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+GEN_DONE B {'arm': 'B', 'ckpt': 'ckpt_B_ep1.pt', 'n': 20, 'same_tokens': 18, 'max_prefill_diff': 0.0625, 'max_step_diff': 0.45703125, 'argmax_mismatch_steps': 2}

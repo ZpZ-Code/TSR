@@ -1,0 +1,80 @@
+{
+ "info": {
+  "arm": "B",
+  "register_init": {
+   "emb_mean_rms": 0.004915289580821991,
+   "emb_token_rms_median": 0.012884457595646381,
+   "emb_token_norm_median": 0.651907742023468,
+   "seed": 42,
+   "reg_c_norm": 0.6511296033859253,
+   "reg_s_norm": 0.6502917408943176,
+   "reg_c_rms": 0.012869078665971756,
+   "reg_s_rms": 0.012852517887949944
+  },
+  "unfrozen_layers": [],
+  "layer_types": [],
+  "n_unfrozen_original_params": 0,
+  "n_new_params": 28165,
+  "n_frozen_tensors": 426,
+  "base_model_sha256": "9c5a46ab3f0764725189e9ec881b85847fdb7208e99fdbde0917ecda80b64202",
+  "frozen_hash_sec": 41.3,
+  "frozen_unchanged": true,
+  "frozen_sha256": "aaf01ae28c1d39cb689ab071d25a41a9f12d42ebfb92217ed2df023bcccb6604",
+  "selected_epoch": 1,
+  "selected_ckpt_sha256": "8fadf33f3e9228ec2980e530e2844eef8de64f84d781bcf324633f5510451875"
+ },
+ "epochs": [
+  {
+   "epoch": 1,
+   "dev15_BA": 0.30625,
+   "dev15_counts": {
+    "A": [
+     30,
+     80
+    ],
+    "U": [
+     19,
+     80
+    ]
+   },
+   "idev6_BA": 0.3303030303030303,
+   "steps": 108,
+   "train_sec": 1105.9,
+   "eval_sec": 122.3,
+   "weight_update": {},
+   "reg_norms": {
+    "reg_c": 0.6912702918052673,
+    "reg_s": 0.6754330396652222
+   }
+  },
+  {
+   "epoch": 2,
+   "dev15_BA": 0.29375,
+   "dev15_counts": {
+    "A": [
+     30,
+     80
+    ],
+    "U": [
+     17,
+     80
+    ]
+   },
+   "idev6_BA": 0.4082719082719083,
+   "steps": 108,
+   "train_sec": 1054.6,
+   "eval_sec": 120.8,
+   "weight_update": {},
+   "reg_norms": {
+    "reg_c": 0.714016318321228,
+    "reg_s": 0.6889888644218445
+   }
+  }
+ ],
+ "timing": {
+  "setup_sec": 56.2,
+  "final_eval_sec": 29.9,
+  "total_min": 42.25,
+  "peak_GB": 10.17
+ }
+}

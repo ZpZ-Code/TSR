@@ -1,0 +1,164 @@
+{
+ "info": {
+  "arm": "A",
+  "register_init": {
+   "emb_mean_rms": 0.004915289580821991,
+   "emb_token_rms_median": 0.012884457595646381,
+   "emb_token_norm_median": 0.651907742023468,
+   "seed": 42,
+   "reg_c_norm": 0.6511296033859253,
+   "reg_s_norm": 0.6502917408943176,
+   "reg_c_rms": 0.012869078665971756,
+   "reg_s_rms": 0.012852517887949944
+  },
+  "unfrozen_layers": [
+   12,
+   13,
+   14,
+   15,
+   20,
+   21,
+   22,
+   23
+  ],
+  "layer_types": [
+   "linear_attention",
+   "linear_attention",
+   "linear_attention",
+   "full_attention",
+   "linear_attention",
+   "linear_attention",
+   "linear_attention",
+   "full_attention"
+  ],
+  "n_unfrozen_original_params": 892512384,
+  "n_new_params": 28165,
+  "n_frozen_tensors": 320,
+  "base_model_sha256": "9c5a46ab3f0764725189e9ec881b85847fdb7208e99fdbde0917ecda80b64202",
+  "frozen_hash_sec": 33.1,
+  "frozen_unchanged": true,
+  "frozen_sha256": "13878e004de48e9dcaecbf37cec86b71caaf1ca876cf68ef3b748406adbb3854",
+  "selected_epoch": 1,
+  "selected_ckpt_sha256": "3c973c0bf60509697c4a7045d0f98cc1c0bfc2a509b2380cfc8f15b1b09b103f"
+ },
+ "epochs": [
+  {
+   "epoch": 1,
+   "dev15_BA": 0.36250000000000004,
+   "dev15_counts": {
+    "A": [
+     9,
+     80
+    ],
+    "U": [
+     49,
+     80
+    ]
+   },
+   "idev6_BA": 0.4313267813267813,
+   "steps": 108,
+   "train_sec": 1248.3,
+   "eval_sec": 118.2,
+   "weight_update": {
+    "layers[12]": {
+     "rel_change": 0.008296708556488628,
+     "type": "linear_attention"
+    },
+    "layers[13]": {
+     "rel_change": 0.008237963231874767,
+     "type": "linear_attention"
+    },
+    "layers[14]": {
+     "rel_change": 0.008252986385214309,
+     "type": "linear_attention"
+    },
+    "layers[15]": {
+     "rel_change": 0.008534341218930808,
+     "type": "full_attention"
+    },
+    "layers[20]": {
+     "rel_change": 0.007038046496493287,
+     "type": "linear_attention"
+    },
+    "layers[21]": {
+     "rel_change": 0.006851930116508223,
+     "type": "linear_attention"
+    },
+    "layers[22]": {
+     "rel_change": 0.006606351712081743,
+     "type": "linear_attention"
+    },
+    "layers[23]": {
+     "rel_change": 0.007185376554669143,
+     "type": "full_attention"
+    }
+   },
+   "reg_norms": {
+    "reg_c": 0.6733027696609497,
+    "reg_s": 0.6700965166091919
+   }
+  },
+  {
+   "epoch": 2,
+   "dev15_BA": 0.28125,
+   "dev15_counts": {
+    "A": [
+     45,
+     80
+    ],
+    "U": [
+     0,
+     80
+    ]
+   },
+   "idev6_BA": 0.5841523341523341,
+   "steps": 108,
+   "train_sec": 1174.3,
+   "eval_sec": 82.0,
+   "weight_update": {
+    "layers[12]": {
+     "rel_change": 0.014603541971098638,
+     "type": "linear_attention"
+    },
+    "layers[13]": {
+     "rel_change": 0.013954097535800552,
+     "type": "linear_attention"
+    },
+    "layers[14]": {
+     "rel_change": 0.013604954234197936,
+     "type": "linear_attention"
+    },
+    "layers[15]": {
+     "rel_change": 0.014081441910744993,
+     "type": "full_attention"
+    },
+    "layers[20]": {
+     "rel_change": 0.010034090358973943,
+     "type": "linear_attention"
+    },
+    "layers[21]": {
+     "rel_change": 0.009264048446716584,
+     "type": "linear_attention"
+    },
+    "layers[22]": {
+     "rel_change": 0.008898650277733915,
+     "type": "linear_attention"
+    },
+    "layers[23]": {
+     "rel_change": 0.009150336331299637,
+     "type": "full_attention"
+    }
+   },
+   "reg_norms": {
+    "reg_c": 0.6806759238243103,
+    "reg_s": 0.673252522945404
+   }
+  }
+ ],
+ "timing": {
+  "setup_sec": 50.7,
+  "final_eval_sec": 23.0,
+  "total_min": 46.08,
+  "peak_GB": 24.72
+ }
+}

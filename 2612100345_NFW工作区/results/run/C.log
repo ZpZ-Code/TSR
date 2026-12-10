@@ -1,0 +1,30 @@
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights:  57%|█████▋    | 243/427 [00:00<00:00, 2423.05it/s]Loading weights: 100%|██████████| 427/427 [00:00<00:00, 2362.78it/s]
+/data/TSR/diag/2612100345/code/nfw.py:78: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  out, stats = [], {"emb_mean_rms": float(mu.pow(2).mean().sqrt()), "emb_token_rms_median": float(tgt),
+setup {"arm": "C", "register_init": {"emb_mean_rms": 0.004915289580821991, "emb_token_rms_median": 0.012884457595646381, "emb_token_norm_median": 0.651907742023468, "seed": 42, "reg_c_norm": 0.6511296033859253, "reg_s_norm": 0.6502917408943176, "reg_c_rms": 0.012869078665971756, "reg_s_rms": 0.012852517887949944}, "unfrozen_layers": [12, 13, 14, 15, 20, 21, 22, 23], "layer_types": ["linear_attention", "linear_attention", "linear_attention", "full_attention", "linear_attention", "linear_attention", "linear_attention", "full_attention"], "n_unfrozen_original_params": 892512384, "n_new_params": 23045, "n_frozen_tensors": 320, "base_model_sha256": "9c5a46ab3f0764725189e9ec881b85847fdb7208e99fdbde0917ecda80b64202"}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+ep 1 step 10/216 ce 1.381 bce 0.655 sce 1.571 gn 38.57 3.5 min peak 24.6 GB
+ep 1 step 20/216 ce 1.405 bce 0.969 sce 1.255 gn 23.78 5.5 min peak 24.6 GB
+ep 1 step 30/216 ce 1.061 bce 0.444 sce 1.005 gn 14.32 7.4 min peak 24.7 GB
+ep 1 step 40/216 ce 1.162 bce 0.676 sce 1.108 gn 14.04 9.2 min peak 24.7 GB
+ep 1 step 50/216 ce 1.146 bce 0.600 sce 1.029 gn 5.69 11.1 min peak 24.7 GB
+ep 1 step 60/216 ce 1.141 bce 0.637 sce 1.218 gn 10.04 13.0 min peak 24.7 GB
+ep 1 step 70/216 ce 0.976 bce 0.585 sce 0.982 gn 16.35 15.0 min peak 24.7 GB
+ep 1 step 80/216 ce 1.213 bce 0.738 sce 1.439 gn 22.75 16.7 min peak 24.7 GB
+ep 1 step 90/216 ce 0.579 bce 0.293 sce 0.540 gn 15.76 18.7 min peak 24.7 GB
+ep 1 step 100/216 ce 0.701 bce 0.584 sce 0.623 gn 12.92 20.6 min peak 24.7 GB
+EPOCH {"epoch": 1, "dev15_BA": 0.3125, "dev15_counts": {"A": [37, 80], "U": [13, 80]}, "idev6_BA": 0.5990171990171991, "steps": 108, "train_sec": 1260.6, "eval_sec": 124.9, "weight_update": {"layers[12]": {"rel_change": 0.01033385915700768, "type": "linear_attention"}, "layers[13]": {"rel_change": 0.009945207760818437, "type": "linear_attention"}, "layers[14]": {"rel_change": 0.009588277033558862, "type": "linear_attention"}, "layers[15]": {"rel_change": 0.009701492014778067, "type": "full_attention"}, "layers[20]": {"rel_change": 0.006839099886611342, "type": "linear_attention"}, "layers[21]": {"rel_change": 0.006450182536131184, "type": "linear_attention"}, "layers[22]": {"rel_change": 0.006072705857597717, "type": "linear_attention"}, "layers[23]": {"rel_change": 0.00626220379474286, "type": "full_attention"}}, "reg_norms": {}}
+ep 2 step 110/216 ce 0.921 bce 0.667 sce 1.053 gn 28.63 24.6 min peak 24.7 GB
+ep 2 step 120/216 ce 0.646 bce 0.269 sce 0.848 gn 24.53 26.4 min peak 24.7 GB
+ep 2 step 130/216 ce 0.588 bce 0.502 sce 0.694 gn 19.61 28.3 min peak 24.7 GB
+ep 2 step 140/216 ce 0.984 bce 0.355 sce 1.163 gn 16.47 30.3 min peak 24.7 GB
+ep 2 step 150/216 ce 0.506 bce 0.366 sce 0.485 gn 9.27 32.2 min peak 24.7 GB
+ep 2 step 160/216 ce 0.405 bce 0.221 sce 0.398 gn 14.52 34.1 min peak 24.7 GB
+ep 2 step 170/216 ce 1.080 bce 0.625 sce 1.266 gn 19.09 35.9 min peak 24.7 GB
+ep 2 step 180/216 ce 0.962 bce 1.024 sce 1.148 gn 44.69 37.8 min peak 24.7 GB
+ep 2 step 190/216 ce 0.740 bce 0.416 sce 0.860 gn 23.05 39.6 min peak 24.7 GB
+ep 2 step 200/216 ce 0.473 bce 0.396 sce 0.568 gn 11.91 41.3 min peak 24.7 GB
+ep 2 step 210/216 ce 0.595 bce 0.491 sce 0.914 gn 11.36 42.7 min peak 24.7 GB
+EPOCH {"epoch": 2, "dev15_BA": 0.2625, "dev15_counts": {"A": [42, 80], "U": [0, 80]}, "idev6_BA": 0.6885339885339885, "steps": 108, "train_sec": 1145.9, "eval_sec": 76.3, "weight_update": {"layers[12]": {"rel_change": 0.014772240704967113, "type": "linear_attention"}, "layers[13]": {"rel_change": 0.014067566894329557, "type": "linear_attention"}, "layers[14]": {"rel_change": 0.01381182854062188, "type": "linear_attention"}, "layers[15]": {"rel_change": 0.013964488577108511, "type": "full_attention"}, "layers[20]": {"rel_change": 0.009118061109242404, "type": "linear_attention"}, "layers[21]": {"rel_change": 0.008204858210721257, "type": "linear_attention"}, "layers[22]": {"rel_change": 0.007591368413960134, "type": "linear_attention"}, "layers[23]": {"rel_change": 0.007749367806079159, "type": "full_attention"}}, "reg_norms": {}}
+ALL_DONE {"setup_sec": 52.0, "final_eval_sec": 19.6, "total_min": 45.83, "peak_GB": 24.69} selected 1 frozen_unchanged True

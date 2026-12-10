@@ -1,0 +1,7 @@
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights:  67%|██████▋   | 284/427 [00:00<00:00, 2838.84it/s]Loading weights: 100%|██████████| 427/427 [00:00<00:00, 2782.30it/s]
+/data/TSR/diag/2612100345/code/nfw.py:78: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  out, stats = [], {"emb_mean_rms": float(mu.pow(2).mean().sqrt()), "emb_token_rms_median": float(tgt),
+setup {"arm": "base", "register_init": {"emb_mean_rms": 0.004915289580821991, "emb_token_rms_median": 0.012884457595646381, "emb_token_norm_median": 0.651907742023468, "seed": 42, "reg_c_norm": 0.6511296033859253, "reg_s_norm": 0.6502917408943176, "reg_c_rms": 0.012869078665971756, "reg_s_rms": 0.012852517887949944}, "unfrozen_layers": [], "layer_types": [], "n_unfrozen_original_params": 0, "n_new_params": 23045, "n_frozen_tensors": 426, "base_model_sha256": "9c5a46ab3f0764725189e9ec881b85847fdb7208e99fdbde0917ecda80b64202"}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+ALL_DONE {'setup_sec': 13.2, 'total_min': 4.94}
