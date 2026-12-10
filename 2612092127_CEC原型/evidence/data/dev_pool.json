@@ -1,0 +1,44 @@
+{
+ "T6_alias|det=True": {
+  "unsampled": 40,
+  "invalid": [],
+  "context_overlap_with_train": 0,
+  "series_overlap_with_train": 0,
+  "eligible": 40
+ },
+ "T6_alias|det=False": {
+  "unsampled": 40,
+  "invalid": [],
+  "context_overlap_with_train": 0,
+  "series_overlap_with_train": 0,
+  "eligible": 40
+ },
+ "T7_clock|det=True": {
+  "unsampled": 40,
+  "invalid": [],
+  "context_overlap_with_train": 2,
+  "series_overlap_with_train": 0,
+  "eligible": 38
+ },
+ "T7_clock|det=False": {
+  "unsampled": 40,
+  "invalid": [],
+  "context_overlap_with_train": 2,
+  "series_overlap_with_train": 0,
+  "eligible": 38
+ },
+ "T9_common_driver|det=True": {
+  "unsampled": 40,
+  "invalid": [],
+  "context_overlap_with_train": 34,
+  "series_overlap_with_train": 0,
+  "eligible": 6
+ },
+ "T9_common_driver|det=False": {
+  "unsampled": 40,
+  "invalid": [],
+  "context_overlap_with_train": 27,
+  "series_overlap_with_train": 0,
+  "eligible": 13
+ }
+}

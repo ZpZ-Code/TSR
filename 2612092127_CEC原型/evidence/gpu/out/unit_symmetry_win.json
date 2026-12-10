@@ -1,0 +1,17 @@
+{
+ "zero_init_delta_maxabs": 0.0,
+ "swap_p10_vs_p01": 5.551115123125783e-17,
+ "swap_p01_vs_p10": 5.551115123125783e-17,
+ "swap_p00": 5.551115123125783e-17,
+ "swap_p11": 2.7755575615628914e-17,
+ "swap_m": 1.1102230246251565e-16,
+ "swap_delta": 3.122502256758253e-17,
+ "nonzero_delta_maxabs": 0.08898780722059584,
+ "padding_invariance_delta": 4.163336342344337e-17,
+ "params_A": 1875714,
+ "params_B": 1875714,
+ "H_C": 280,
+ "params_C": 1876504,
+ "params_C_rel_diff": 0.00042117295067371676,
+ "PASS": true
+}

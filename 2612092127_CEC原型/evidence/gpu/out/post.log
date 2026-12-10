@@ -1,0 +1,12 @@
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights:  51%|█████▏    | 219/427 [00:00<00:00, 2186.64it/s]Loading weights: 100%|██████████| 427/427 [00:00<00:00, 2118.93it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+T10_polarity_0001 {"A": [0.04711723327636719, true], "B": [0.08600807189941406, true], "C": [0.055267333984375, true]} ' C<|im_end|>' ' B<|im_end|>'
+T10_polarity_0084 {"A": [0.04687690734863281, true], "B": [0.05532646179199219, true], "C": [0.033527374267578125, true]} ' C<|im_end|>' ' C<|im_end|>'
+T12_increments_0331 {"A": [0.03696632385253906, true], "B": [0.036899566650390625, true], "C": [0.047023773193359375, true]} ' B<|im_end|>' ' B<|im_end|>'
+T12_increments_0405 {"A": [0.051540374755859375, true], "B": [0.062896728515625, true], "C": [0.07406806945800781, true]} ' C<|im_end|>' ' B<|im_end|>'
+T14_tone_0640 {"A": [0.043460845947265625, true], "B": [0.04969215393066406, true], "C": [0.050067901611328125, true]} ' B<|im_end|>' ' B<|im_end|>'
+T14_tone_0720 {"A": [0.04918670654296875, true], "B": [0.032451629638671875, true], "C": [0.049121856689453125, true]} ' A\n\nStep ' ' A\n\nStep '
+{"cached_vs_real <= 0.25 & same argmax (all arms, all items)": true, "text prompts bitwise untouched": true}

@@ -1,0 +1,37 @@
+{"params": {"A": 1875714, "B": 1875714, "C": 1876504, "H_C": 280, "C_rel_diff": 0.00042117295067371676}, "sizes": {"train": 240, "dev": 56, "gate": 160, "swap": 20, "mask": 20}, "code_sha256": {"train_eval.py": "b4f4ef18f0767d69fd65d915cc9634cc79df4ed9641c4cb64d7769c5c103b99c", "cec.py": "b19bec55025fc9365c805f83249a66f1dfa2934c87dd1f51cdd2ce042a394d4c"}, "torch": "2.14.0+cu130", "gpu": "NVIDIA GeForce RTX 3060"}
+/home/TSR/.venv/lib/python3.12/site-packages/torch/autograd/graph.py:1072: UserWarning: Memory Efficient attention defaults to a non-deterministic algorithm. To explicitly enable determinism call torch.use_deterministic_algorithms(True, warn_only=False). (Triggered internally at /__w/pytorch/pytorch/aten/src/ATen/native/transformers/cuda/attention_backward.cu:910.)
+  return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+/home/TSR/diag/2612092127/code/train_eval.py:116: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  logf.write(json.dumps({"arm": arm, "epoch": ep, "step": step, "loss": float(loss), "loss_answer": float(l_ans),
+A ep1 dev_BA 0.3462 {'A': [18, 26], 'U': [0, 30]} train_BA 0.3000
+A ep2 dev_BA 0.2115 {'A': [11, 26], 'U': [0, 30]} train_BA 0.2583
+A ep3 dev_BA 0.3269 {'A': [17, 26], 'U': [0, 30]} train_BA 0.2917
+A ep4 dev_BA 0.3077 {'A': [16, 26], 'U': [0, 30]} train_BA 0.2958
+A ep5 dev_BA 0.3077 {'A': [16, 26], 'U': [0, 30]} train_BA 0.3250
+A ep6 dev_BA 0.3462 {'A': [18, 26], 'U': [0, 30]} train_BA 0.3042
+A ep7 dev_BA 0.2692 {'A': [14, 26], 'U': [0, 30]} train_BA 0.3000
+A ep8 dev_BA 0.3654 {'A': [19, 26], 'U': [0, 30]} train_BA 0.4042
+A ep9 dev_BA 0.2115 {'A': [11, 26], 'U': [0, 30]} train_BA 0.3125
+A ep10 dev_BA 0.2885 {'A': [15, 26], 'U': [0, 30]} train_BA 0.3500
+B ep1 dev_BA 0.3077 {'A': [16, 26], 'U': [0, 30]} train_BA 0.3083
+B ep2 dev_BA 0.3462 {'A': [18, 26], 'U': [0, 30]} train_BA 0.3125
+B ep3 dev_BA 0.3077 {'A': [16, 26], 'U': [0, 30]} train_BA 0.3333
+B ep4 dev_BA 0.3269 {'A': [17, 26], 'U': [0, 30]} train_BA 0.3167
+B ep5 dev_BA 0.3269 {'A': [17, 26], 'U': [0, 30]} train_BA 0.3125
+B ep6 dev_BA 0.3269 {'A': [17, 26], 'U': [0, 30]} train_BA 0.3083
+B ep7 dev_BA 0.3269 {'A': [17, 26], 'U': [0, 30]} train_BA 0.3083
+B ep8 dev_BA 0.3269 {'A': [17, 26], 'U': [0, 30]} train_BA 0.3250
+B ep9 dev_BA 0.3269 {'A': [17, 26], 'U': [0, 30]} train_BA 0.3125
+B ep10 dev_BA 0.3269 {'A': [17, 26], 'U': [0, 30]} train_BA 0.2958
+C ep1 dev_BA 0.3077 {'A': [16, 26], 'U': [0, 30]} train_BA 0.2458
+C ep2 dev_BA 0.2692 {'A': [14, 26], 'U': [0, 30]} train_BA 0.2833
+C ep3 dev_BA 0.3269 {'A': [17, 26], 'U': [0, 30]} train_BA 0.2750
+C ep4 dev_BA 0.2885 {'A': [15, 26], 'U': [0, 30]} train_BA 0.2958
+C ep5 dev_BA 0.2885 {'A': [15, 26], 'U': [0, 30]} train_BA 0.3333
+C ep6 dev_BA 0.3269 {'A': [17, 26], 'U': [0, 30]} train_BA 0.3000
+C ep7 dev_BA 0.3269 {'A': [17, 26], 'U': [0, 30]} train_BA 0.3042
+C ep8 dev_BA 0.3462 {'A': [18, 26], 'U': [0, 30]} train_BA 0.3292
+C ep9 dev_BA 0.3077 {'A': [16, 26], 'U': [0, 30]} train_BA 0.2958
+C ep10 dev_BA 0.2692 {'A': [14, 26], 'U': [0, 30]} train_BA 0.3250
+ALL_DONE {'A': 8, 'B': 2, 'C': 8} 60s

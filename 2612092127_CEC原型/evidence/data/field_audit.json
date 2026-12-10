@@ -1,0 +1,22 @@
+{
+ "fields read by prompts.user_message": [
+  "context",
+  "question",
+  "options",
+  "series_text",
+  "extra (none present)"
+ ],
+ "fields read for candidates (model input)": [
+  "options (visible text; 'X. ' prefix stripped)"
+ ],
+ "fields read ONLY for labels/targets": [
+  "checks[].hyp/consistent",
+  "answer_opts (text->hyp map)",
+  "letter_of",
+  "gold_letter",
+  "gold_label",
+  "determinable"
+ ],
+ "forbidden text found in prompts": {},
+ "note": "hyp key words such as 'higher'/'yes' can occur naturally in option/question text; they are not leaked labels"
+}

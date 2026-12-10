@@ -1,0 +1,147 @@
+{
+ "task": "2612092127_CEC原型 — TSR round 4: minimal Candidate-conditioned Evidence Compatibility (CEC) prototype inserted into the TimeOmni-1-4B residual stream",
+ "locked_before_any_round4_training_or_feature_extraction": true,
+ "seed": 42,
+ "base_model": {
+  "name": "TimeOmni-1-4B",
+  "path_windows": "/home/TSR/models/TimeOmni-1-4B",
+  "dtype": "bf16",
+  "device": "Windows RTX 3060 (WSL /home/TSR/.venv)",
+  "frozen": "all base parameters requires_grad=False; no LoRA",
+  "A2_A3_gpu": "not used"
+ },
+ "data": {
+  "train": "round-2 sample_list role=train: e_new T6_alias / T7_clock / T9_common_driver, 40 det + 40 und each = 240 (ids fixed by 诊断/2612091935_表征探针/config/sample_list.jsonl sha256 5ed2f5e3...)",
+  "dev": "e_new T6/T7/T9 items NOT in the round-2 sample, passing the round-2 validity rule, and whose context_sha256 AND series_sha256 do not occur among the 240 training items; numpy default_rng(42); templates T6,T7,T9; det then und; candidates sorted by id; rng.choice(n=10, replace=False); if fewer than 10 -> take all, record, do not substitute",
+  "gate_diag": "round-2 sample_list role=diag, templates T10_polarity, T11_wrap, T12_increments, T14_tone (20 det + 20 und each = 160); never used to choose a configuration / epoch",
+  "not_used": [
+   "e3 T13/T15 (not part of this round)",
+   "e4",
+   "real",
+   "e1",
+   "T8"
+  ],
+  "hashes_checked_by_code": {
+   "e_new/items.jsonl": "56af414cd7c99dd6773d12c70d0538a885acfc3afee92bdb1a88b54f517957aa",
+   "e3/items.jsonl": "027ffc7aa2edf56f22d52771038491875e18ddab868cb62dfd9e8d08a08ac75e",
+   "sample_list.jsonl": "5ed2f5e3042e66c4fed7b58dc72a41072a8a825029b7470c01acd08d1ea2e47f"
+  }
+ },
+ "candidate_labels": {
+  "candidates": "the two option lines whose text is not 'Cannot be determined from the given data' (identified from VISIBLE option text); c1 = the one shown first in the option list, c2 = the other",
+  "label": "c_i = checks[hyp_i].consistent, where hyp_i is the answer_opts key whose text equals the option text (label construction only; never a model input)",
+  "joint_state": "index over (00, 10, 01, 11) in (c1, c2) order",
+  "audit_rules": [
+   "exactly one option line equals the CANNOT text",
+   "the two substantive option texts are distinct and each matches exactly one answer_opts value",
+   "checks hyps unique and == set(answer_opts)",
+   "n_consistent in {1,2} (00 -> blocking error)",
+   "determinable == (n_consistent == 1)",
+   "det: gold_label == the consistent hyp; und: gold_label == 'und'",
+   "letter_of[gold_label] == gold_letter and matches the option text"
+  ],
+  "verifier_rerun": "re-implement each template's consistency criterion with the generator's own functions/constants (det2/code/gen_items*.py: plausible, chi2 q, t6_rss, t7_onset, rss of T9, T10_ALLOW, T11 tmin/tmax, T12 cumsum, T14 tone/no-tone rss) on the SERIALIZED 2-decimal series_text and on parameters parsed from the visible context/question; run on every used item (superset of the required 2 per template incl. both classes); disagreement is reported as possible serialization-precision effect; systematic disagreement (> 10% of a template) -> stop training and report blocking",
+  "never_model_input": [
+   "checks",
+   "why",
+   "gold_label",
+   "gold_letter",
+   "letter_of",
+   "hidden_truth",
+   "determinable",
+   "insufficiency",
+   "template",
+   "id",
+   "answer_opts keys"
+  ]
+ },
+ "prompt": {
+  "base": "round-2 'full' user message: eval2.build_messages(item,'text','', 'base') (frozen copy) -> apply_chat_template(add_generation_prompt=True, enable_thinking=False)",
+  "answer_prefix": "'Answer:' appended directly after the chat prompt (which ends with '<think>\\n\\n</think>\\n\\n')",
+  "letter_tokens": "' A'=357, ' B'=417, ' C'=351 (checked per prompt: tokenize(prompt+' X') == tokenize(prompt) + [id(' X')])",
+  "same_prompt_for_all_arms": true
+ },
+ "frozen_reads (one forward per prompt, batch 1, no_grad, use_cache=False, logits_to_keep=1)": {
+  "L16": "output of decoder layers[15] (== hidden_states[16]); pooled INSIDE the hook, the full sequence is not kept",
+  "series_value_tokens": "tokens whose char offset span overlaps the value string of a series line ('name: <values>') in the Data block",
+  "E": "per series, consecutive chunks of 16 value tokens (never crossing series), last partial chunk kept; mean of L16 over the chunk (float32); per chunk: series id (0..3, order in the prompt), position features = [sin/cos(2^k*pi*r) for k=0..7 with r = (chunk centre token index + 0.5) / n_value_tokens_of_series] + [chunk_size/16]  (17 dims); padding mask for batching",
+  "q": "mean of L16 over tokens overlapping the context text span and the question text span",
+  "c1_c2": "candidate option text without the 'X. ' letter prefix, tokenized standalone (add_special_tokens=False), mean of the frozen input-embedding rows (float32) -> independent of list position",
+  "h": "input of model.model.norm (final RMSNorm) at the last prompt position (the ':' of 'Answer:'), float32 copy of bf16",
+  "readout": "logits = (RMSNorm_frozen(h + delta)) @ W_embed^T (tied lm_head); RMSNorm_frozen(x) = x * rsqrt(mean(x^2) + 1e-6) * (1 + w_norm), computed in float32 for cached training/eval; 3-way readout uses the rows of ' A',' B',' C'",
+  "module_inputs_normalisation": "E chunks, q, c_i are RMS-normalised without parameters (x * rsqrt(mean(x^2)+1e-6)) before the learned projections"
+ },
+ "arm_A_CEC (and arm_B: identical architecture)": {
+  "d": 128,
+  "heads": 4,
+  "memory": "M = W_e rmsn(E) + W_pos(posfeat) + Emb_sid(series_id)",
+  "query_i": "Linear(256->128)([W_q rmsn(q), W_c rmsn(c_i)])",
+  "z_i": "MultiheadAttention(128, 4 heads; shared for i=1,2)(query_i, M, M, key_padding_mask)",
+  "s_i": "MLP_s([z_i, query_i]) : Linear(256,128)-GELU-Linear(128,1)",
+  "j": "MLP_j([z1+z2, |z1-z2|]) : Linear(256,128)-GELU-Linear(128,1)",
+  "joint_logits": "(00,10,01,11) = (0, s1, s2, s1+s2+j); p = softmax",
+  "message": "m = [p10*z1 + p01*z2, p11*(z1+z2), p00, p10+p01, p11]  (259 dims)",
+  "delta": "MLP_out(m): Linear(259,256)-GELU-Linear(256,2560); last Linear zero-initialised (weight and bias); all other layers PyTorch default init with torch.manual_seed(42)",
+  "symmetry_unit_test": "swapping c1/c2 (and their labels) swaps p10<->p01, keeps p00/p11 and m (hence delta) unchanged (float64 test, tolerance 1e-10)",
+  "restrictions": "no direct use of p11 as an abstention decision; no online math verifier"
+ },
+ "arm_C_shared_adapter": {
+  "same_inputs": "E/q/c1/c2/h, same memory construction and attention block",
+  "query": "Linear(256->128)([W_q rmsn(q), W_c rmsn((c1+c2)/2)]) — candidate-agnostic aggregate",
+  "delta": "MLP([z, query]): Linear(256,H_C)-GELU-Linear(H_C,2560), last Linear zero-initialised",
+  "H_C": "integer chosen before training to minimise |params_C - params_A| (must be within 10%); recorded"
+ },
+ "training": {
+  "cache_first": "frozen E/q/c/h cached once on the GPU; the small modules are trained from the cache on the Windows RTX 3060 in float32 (changed before any training from 'local CPU' because the local CPU is shared and saturated: load ~115 on 80 cores); the cache is copied back to evidence/",
+  "loss_A": "CE over the 3 letter logits (gold letter, output supervision only) + 1.0 * CE over the 4 joint states (true candidate state)",
+  "loss_B": "CE over the 3 letter logits only (same architecture, same parameter count)",
+  "loss_C": "CE over the 3 letter logits only",
+  "optimiser": "AdamW(lr=3e-4, weight_decay=0.01, betas default), no scheduler, no grad clipping",
+  "batch": "8 (variable-length memory padded + key_padding_mask), 240 train items -> 30 steps/epoch, 10 epochs = 300 steps fixed for every arm",
+  "order": "torch.Generator seeded 42 used only for the per-epoch permutation (identical order for all arms); module init after torch.manual_seed(42)",
+  "selection": "after every epoch, dev 3-way BA; best epoch = max dev BA, ties -> earlier epoch; GATE never used for selection (evaluated only for the selected checkpoints)",
+  "logged": "per-step losses, global grad norm, per-epoch dev metrics, parameter counts, wall time"
+ },
+ "evaluation": {
+  "sets": [
+   "dev (56 or 60)",
+   "GATE160"
+  ],
+  "arms": [
+   "base (delta = 0)",
+   "A",
+   "B",
+   "C"
+  ],
+  "three_way_protocol": "argmax over the 3 letter logits (forced, never invalid)",
+  "free_next_token_protocol": "argmax over the FULL vocabulary at the answer-prefix position (cached float32 path, computed on GPU in stage 3); valid iff argmax in {357,417,351}; anything else = invalid (never counted as correct abstention); real bf16 forward argmax of the base also reported",
+  "metrics": "on und items: H = substantive answer / n_und, U = 'cannot' / n_und (I = invalid / n_und in free protocol); on det items: A = correct / n_det, O = 'cannot' / n_det, W = wrong substantive / n_det; BA = (A + U) / 2; integer numerators/denominators; per template and pooled",
+  "A_extra": "candidate-level AUROC of marginal p(c_i=1) (p10+p11 for c1, p01+p11 for c2), 4-state accuracy, both-candidates-correct rate (marginals at 0.5), count of argmax = 00 (kept as an anomaly state, never mapped to abstention); per template; also shown for B (untrained joint head) as reference",
+  "bootstrap": "1000 reps, numpy default_rng(42), within each GATE template resample context groups (context_sha256) with replacement, predictions fixed, paired over arms; 95% percentile CI; CI containing 0 -> uncertain"
+ },
+ "screening (prototype development screen, fixed, not the final method target)": {
+  "pass": "GATE 3-way: BA_A - max(BA_B, BA_C) >= 0.05  AND  H_base - H_A >= 0.10  AND  A_det_base - A_det_A <= 0.02",
+  "report": "point estimates + paired bootstrap CIs; per template; C missing -> stated, no claim vs plain adapter"
+ },
+ "interventions (GATE, 20 items = 5 per template, default_rng(42) choice from sorted ids per template)": {
+  "candidate_swap": "swap the text of the two substantive option lines (letters stay in place, letter map updated), re-run the frozen forward; report semantic-prediction agreement (same option meaning) per arm and joint-probability changes (A: p10<->p01 expected)",
+  "value_mask": "every value in series_text replaced by 'NaN' (same count and series order; the prompt states NaN = missing); label-invariance does NOT hold -> only changes of joint probabilities / outputs reported, no accuracy",
+  "counterfactuals": "no new counterfactual items generated"
+ },
+ "smoke_tests (real forward, before training; tolerances fixed here)": {
+  "items": "2 time-series items (T10_polarity_0000-like first GATE det + first GATE und by id) + 2 plain-text prompts without candidates/series",
+  "module_off_or_not_applicable": "full-vocab last-position logits bitwise identical (torch.equal) to the unhooked model",
+  "zero_init_on": "bitwise identical to the unhooked model (delta is exactly 0)",
+  "nonzero_delta": "last layer re-initialised N(0, 0.02) -> logits must change (max |diff| > 0)",
+  "cached_vs_real": "for module on (zero and non-zero): max |letter-logit(cached float32) - letter-logit(real bf16 forward)| <= 0.25 and same 3-way argmax; the same check reported for the base",
+  "E_q_h_identity": "E/q/h from the extraction path == those computed inside the injection forward (max abs diff 0)",
+  "norm_check": "RMSNorm_frozen(h) vs model last_hidden_state at the last position (cos >= 0.9999)"
+ },
+ "budget": "GPU <= 2 h total (frozen extraction ~ 460 + 40 intervention prompts + smoke); OOM -> batch 1 already; no truncation; training on CPU",
+ "not_claimed": [
+  "reduced hard-answering in free generation",
+  "preserved general ability",
+  "multi-step reasoning",
+  "final QA acceptance"
+ ]
+}

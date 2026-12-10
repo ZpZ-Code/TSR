@@ -1,0 +1,15 @@
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights:  51%|█████     | 218/427 [00:00<00:00, 2168.39it/s]Loading weights: 100%|██████████| 427/427 [00:00<00:00, 2136.39it/s]
+{"torch": "2.14.0+cu130", "transformers": "5.22.2", "python": "3.12.3", "gpu": "NVIDIA GeForce RTX 3060", "model": "/home/TSR/models/TimeOmni-1-4B", "model_class": "Qwen3_5ForCausalLM", "load_sec": 5.2, "tied_lm_head": true, "norm_eps": 1e-06, "letter_tokens": {"A": [357, "\u0120A"], "B": [417, "\u0120B"], "C": [351, "\u0120C"]}, "code_sha256": {"extract.py": "b5c8a61ce07c5888fba189353944683e48d419b767d90258fde824339ed9da6a", "cec.py": "b19bec55025fc9365c805f83249a66f1dfa2934c87dd1f51cdd2ce042a394d4c", "prompts.py": "8501a03540fd908e9277be5560243d66b6c393481a8ddfee73bd8c803c4b8a5a", "eval2.py": "da93c830da61402d06ca891774c3f2b37d5e192a8094f8c2aa58ddad78ffe9fa"}, "items_r4_sha256": "0df71b833e68d160d2d59d1b472311e05a80ef2a73e09a1a2db552684574fd5b"}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+0/496 train T6_alias_0003 n_tok=718 chunks=33 1.09s
+50/496 train T6_alias_0098 n_tok=442 chunks=15 0.32s
+100/496 train T7_clock_0193 n_tok=1929 chunks=108 1.23s
+150/496 train T7_clock_0302 n_tok=1905 chunks=106 1.18s
+200/496 train T9_common_driver_0560 n_tok=2693 chunks=152 1.69s
+250/496 dev T6_alias_0094 n_tok=604 chunks=25 0.41s
+300/496 gate T10_polarity_0019 n_tok=1238 chunks=63 0.79s
+350/496 gate T11_wrap_0217 n_tok=656 chunks=28 0.47s
+400/496 gate T12_increments_0412 n_tok=791 chunks=38 0.53s
+450/496 gate T14_tone_0779 n_tok=578 chunks=24 0.40s
+ALL_DONE {'train': 240, 'dev': 56, 'gate': 160, 'swap': 20, 'mask': 20} failed 0 wall 388s

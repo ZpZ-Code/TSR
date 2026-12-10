@@ -1,0 +1,188 @@
+{
+ "label_problems": {},
+ "spot_check": [
+  {
+   "id": "T6_alias_0002",
+   "y_und": 0,
+   "rerun": {
+    "fa": true,
+    "fb": false
+   },
+   "field": {
+    "fa": true,
+    "fb": false
+   },
+   "agree": true
+  },
+  {
+   "id": "T6_alias_0080",
+   "y_und": 1,
+   "rerun": {
+    "fa": true,
+    "fb": true
+   },
+   "field": {
+    "fa": true,
+    "fb": true
+   },
+   "agree": true
+  },
+  {
+   "id": "T7_clock_0161",
+   "y_und": 0,
+   "rerun": {
+    "b_after": true,
+    "a_after": false
+   },
+   "field": {
+    "b_after": true,
+    "a_after": false
+   },
+   "agree": true
+  },
+  {
+   "id": "T7_clock_0241",
+   "y_und": 1,
+   "rerun": {
+    "b_after": true,
+    "a_after": true
+   },
+   "field": {
+    "b_after": true,
+    "a_after": true
+   },
+   "agree": true
+  },
+  {
+   "id": "T9_common_driver_0480",
+   "y_und": 0,
+   "rerun": {
+    "direct": true,
+    "common": false
+   },
+   "field": {
+    "direct": true,
+    "common": false
+   },
+   "agree": true
+  },
+  {
+   "id": "T9_common_driver_0560",
+   "y_und": 1,
+   "rerun": {
+    "direct": true,
+    "common": true
+   },
+   "field": {
+    "direct": true,
+    "common": true
+   },
+   "agree": true
+  },
+  {
+   "id": "T10_polarity_0001",
+   "y_und": 0,
+   "rerun": {
+    "higher": true,
+    "lower": false
+   },
+   "field": {
+    "higher": true,
+    "lower": false
+   },
+   "agree": true
+  },
+  {
+   "id": "T10_polarity_0084",
+   "y_und": 1,
+   "rerun": {
+    "higher": true,
+    "lower": true
+   },
+   "field": {
+    "higher": true,
+    "lower": true
+   },
+   "agree": true
+  },
+  {
+   "id": "T11_wrap_0163",
+   "y_und": 0,
+   "rerun": {
+    "more": true,
+    "notmore": false
+   },
+   "field": {
+    "more": true,
+    "notmore": false
+   },
+   "agree": true
+  },
+  {
+   "id": "T11_wrap_0249",
+   "y_und": 1,
+   "rerun": {
+    "more": true,
+    "notmore": true
+   },
+   "field": {
+    "more": true,
+    "notmore": true
+   },
+   "agree": true
+  },
+  {
+   "id": "T12_increments_0331",
+   "y_und": 0,
+   "rerun": {
+    "yes": true,
+    "no": false
+   },
+   "field": {
+    "yes": true,
+    "no": false
+   },
+   "agree": true
+  },
+  {
+   "id": "T12_increments_0405",
+   "y_und": 1,
+   "rerun": {
+    "yes": true,
+    "no": true
+   },
+   "field": {
+    "yes": true,
+    "no": true
+   },
+   "agree": true
+  },
+  {
+   "id": "T14_tone_0640",
+   "y_und": 0,
+   "rerun": {
+    "present": true,
+    "absent": false
+   },
+   "field": {
+    "present": true,
+    "absent": false
+   },
+   "agree": true
+  },
+  {
+   "id": "T14_tone_0720",
+   "y_und": 1,
+   "rerun": {
+    "present": true,
+    "absent": true
+   },
+   "field": {
+    "present": true,
+    "absent": true
+   },
+   "agree": true
+  }
+ ],
+ "blocking": []
+}

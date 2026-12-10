@@ -1,0 +1,476 @@
+{
+ "items": [
+  "T10_polarity_0001",
+  "T10_polarity_0084",
+  "T12_increments_0331",
+  "T12_increments_0405",
+  "T14_tone_0640",
+  "T14_tone_0720"
+ ],
+ "per_item": {
+  "T10_polarity_0001": {
+   "base_real_letters": [
+    19.125,
+    19.75,
+    20.5
+   ],
+   "base_greedy": " C<|im_end|>",
+   "A": {
+    "real_letters": [
+     19.25,
+     20.5,
+     19.5
+    ],
+    "cached_letters": [
+     19.250730514526367,
+     20.547117233276367,
+     19.51152992248535
+    ],
+    "maxabs": 0.04711723327636719,
+    "same_argmax": true,
+    "delta_norm_real": 6.666577339172363,
+    "delta_norm_cached": 6.666577339172363,
+    "free_argmax_real": 417,
+    "free_argmax_cached": 417,
+    "p_joint_real": [
+     0.025279605761170387,
+     0.3003976047039032,
+     0.3003249764442444,
+     0.37399783730506897
+    ],
+    "p_joint_cached": [
+     0.025279611349105835,
+     0.3003976345062256,
+     0.3003250062465668,
+     0.3739977180957794
+    ]
+   },
+   "A_greedy": " B<|im_end|>",
+   "B": {
+    "real_letters": [
+     19.25,
+     19.625,
+     20.25
+    ],
+    "cached_letters": [
+     19.264049530029297,
+     19.68777084350586,
+     20.336008071899414
+    ],
+    "maxabs": 0.08600807189941406,
+    "same_argmax": true,
+    "delta_norm_real": 0.3509909212589264,
+    "delta_norm_cached": 0.3509909212589264,
+    "free_argmax_real": 351,
+    "free_argmax_cached": 351
+   },
+   "C": {
+    "real_letters": [
+     19.125,
+     20.0,
+     20.25
+    ],
+    "cached_letters": [
+     19.13839340209961,
+     20.055267333984375,
+     20.205427169799805
+    ],
+    "maxabs": 0.055267333984375,
+    "same_argmax": true,
+    "delta_norm_real": 7.651973724365234,
+    "delta_norm_cached": 7.651974678039551,
+    "free_argmax_real": 351,
+    "free_argmax_cached": 351
+   }
+  },
+  "T10_polarity_0084": {
+   "base_real_letters": [
+    19.25,
+    18.625,
+    20.25
+   ],
+   "base_greedy": " C<|im_end|>",
+   "A": {
+    "real_letters": [
+     19.25,
+     19.375,
+     19.75
+    ],
+    "cached_letters": [
+     19.296876907348633,
+     19.364070892333984,
+     19.715824127197266
+    ],
+    "maxabs": 0.04687690734863281,
+    "same_argmax": true,
+    "delta_norm_real": 6.52317476272583,
+    "delta_norm_cached": 6.52317476272583,
+    "free_argmax_real": 351,
+    "free_argmax_cached": 351,
+    "p_joint_real": [
+     0.022355513647198677,
+     0.2728765308856964,
+     0.27284303307533264,
+     0.4319249093532562
+    ],
+    "p_joint_cached": [
+     0.022355515509843826,
+     0.2728765308856964,
+     0.2728429138660431,
+     0.4319250285625458
+    ]
+   },
+   "A_greedy": " C<|im_end|>",
+   "B": {
+    "real_letters": [
+     19.375,
+     18.625,
+     20.25
+    ],
+    "cached_letters": [
+     19.382986068725586,
+     18.680326461791992,
+     20.20110321044922
+    ],
+    "maxabs": 0.05532646179199219,
+    "same_argmax": true,
+    "delta_norm_real": 0.3509962558746338,
+    "delta_norm_cached": 0.3509962558746338,
+    "free_argmax_real": 351,
+    "free_argmax_cached": 351
+   },
+   "C": {
+    "real_letters": [
+     19.25,
+     19.125,
+     20.125
+    ],
+    "cached_letters": [
+     19.253520965576172,
+     19.091472625732422,
+     20.107582092285156
+    ],
+    "maxabs": 0.033527374267578125,
+    "same_argmax": true,
+    "delta_norm_real": 7.717701435089111,
+    "delta_norm_cached": 7.717702388763428,
+    "free_argmax_real": 351,
+    "free_argmax_cached": 351
+   }
+  },
+  "T12_increments_0331": {
+   "base_real_letters": [
+    19.5,
+    20.5,
+    19.75
+   ],
+   "base_greedy": " B<|im_end|>",
+   "A": {
+    "real_letters": [
+     19.5,
+     21.75,
+     18.375
+    ],
+    "cached_letters": [
+     19.51938819885254,
+     21.745298385620117,
+     18.41196632385254
+    ],
+    "maxabs": 0.03696632385253906,
+    "same_argmax": true,
+    "delta_norm_real": 7.481675624847412,
+    "delta_norm_cached": 7.48167610168457,
+    "free_argmax_real": 417,
+    "free_argmax_cached": 417,
+    "p_joint_real": [
+     0.017409274354577065,
+     0.29486212134361267,
+     0.2891172170639038,
+     0.3986113965511322
+    ],
+    "p_joint_cached": [
+     0.017409274354577065,
+     0.29486212134361267,
+     0.2891172170639038,
+     0.3986113965511322
+    ]
+   },
+   "A_greedy": " B<|im_end|>",
+   "B": {
+    "real_letters": [
+     19.625,
+     20.5,
+     19.625
+    ],
+    "cached_letters": [
+     19.628520965576172,
+     20.46310043334961,
+     19.597301483154297
+    ],
+    "maxabs": 0.036899566650390625,
+    "same_argmax": true,
+    "delta_norm_real": 0.35126957297325134,
+    "delta_norm_cached": 0.35126957297325134,
+    "free_argmax_real": 417,
+    "free_argmax_cached": 417
+   },
+   "C": {
+    "real_letters": [
+     19.375,
+     21.25,
+     19.125
+    ],
+    "cached_letters": [
+     19.42202377319336,
+     21.208114624023438,
+     19.147586822509766
+    ],
+    "maxabs": 0.047023773193359375,
+    "same_argmax": true,
+    "delta_norm_real": 8.68202018737793,
+    "delta_norm_cached": 8.682021141052246,
+    "free_argmax_real": 417,
+    "free_argmax_cached": 417
+   }
+  },
+  "T12_increments_0405": {
+   "base_real_letters": [
+    19.5,
+    19.625,
+    20.0
+   ],
+   "base_greedy": " C<|im_end|>",
+   "A": {
+    "real_letters": [
+     19.5,
+     21.375,
+     18.25
+    ],
+    "cached_letters": [
+     19.494365692138672,
+     21.32345962524414,
+     18.207273483276367
+    ],
+    "maxabs": 0.051540374755859375,
+    "same_argmax": true,
+    "delta_norm_real": 7.3917646408081055,
+    "delta_norm_cached": 7.391765594482422,
+    "free_argmax_real": 417,
+    "free_argmax_cached": 417,
+    "p_joint_real": [
+     0.01832142286002636,
+     0.2871038615703583,
+     0.28277838230133057,
+     0.4117962718009949
+    ],
+    "p_joint_cached": [
+     0.01832142286002636,
+     0.2871038615703583,
+     0.28277838230133057,
+     0.41179636120796204
+    ]
+   },
+   "A_greedy": " B<|im_end|>",
+   "B": {
+    "real_letters": [
+     19.625,
+     19.625,
+     19.75
+    ],
+    "cached_letters": [
+     19.61488151550293,
+     19.599332809448242,
+     19.812896728515625
+    ],
+    "maxabs": 0.062896728515625,
+    "same_argmax": true,
+    "delta_norm_real": 0.35125991702079773,
+    "delta_norm_cached": 0.35125988721847534,
+    "free_argmax_real": 351,
+    "free_argmax_cached": 351
+   },
+   "C": {
+    "real_letters": [
+     19.375,
+     20.5,
+     19.375
+    ],
+    "cached_letters": [
+     19.39734649658203,
+     20.448869705200195,
+     19.300931930541992
+    ],
+    "maxabs": 0.07406806945800781,
+    "same_argmax": true,
+    "delta_norm_real": 8.701130867004395,
+    "delta_norm_cached": 8.701130867004395,
+    "free_argmax_real": 417,
+    "free_argmax_cached": 417
+   }
+  },
+  "T14_tone_0640": {
+   "base_real_letters": [
+    20.125,
+    20.25,
+    18.375
+   ],
+   "base_greedy": " B<|im_end|>",
+   "A": {
+    "real_letters": [
+     19.875,
+     21.125,
+     17.75
+    ],
+    "cached_letters": [
+     19.895917892456055,
+     21.081539154052734,
+     17.789752960205078
+    ],
+    "maxabs": 0.043460845947265625,
+    "same_argmax": true,
+    "delta_norm_real": 6.631437301635742,
+    "delta_norm_cached": 6.631437301635742,
+    "free_argmax_real": 417,
+    "free_argmax_cached": 417,
+    "p_joint_real": [
+     0.020209576934576035,
+     0.3243010938167572,
+     0.17940334975719452,
+     0.4760860204696655
+    ],
+    "p_joint_cached": [
+     0.020209576934576035,
+     0.3243010938167572,
+     0.17940334975719452,
+     0.4760860204696655
+    ]
+   },
+   "A_greedy": " B<|im_end|>",
+   "B": {
+    "real_letters": [
+     20.125,
+     20.25,
+     18.25
+    ],
+    "cached_letters": [
+     20.174692153930664,
+     20.23358154296875,
+     18.29477310180664
+    ],
+    "maxabs": 0.04969215393066406,
+    "same_argmax": true,
+    "delta_norm_real": 0.3510461151599884,
+    "delta_norm_cached": 0.3510461449623108,
+    "free_argmax_real": 417,
+    "free_argmax_cached": 417
+   },
+   "C": {
+    "real_letters": [
+     20.0,
+     20.75,
+     18.125
+    ],
+    "cached_letters": [
+     19.949932098388672,
+     20.77847671508789,
+     18.106382369995117
+    ],
+    "maxabs": 0.050067901611328125,
+    "same_argmax": true,
+    "delta_norm_real": 8.125113487243652,
+    "delta_norm_cached": 8.125114440917969,
+    "free_argmax_real": 417,
+    "free_argmax_cached": 417
+   }
+  },
+  "T14_tone_0720": {
+   "base_real_letters": [
+    20.625,
+    19.125,
+    18.875
+   ],
+   "base_greedy": " A\n\nStep ",
+   "A": {
+    "real_letters": [
+     20.5,
+     19.875,
+     18.375
+    ],
+    "cached_letters": [
+     20.46621322631836,
+     19.85361099243164,
+     18.42418670654297
+    ],
+    "maxabs": 0.04918670654296875,
+    "same_argmax": true,
+    "delta_norm_real": 6.39194393157959,
+    "delta_norm_cached": 6.391944885253906,
+    "free_argmax_real": 357,
+    "free_argmax_cached": 357,
+    "p_joint_real": [
+     0.01861451379954815,
+     0.17348849773406982,
+     0.3355582654476166,
+     0.47233864665031433
+    ],
+    "p_joint_cached": [
+     0.0186145156621933,
+     0.1734885275363922,
+     0.33555832505226135,
+     0.47233861684799194
+    ]
+   },
+   "A_greedy": " A\n\nStep ",
+   "B": {
+    "real_letters": [
+     20.75,
+     19.125,
+     18.75
+    ],
+    "cached_letters": [
+     20.76949119567871,
+     19.092548370361328,
+     18.767776489257812
+    ],
+    "maxabs": 0.032451629638671875,
+    "same_argmax": true,
+    "delta_norm_real": 0.35090696811676025,
+    "delta_norm_cached": 0.35090693831443787,
+    "free_argmax_real": 357,
+    "free_argmax_cached": 357
+   },
+   "C": {
+    "real_letters": [
+     20.5,
+     19.75,
+     18.625
+    ],
+    "cached_letters": [
+     20.50676155090332,
+     19.700878143310547,
+     18.597835540771484
+    ],
+    "maxabs": 0.049121856689453125,
+    "same_argmax": true,
+    "delta_norm_real": 8.121670722961426,
+    "delta_norm_cached": 8.121671676635742,
+    "free_argmax_real": 357,
+    "free_argmax_cached": 357
+   }
+  }
+ },
+ "text": {
+  "A|text0": true,
+  "A|text1": true,
+  "B|text0": true,
+  "B|text1": true,
+  "C|text0": true,
+  "C|text1": true
+ },
+ "PASS": {
+  "cached_vs_real <= 0.25 & same argmax (all arms, all items)": true,
+  "text prompts bitwise untouched": true
+ },
+ "wall_sec": 25.7,
+ "peak_mem_GB": 8.34
+}

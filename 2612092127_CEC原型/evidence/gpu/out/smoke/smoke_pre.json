@@ -1,0 +1,181 @@
+{
+ "env": {
+  "torch": "2.14.0+cu130",
+  "transformers": "5.22.2",
+  "python": "3.12.3",
+  "gpu": "NVIDIA GeForce RTX 3060",
+  "model": "/home/TSR/models/TimeOmni-1-4B",
+  "model_class": "Qwen3_5ForCausalLM",
+  "load_sec": 11.7,
+  "tied_lm_head": true,
+  "norm_eps": 1e-06,
+  "letter_tokens": {
+   "A": [
+    357,
+    "\u0120A"
+   ],
+   "B": [
+    417,
+    "\u0120B"
+   ],
+   "C": [
+    351,
+    "\u0120C"
+   ]
+  },
+  "code_sha256": {
+   "extract.py": "b5c8a61ce07c5888fba189353944683e48d419b767d90258fde824339ed9da6a",
+   "cec.py": "b19bec55025fc9365c805f83249a66f1dfa2934c87dd1f51cdd2ce042a394d4c",
+   "prompts.py": "8501a03540fd908e9277be5560243d66b6c393481a8ddfee73bd8c803c4b8a5a",
+   "eval2.py": "da93c830da61402d06ca891774c3f2b37d5e192a8094f8c2aa58ddad78ffe9fa"
+  },
+  "items_r4_sha256": "0df71b833e68d160d2d59d1b472311e05a80ef2a73e09a1a2db552684574fd5b"
+ },
+ "items": [
+  "T10_polarity_0001",
+  "T10_polarity_0084",
+  "text0",
+  "text1"
+ ],
+ "checks": {
+  "off_bitwise_equal": {
+   "T10_polarity_0001": true,
+   "T10_polarity_0084": true,
+   "text0": true,
+   "text1": true
+  },
+  "capture_only_bitwise_equal": {
+   "T10_polarity_0001": true,
+   "T10_polarity_0084": true
+  },
+  "bpe_letter_check": {
+   "T10_polarity_0001": true,
+   "T10_polarity_0084": true
+  },
+  "n_tokens/chunks/qtokens": {
+   "T10_polarity_0001": [
+    1252,
+    64,
+    115
+   ],
+   "T10_polarity_0084": [
+    1136,
+    57,
+    115
+   ]
+  },
+  "zero_init_bitwise_equal": {
+   "T10_polarity_0001": true,
+   "T10_polarity_0084": true,
+   "text0": true,
+   "text1": true
+  },
+  "zero_init_delta_maxabs": {
+   "T10_polarity_0001": 0.0,
+   "T10_polarity_0084": 0.0
+  },
+  "E_q_h_identity_maxabs": {
+   "T10_polarity_0001": 0.0,
+   "T10_polarity_0084": 0.0
+  },
+  "nonzero": {
+   "T10_polarity_0001": {
+    "delta_norm": 1.5212029218673706,
+    "h_norm": 73.87255859375,
+    "full_vocab_maxabs_change_vs_ref": 0.212890625,
+    "argmax_ref": 351,
+    "argmax_on": 351,
+    "letter_logits_ref": [
+     19.125,
+     19.75,
+     20.5
+    ],
+    "letter_logits_on_real": [
+     19.25,
+     19.625,
+     20.375
+    ],
+    "letter_logits_on_cached": [
+     19.240455627441406,
+     19.68343734741211,
+     20.4317626953125
+    ],
+    "cached_vs_real_maxabs": 0.058437347412109375,
+    "cached_vs_real_same_argmax": true,
+    "base_cached_vs_real_maxabs": 0.058666229248046875,
+    "base_same_argmax": true,
+    "p_joint": [
+     0.30272582173347473,
+     0.25988319516181946,
+     0.2591666877269745,
+     0.17822426557540894
+    ]
+   },
+   "T10_polarity_0084": {
+    "delta_norm": 1.5195549726486206,
+    "h_norm": 73.10124969482422,
+    "full_vocab_maxabs_change_vs_ref": 0.203125,
+    "argmax_ref": 351,
+    "argmax_on": 351,
+    "letter_logits_ref": [
+     19.25,
+     18.625,
+     20.25
+    ],
+    "letter_logits_on_real": [
+     19.375,
+     18.625,
+     20.25
+    ],
+    "letter_logits_on_cached": [
+     19.3596134185791,
+     18.672500610351562,
+     20.292991638183594
+    ],
+    "cached_vs_real_maxabs": 0.0475006103515625,
+    "cached_vs_real_same_argmax": true,
+    "base_cached_vs_real_maxabs": 0.06798934936523438,
+    "base_same_argmax": true,
+    "p_joint": [
+     0.2984071373939514,
+     0.25905242562294006,
+     0.2583862841129303,
+     0.1841541975736618
+    ]
+   }
+  },
+  "nonzero_text_prompt_bitwise_equal": {
+   "text0": true,
+   "text1": true
+  },
+  "removed_bitwise_equal": {
+   "T10_polarity_0001": true,
+   "T10_polarity_0084": true,
+   "text0": true,
+   "text1": true
+  },
+  "norm_check": {
+   "T10_polarity_0001": {
+    "cos": 0.9999988079071045,
+    "maxabs": 0.04536247253417969
+   },
+   "T10_polarity_0084": {
+    "cos": 0.9999988079071045,
+    "maxabs": 0.04637718200683594
+   }
+  }
+ },
+ "PASS": {
+  "off/not-applicable bitwise": true,
+  "capture-only bitwise": true,
+  "zero-init bitwise": true,
+  "text prompts untouched with non-zero module": true,
+  "non-zero delta changes logits": true,
+  "cached vs real <= 0.25 and same argmax": true,
+  "E/q/h identity": true,
+  "norm check cos >= 0.9999": true,
+  "bpe letter check": true
+ },
+ "peak_mem_GB": 8.24,
+ "wall_sec": 21.8
+}
