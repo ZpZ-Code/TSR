@@ -1,0 +1,242 @@
+{
+ "T6_alias": [
+  {
+   "text": "1.55 Hz",
+   "label": false,
+   "raw": -85.65426805352199,
+   "scale": 0.9057341230529862,
+   "m_norm": -94.56888713081106,
+   "target": -1.0,
+   "valid": true,
+   "strict": false,
+   "formula": "(thr - rss)/thr, thr = 0.1^2 * chi2.ppf(0.999, 56-3) [f=1.55 Hz]"
+  },
+  {
+   "text": "0.05 Hz",
+   "label": true,
+   "raw": 0.45268861359433454,
+   "scale": 0.9057341230529862,
+   "m_norm": 0.499802979784446,
+   "target": 0.4619621970515713,
+   "valid": true,
+   "strict": false,
+   "formula": "(thr - rss)/thr, thr = 0.1^2 * chi2.ppf(0.999, 56-3) [f=0.05 Hz]"
+  }
+ ],
+ "T7_clock": [
+  {
+   "text": "The wave reached sensor A first",
+   "label": true,
+   "raw": 40.0,
+   "scale": 18.0,
+   "m_norm": 2.2222222222222223,
+   "target": 0.9767853671093908,
+   "valid": true,
+   "strict": true,
+   "formula": "(da + D)/D > 0, da = onset_B - onset_A (onset: first |x| > 0.5)"
+  },
+  {
+   "text": "The wave reached sensor B first",
+   "label": false,
+   "raw": -4.0,
+   "scale": 18.0,
+   "m_norm": -0.2222222222222222,
+   "target": -0.2186350836871213,
+   "valid": true,
+   "strict": true,
+   "formula": "(D - da)/D > 0"
+  }
+ ],
+ "T8_room_lag": [
+  {
+   "text": "Room 2 leads (Room 1 follows it)",
+   "label": false,
+   "raw": -134.23294825071244,
+   "scale": 0.5992517492875268,
+   "m_norm": -224.00092850843924,
+   "target": -1.0,
+   "valid": true,
+   "strict": false,
+   "formula": "max_d (thr_d - rss_d)/thr_d, d = 1..20, rss_d = sum (follower[d:] - leader[:-d])^2, sigma = sqrt2*0.05"
+  },
+  {
+   "text": "Room 1 leads (Room 2 follows it)",
+   "label": true,
+   "raw": 0.23963058511341678,
+   "scale": 0.6983305851134171,
+   "m_norm": 0.3431477730199916,
+   "target": 0.3302846930005144,
+   "valid": true,
+   "strict": false,
+   "formula": "max_d (thr_d - rss_d)/thr_d, d = 1..20, rss_d = sum (follower[d:] - leader[:-d])^2, sigma = sqrt2*0.05"
+  }
+ ],
+ "T9_common_driver": [
+  {
+   "text": "X directly drives Y",
+   "label": true,
+   "raw": 0.34792681939388836,
+   "scale": 1.1402268193938903,
+   "m_norm": 0.30513825273714895,
+   "target": 0.2960077482739638,
+   "valid": true,
+   "strict": false,
+   "formula": "max_k (thr_k - rss_k)/thr_k, k = 1..15"
+  },
+  {
+   "text": "X does not affect Y; both follow an unmeasured common driver",
+   "label": false,
+   "raw": -1.4,
+   "scale": 0.6000000000000001,
+   "m_norm": -2.333333333333333,
+   "target": -0.9813680813098666,
+   "valid": true,
+   "strict": false,
+   "formula": "(0.6 - max|dY|)/0.6 >= 0"
+  }
+ ],
+ "T10_polarity": [
+  {
+   "text": "The flow at the end of the record is lower than at the start",
+   "label": false,
+   "raw": -0.7500000000000003,
+   "scale": 0.4,
+   "m_norm": -1.8750000000000007,
+   "target": -0.9540452601799488,
+   "valid": true,
+   "strict": false,
+   "formula": "(0.4 - max(p*dy))/0.4 >= 0, p = polarity making 'lower' true"
+  },
+  {
+   "text": "The flow at the end of the record is higher than at the start",
+   "label": true,
+   "raw": 0.17000000000000048,
+   "scale": 0.4,
+   "m_norm": 0.4250000000000012,
+   "target": 0.4011342849479469,
+   "valid": true,
+   "strict": false,
+   "formula": "(0.4 - max(p*dy))/0.4 >= 0, p = polarity making 'higher' true"
+  }
+ ],
+ "T13_excitation": [
+  {
+   "text": "The valve opening affects the outlet temperature",
+   "label": true,
+   "raw": 0.4552718648449253,
+   "scale": 1.1357693596394478,
+   "m_norm": 0.4008488703986981,
+   "target": 0.3806750543336946,
+   "valid": true,
+   "strict": false,
+   "formula": "(thr - rss)/thr, thr = 0.1^2 * chi2.ppf(0.999, 73-2) [min over the generator's k grid]"
+  },
+  {
+   "text": "The valve opening has no effect on the outlet temperature",
+   "label": false,
+   "raw": -0.03463787003395624,
+   "scale": 1.148351171061933,
+   "m_norm": -0.030163133810300394,
+   "target": -0.03015398951787482,
+   "valid": true,
+   "strict": false,
+   "formula": "(thr - rss)/thr, thr = 0.1^2 * chi2.ppf(0.999, 73-1)"
+  }
+ ],
+ "T15_coincide": [
+  {
+   "text": "The shift was caused by the competitor's price change",
+   "label": false,
+   "raw": -126.62461298520124,
+   "scale": 6.07535135936804,
+   "m_norm": -20.842352235307224,
+   "target": -1.0,
+   "valid": true,
+   "strict": false,
+   "formula": "max over t0 in [89,93] of min(chi2 margin, step margin)"
+  },
+  {
+   "text": "The shift was caused by our advertising campaign",
+   "label": true,
+   "raw": 2.250382128598816,
+   "scale": 6.07535135936804,
+   "m_norm": 0.3704118487120557,
+   "target": 0.3543518998399712,
+   "valid": true,
+   "strict": false,
+   "formula": "min(chi2 margin, step margin) at t0=39"
+  }
+ ],
+ "T11_wrap": [
+  {
+   "text": "At most 30280 parts were produced over the record",
+   "label": false,
+   "raw": -729.0,
+   "scale": 1000.0,
+   "m_norm": -0.729,
+   "target": -0.6224531787838493,
+   "valid": true,
+   "strict": false,
+   "formula": "(K - tmin)/1000 >= 0"
+  },
+  {
+   "text": "More than 30280 parts were produced over the record",
+   "label": true,
+   "raw": 116729.0,
+   "scale": 1000.0,
+   "m_norm": 116.729,
+   "target": 1.0,
+   "valid": true,
+   "strict": true,
+   "formula": "(tmax - K)/1000 > 0"
+  }
+ ],
+ "T12_increments": [
+  {
+   "text": "The level exceeded 40.0 m at some point",
+   "label": true,
+   "raw": 5.54,
+   "scale": 5.0,
+   "m_norm": 1.108,
+   "target": 0.8033542862861853,
+   "valid": true,
+   "strict": true,
+   "formula": "(b + Mx - thr)/(b - a) > 0"
+  },
+  {
+   "text": "The level never exceeded 40.0 m",
+   "label": false,
+   "raw": -0.54,
+   "scale": 5.0,
+   "m_norm": -0.10800000000000001,
+   "target": -0.10758204589840359,
+   "valid": true,
+   "strict": false,
+   "formula": "(thr - (a + Mx))/(b - a) >= 0"
+  }
+ ],
+ "T14_tone": [
+  {
+   "text": "The bearing tone (amplitude at least 0.3) is present",
+   "label": true,
+   "raw": 33.61994112475488,
+   "scale": 46.98813982421821,
+   "m_norm": 0.7154984481302405,
+   "target": 0.6141131924597426,
+   "valid": true,
+   "strict": false,
+   "formula": "(thr - rss)/thr, thr = 0.5^2 * chi2.ppf(0.999, 135-3)"
+  },
+  {
+   "text": "The bearing tone is absent",
+   "label": false,
+   "raw": -31.141401586861974,
+   "scale": 47.58281767239728,
+   "m_norm": -0.654467371000752,
+   "target": -0.5746696901446774,
+   "valid": true,
+   "strict": false,
+   "formula": "(thr - rss)/thr, thr = 0.5^2 * chi2.ppf(0.999, 135-1)"
+  }
+ ]
+}

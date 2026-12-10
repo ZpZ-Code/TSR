@@ -1,0 +1,18 @@
+hash checks ok
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights:   4%|▍         | 17/427 [00:00<00:02, 154.04it/s]Loading weights:   8%|▊         | 34/427 [00:00<00:02, 152.28it/s]Loading weights:  12%|█▏        | 50/427 [00:00<00:03, 104.28it/s]Loading weights:  16%|█▌        | 69/427 [00:00<00:02, 124.62it/s]Loading weights:  19%|█▉        | 83/427 [00:00<00:03, 111.30it/s]Loading weights:  24%|██▍       | 102/427 [00:00<00:02, 131.72it/s]Loading weights:  27%|██▋       | 117/427 [00:00<00:02, 122.63it/s]Loading weights:  31%|███       | 131/427 [00:01<00:02, 118.84it/s]Loading weights:  35%|███▌      | 150/427 [00:01<00:02, 136.99it/s]Loading weights:  39%|███▊      | 165/427 [00:01<00:02, 117.45it/s]Loading weights:  44%|████▍     | 190/427 [00:01<00:01, 135.05it/s]Loading weights:  48%|████▊     | 205/427 [00:01<00:01, 123.56it/s]Loading weights:  52%|█████▏    | 224/427 [00:01<00:01, 130.04it/s]Loading weights:  58%|█████▊    | 246/427 [00:01<00:01, 146.63it/s]Loading weights:  62%|██████▏   | 265/427 [00:01<00:01, 154.89it/s]Loading weights:  66%|██████▌   | 281/427 [00:02<00:01, 126.56it/s]Loading weights:  69%|██████▉   | 295/427 [00:02<00:01, 124.31it/s]Loading weights:  72%|███████▏  | 309/427 [00:02<00:00, 124.22it/s]Loading weights:  75%|███████▌  | 322/427 [00:02<00:00, 106.27it/s]Loading weights:  78%|███████▊  | 334/427 [00:02<00:00, 107.06it/s]Loading weights:  81%|████████  | 346/427 [00:02<00:00, 107.02it/s]Loading weights: 100%|██████████| 427/427 [00:02<00:00, 146.74it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+0 T10_polarity_0000 1s
+100 T10_polarity_0100 45s
+200 T12_increments_0331 83s
+300 T13_excitation_0540 137s
+400 T14_tone_0640 193s
+500 T15_coincide_0860 229s
+600 T6_alias_0000 265s
+700 T6_alias_0100 295s
+800 T7_clock_0200 347s
+900 T7_clock_0300 418s
+1000 T8_room_lag_0400 484s
+1100 T9_common_driver_0500 555s
+1200 T9_common_driver_0600 640s
+CACHE_DONE {"tokens_partially_outside_value": 52080, "tokens_spanning_two_values": 0, "values": 220943, "nan_values": 0, "max_values": 360, "max_constraint_tokens": 170, "max_candidate_tokens": 15, "max_full_tokens": 2789, "length_number_in_text_prompt": [], "n_items": 1240, "sec": 678.9, "peak_GB": 8.51, "cache_sha256": "35ecd4f07f6245b5bfbf49c20e4585ff985a3a29f2a68fcb23afb46abb95afc6", "cache_bytes": 2772580891}

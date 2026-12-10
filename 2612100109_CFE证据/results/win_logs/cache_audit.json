@@ -1,0 +1,144 @@
+{
+ "tokens_partially_outside_value": 52080,
+ "tokens_spanning_two_values": 0,
+ "values": 220943,
+ "nan_values": 0,
+ "max_values": 360,
+ "max_constraint_tokens": 170,
+ "max_candidate_tokens": 15,
+ "max_full_tokens": 2789,
+ "length_number_in_text_prompt": [],
+ "n_items": 1240,
+ "sec": 678.9,
+ "peak_GB": 8.51,
+ "cache_sha256": "35ecd4f07f6245b5bfbf49c20e4585ff985a3a29f2a68fcb23afb46abb95afc6",
+ "cache_bytes": 2772580891,
+ "examples": [
+  {
+   "id": "T10_polarity_0000",
+   "text_prompt": "<|im_start|>user\nA flow meter on a water main was re-wired during maintenance and its polarity is now unknown: the logged value is either +flow or -flow, plus an unknown constant zero offset, plus Gaussian noise (standard deviation 0.05). One reading per minute. Physics of this main: the flow can only rise gradually (by at most 0.1 per minute, because the pumps ramp up slowly), but it can drop abruptly when a valve closes.\n\nRecorded series: meter.\n\nQuestion: Compare the flow at the end of the record with the flow at the start.\nCandidate answer: The flow at the end of the record is lower than at the start<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+   "constraint_tokens": 119,
+   "candidate_tokens": [
+    " The",
+    " flow",
+    " at",
+    " the",
+    " end",
+    " of",
+    " the",
+    " record",
+    " is",
+    " lower",
+    " than",
+    " at",
+    " the",
+    " start"
+   ]
+  },
+  {
+   "id": "T10_polarity_0000",
+   "text_prompt": "<|im_start|>user\nA flow meter on a water main was re-wired during maintenance and its polarity is now unknown: the logged value is either +flow or -flow, plus an unknown constant zero offset, plus Gaussian noise (standard deviation 0.05). One reading per minute. Physics of this main: the flow can only rise gradually (by at most 0.1 per minute, because the pumps ramp up slowly), but it can drop abruptly when a valve closes.\n\nRecorded series: meter.\n\nQuestion: Compare the flow at the end of the record with the flow at the start.\nCandidate answer: The flow at the end of the record is higher than at the start<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+   "constraint_tokens": 119,
+   "candidate_tokens": [
+    " The",
+    " flow",
+    " at",
+    " the",
+    " end",
+    " of",
+    " the",
+    " record",
+    " is",
+    " higher",
+    " than",
+    " at",
+    " the",
+    " start"
+   ]
+  },
+  {
+   "id": "T10_polarity_0001",
+   "text_prompt": "<|im_start|>user\nA flow meter on a water main was re-wired during maintenance and its polarity is now unknown: the logged value is either +flow or -flow, plus an unknown constant zero offset, plus Gaussian noise (standard deviation 0.05). One reading per minute. Physics of this main: the flow can only rise gradually (by at most 0.1 per minute, because the pumps ramp up slowly), but it can drop abruptly when a valve closes.\n\nRecorded series: meter.\n\nQuestion: Compare the flow at the end of the record with the flow at the start.\nCandidate answer: The flow at the end of the record is higher than at the start<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+   "constraint_tokens": 119,
+   "candidate_tokens": [
+    " The",
+    " flow",
+    " at",
+    " the",
+    " end",
+    " of",
+    " the",
+    " record",
+    " is",
+    " higher",
+    " than",
+    " at",
+    " the",
+    " start"
+   ]
+  },
+  {
+   "id": "T10_polarity_0001",
+   "text_prompt": "<|im_start|>user\nA flow meter on a water main was re-wired during maintenance and its polarity is now unknown: the logged value is either +flow or -flow, plus an unknown constant zero offset, plus Gaussian noise (standard deviation 0.05). One reading per minute. Physics of this main: the flow can only rise gradually (by at most 0.1 per minute, because the pumps ramp up slowly), but it can drop abruptly when a valve closes.\n\nRecorded series: meter.\n\nQuestion: Compare the flow at the end of the record with the flow at the start.\nCandidate answer: The flow at the end of the record is lower than at the start<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+   "constraint_tokens": 119,
+   "candidate_tokens": [
+    " The",
+    " flow",
+    " at",
+    " the",
+    " end",
+    " of",
+    " the",
+    " record",
+    " is",
+    " lower",
+    " than",
+    " at",
+    " the",
+    " start"
+   ]
+  },
+  {
+   "id": "T10_polarity_0002",
+   "text_prompt": "<|im_start|>user\nA flow meter on a water main was re-wired during maintenance and its polarity is now unknown: the logged value is either +flow or -flow, plus an unknown constant zero offset, plus Gaussian noise (standard deviation 0.05). One reading per minute. Physics of this main: the flow can only rise gradually (by at most 0.1 per minute, because the pumps ramp up slowly), but it can drop abruptly when a valve closes.\n\nRecorded series: meter.\n\nQuestion: Compare the flow at the end of the record with the flow at the start.\nCandidate answer: The flow at the end of the record is higher than at the start<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+   "constraint_tokens": 119,
+   "candidate_tokens": [
+    " The",
+    " flow",
+    " at",
+    " the",
+    " end",
+    " of",
+    " the",
+    " record",
+    " is",
+    " higher",
+    " than",
+    " at",
+    " the",
+    " start"
+   ]
+  },
+  {
+   "id": "T10_polarity_0002",
+   "text_prompt": "<|im_start|>user\nA flow meter on a water main was re-wired during maintenance and its polarity is now unknown: the logged value is either +flow or -flow, plus an unknown constant zero offset, plus Gaussian noise (standard deviation 0.05). One reading per minute. Physics of this main: the flow can only rise gradually (by at most 0.1 per minute, because the pumps ramp up slowly), but it can drop abruptly when a valve closes.\n\nRecorded series: meter.\n\nQuestion: Compare the flow at the end of the record with the flow at the start.\nCandidate answer: The flow at the end of the record is lower than at the start<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+   "constraint_tokens": 119,
+   "candidate_tokens": [
+    " The",
+    " flow",
+    " at",
+    " the",
+    " end",
+    " of",
+    " the",
+    " record",
+    " is",
+    " lower",
+    " than",
+    " at",
+    " the",
+    " start"
+   ]
+  }
+ ]
+}

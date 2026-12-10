@@ -1,0 +1,12 @@
+{
+ "PASS": true,
+ "failures": [],
+ "n_fail": 0,
+ "items": 1240,
+ "values": 220943,
+ "tokens_partially_outside_value": 52080,
+ "tokens_spanning_two_values": 0,
+ "min_weight": 0.5,
+ "values_with_single_token": 0,
+ "length_number_in_stripped_context": 0
+}

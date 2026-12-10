@@ -1,0 +1,81 @@
+{
+ "split": {
+  "T6_alias": {
+   "n": 160,
+   "groups": 160,
+   "idev_groups": 32,
+   "idev_items": 32,
+   "series_overlap_dropped": []
+  },
+  "T7_clock": {
+   "n": 160,
+   "groups": 149,
+   "idev_groups": 32,
+   "idev_items": 32,
+   "series_overlap_dropped": []
+  },
+  "T8_room_lag": {
+   "n": 160,
+   "groups": 5,
+   "idev_groups": 2,
+   "idev_items": 59,
+   "series_overlap_dropped": []
+  },
+  "T9_common_driver": {
+   "n": 160,
+   "groups": 56,
+   "idev_groups": 12,
+   "idev_items": 32,
+   "series_overlap_dropped": []
+  },
+  "T10_polarity": {
+   "n": 160,
+   "groups": 65,
+   "idev_groups": 14,
+   "idev_items": 34,
+   "series_overlap_dropped": []
+  },
+  "T13_excitation": {
+   "n": 160,
+   "groups": 72,
+   "idev_groups": 14,
+   "idev_items": 32,
+   "series_overlap_dropped": []
+  },
+  "T15_coincide": {
+   "n": 160,
+   "groups": 160,
+   "idev_groups": 32,
+   "idev_items": 32,
+   "series_overlap_dropped": []
+  }
+ },
+ "boundary_overlaps": {
+  "train-idev": {
+   "id": 0,
+   "group": 0,
+   "series": 0
+  },
+  "train-holdout": {
+   "id": 0,
+   "group": 0,
+   "series": 0
+  },
+  "idev-holdout": {
+   "id": 0,
+   "group": 0,
+   "series": 0
+  }
+ },
+ "dropped_pool": {},
+ "generator_sha256": {
+  "gen_items.py": "9d0ece432c2b328242c2bfcf9ccee96e9d30202c40c2708eaf7bb103e757028a",
+  "gen_items2.py": "6f21f1803eda9669db06e6ea9de173a3cf49f713201b42690deb08ef0c1c919f",
+  "gen_items3.py": "1a9b259b6f36c93a3a8ee559506d54c03c020a214b8a9c724089c98342eb26d4"
+ },
+ "item_bank_sha256": {
+  "e_new/items.jsonl": "56af414cd7c99dd6773d12c70d0538a885acfc3afee92bdb1a88b54f517957aa",
+  "e3/items.jsonl": "027ffc7aa2edf56f22d52771038491875e18ddab868cb62dfd9e8d08a08ac75e",
+  "items_r4.jsonl": "0df71b833e68d160d2d59d1b472311e05a80ef2a73e09a1a2db552684574fd5b"
+ }
+}

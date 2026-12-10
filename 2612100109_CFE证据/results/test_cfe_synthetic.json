@@ -1,0 +1,25 @@
+{
+ "params": {
+  "A": 1217281,
+  "C": 1217409,
+  "D": 1217281
+ },
+ "param_match_C_vs_A": true,
+ "A_padding_maxdiff": 1.4901161193847656e-08,
+ "A_swap_maxdiff": 0.0,
+ "A_memory_replacement_maxdiff": 0.0015338882803916931,
+ "A_null_memory_maxdiff": 0.005171813070774078,
+ "C_padding_maxdiff": 2.60770320892334e-08,
+ "C_swap_maxdiff": 0.0,
+ "C_memory_replacement_maxdiff": 0.00418977253139019,
+ "C_null_memory_maxdiff": 0.013466544449329376,
+ "D_padding_maxdiff": 7.450580596923828e-09,
+ "D_swap_maxdiff": 0.0,
+ "D_memory_replacement_maxdiff": 0.0,
+ "D_null_memory_maxdiff": 0.0,
+ "huber_masked_ok": true,
+ "huber_none_zero": true,
+ "B_no_huber": true,
+ "readout_width": 256,
+ "PASS": true
+}
