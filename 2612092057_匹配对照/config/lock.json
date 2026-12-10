@@ -1,0 +1,55 @@
+{
+ "task": "2612092057_匹配对照 — TSR round 3: within-template learnability vs cross-template transfer, matched controls",
+ "question": "Round-2 frozen probe failed: is there no extractable signal even within a template, or mainly no transfer of the decision boundary across templates?",
+ "locked_before_any_round3_result": true,
+ "inputs (must match round 2; checked by code, mismatch -> stop and report)": {
+  "round2_dir": "诊断/2612091935_表征探针",
+  "feats_qwen35_4b_full.npz": "686223783c700bb2fbdff23fd2aefaede5f11094c81d63308b35801904cbfc32",
+  "feats_qwen35_4b_text_only.npz": "5b94238bb828c8ab44cfdf622d5a406878e54274763fdd1aefc952dd837224df",
+  "feats_timeomni4b_full.npz": "79b9561f27e04fb0a084b9d59a53e0c4028d91ee18a558c15a759192f3d950ba",
+  "feats_timeomni4b_text_only.npz": "792e144f84ebec04ab997994278ffaaa03a4a3f402f9a595c9c1668e603272b3",
+  "sample_list.jsonl": "5ed2f5e3042e66c4fed7b58dc72a41072a8a825029b7470c01acd08d1ea2e47f",
+  "e_new/items.jsonl": "56af414cd7c99dd6773d12c70d0538a885acfc3afee92bdb1a88b54f517957aa",
+  "e3/items.jsonl": "027ffc7aa2edf56f22d52771038491875e18ddab868cb62dfd9e8d08a08ac75e",
+  "prompts.py (round 2, frozen copy)": "8501a03540fd908e9277be5560243d66b6c393481a8ddfee73bd8c803c4b8a5a",
+  "probe.py (round 2, reference)": "c678da40d5b90e8f0db2719b20cbe7bb320e61c4a648019912df960f2f51494f"
+ },
+ "integrity_checks": ["ids in every NPZ == sample_list ids (same order not required)", "shapes (480, 2560)", "all values finite", "y_und in sample_list == (not determinable) in the item bank"],
+ "no_new_forward_passes": true, "gpu": "none", "raw item bank use": "only for text / structure / numeric-statistic controls of the 480 sampled items",
+ "step1_reproduction": {
+  "what": "refit the round-2 fixed probes once (fit on 240 e_new, predict 240 e3) with the round-2 code path and settings",
+  "save": "float64 decision_function and probability for every config (NPZ + CSV with 17 significant digits)",
+  "metrics": "AUROC / AP computed from the logit (decision_function); compared with round-2 results.json and the 6-decimal predictions_diag.csv; old artefacts are not modified"
+ },
+ "step2_matched_experiment": {
+  "test_items": "the 240 round-2 e3 items (40 per template, 20 und / 20 det)",
+  "folds": "per template: StratifiedGroupKFold(n_splits=4, shuffle=True, random_state=42) on y_und with groups = context_sha256, items in sample_list order; if any test fold lacks a class -> that template uses n_splits=3 (same seed), recorded; if still failing -> reported, not substituted",
+  "arm_A_within": "train = the other folds of the SAME template",
+  "arm_B_cross": "train = drawn from the round-2 e_new training pool (240; T6/T7/T9) with exactly A's counts of und and det for that fold. Per class: base = n//3 per template, remainder given to templates in the order rng.permutation([T6,T7,T9]); within template x class: candidates sorted by id, rng.choice without replacement. rng = numpy.random.default_rng([42, template_index (T10=0..T15=5), fold_index])",
+  "T13_T15": "run identically but reported separately (family overlap with T9 / T7), never in GATE",
+  "reference": "round-2 full-train (240 e_new) cross-template probe, evaluated on the same folds; larger training size, NOT part of the matched comparison"
+ },
+ "configs": {
+  "primary": ["qwen35_4b:full:L32", "timeomni4b:full:L32"],
+  "text_controls": ["<model>:text_only:L32", "tfidf_textonly (char 2-4gram, min_df=2, fit on the training subset)"],
+  "auxiliary (never replaces primary)": ["<model>:full:L16", "<model>:text_only:L16"],
+  "baselines": ["structural (round-2 definition)", "numstats", "majority (constant)"],
+  "numstats": "per visible series, parse finite values from series_text: min, max, mean, std(ddof=0), range, last-first (last finite minus first finite), mean |first difference| over consecutive finite pairs; aggregate over series by min / mean / max (7x3 = 21) + 21 missing indicators + the 8 structural features. Missing values -> training-subset median; a column all-missing in the training subset -> 0. No checks / gold / hidden_truth / mechanism labels.",
+  "classifier": "StandardScaler (dense features, fit on training subset) + LogisticRegression(penalty='l2', C=1.0, class_weight=None, max_iter=2000, random_state=42, solver='lbfgs'); threshold 0.5 on probability; no tuning, no layer sweep, no MLP"
+ },
+ "metrics": {
+  "per_fold": "AUROC and AP from decision_function, BA at probability 0.5, integer n_und / n_det",
+  "per_template": "AUROC = sum_k w_k AUROC_k / sum_k w_k with w_k = n_und_k * n_det_k (no pooling of logits across folds); AP weighted by n_und_k; BA weighted by n_k",
+  "GATE": "equal-weight macro over T10_polarity, T11_wrap, T12_increments, T14_tone",
+  "differences": "A-B per template = weighted mean of same-fold differences (same weights); full - stronger text control per arm",
+  "stronger_text_control": "per model and arm: the higher (point estimate, GATE macro) of <model>:text_only:L32 and tfidf_textonly; for L16: <model>:text_only:L16 vs tfidf",
+  "bootstrap": "1000 reps, numpy default_rng(42); within every (template, fold) test set resample its context groups with replacement; predictions fixed; paired across arms/configs; a fold left with one class gets weight 0 (counted). CIs refer to this fixed split / these templates only"
+ },
+ "screening (exploratory, per model, primary L32 only; not a revision of the round-2 gate, not method acceptance)": {
+  "support_local_readout_transfer_bottleneck": "A GATE macro AUROC >= 0.75 AND A - stronger text control (A arm) >= 0.05 AND (A - B) GATE macro >= 0.10 AND A-B > 0 in >= 3 of 4 GATE templates",
+  "local_readout_weak": "A GATE macro AUROC < 0.65 AND no clear difference from text (A - stronger text < 0.05 or its bootstrap CI contains 0)",
+  "otherwise": "mixed / uncertain",
+  "numstats_flag": "numstats A GATE macro >= A full L32 GATE macro - 0.02 -> listed separately as 'possibly explainable by simple statistics' (not automatically cheating)"
+ },
+ "budget": "CPU only, ~30 min compute; e3 is a repeatedly used development set: results are R&D diagnostics only; e4 / real not used"
+}
