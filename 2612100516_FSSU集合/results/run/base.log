@@ -1,0 +1,4 @@
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights:  59%|█████▉    | 251/427 [00:00<00:00, 2509.71it/s]Loading weights: 100%|██████████| 427/427 [00:00<00:00, 2438.26it/s]
+setup {"arm": "base", "unfrozen_layers": [], "layer_types": ["linear_attention", "linear_attention", "linear_attention", "full_attention", "linear_attention", "linear_attention", "linear_attention", "full_attention"], "n_unfrozen_original_params": 0, "new_params": {"total": 0}, "slot_init": null, "base_model_sha256": "9c5a46ab3f0764725189e9ec881b85847fdb7208e99fdbde0917ecda80b64202", "epochs": 2}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+ALL_DONE {'setup_sec': 13.8, 'total_min': 2.92}

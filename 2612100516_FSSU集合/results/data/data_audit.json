@@ -1,0 +1,390 @@
+{
+ "generator": "gen9.py seed 20261210",
+ "fails": {
+  "train|FF|class_both": 4,
+  "train|FF|group_rejected": 4,
+  "train|VF|class_both": 3,
+  "train|VF|group_rejected": 3,
+  "train|FV|class_both": 8,
+  "train|FV|group_rejected": 8,
+  "dev|FF|class_both": 1,
+  "dev|FF|group_rejected": 1,
+  "dev|VF|class_both": 1,
+  "dev|VF|group_rejected": 1,
+  "dev|FV|class_both": 5,
+  "dev|FV|group_rejected": 5,
+  "holdout|VV|class_both": 6,
+  "holdout|VV|group_rejected": 6
+ },
+ "max_tries": {
+  "class": 400,
+  "group": 200
+ },
+ "analytic_rejudge_from_text_mismatch": 0,
+ "groups_share_everything_but_y_and_have_three_classes": true,
+ "text_only_max_correct_per_group": "1 of 3 (all three items of a group have identical non-y text and three different answers)",
+ "input_hash_overlap": {
+  "train-dev": 0,
+  "train-holdout": 0,
+  "dev-holdout": 0
+ },
+ "id_unique": true,
+ "group_param_overlap": {
+  "train-dev": 0,
+  "train-holdout": 0,
+  "dev-holdout": 0
+ },
+ "stats": {
+  "train|FF": {
+   "groups": 80,
+   "items": 240,
+   "class": {
+    "le_only": 80,
+    "gt_only": 80,
+    "both": 80
+   },
+   "gold_letter": {
+    "B": 80,
+    "A": 80,
+    "C": 80
+   },
+   "cannot_letter": {
+    "C": 81,
+    "A": 78,
+    "B": 81
+   },
+   "n_mean": 15.425,
+   "n_range": [
+    8,
+    24
+   ],
+   "near_boundary_<0.10": 70,
+   "dist_boundary_quantiles": [
+    0.03,
+    0.046,
+    0.566,
+    1.791
+   ],
+   "width_U-L_quantiles_by_class": {
+    "le_only": [
+     0.063,
+     0.15,
+     0.341
+    ],
+    "gt_only": [
+     0.065,
+     0.142,
+     0.354
+    ],
+    "both": [
+     0.099,
+     0.221,
+     0.406
+    ]
+   },
+   "argL_eq_argU": 24,
+   "mean_tries": 3.9125
+  },
+  "train|FV": {
+   "groups": 80,
+   "items": 240,
+   "class": {
+    "le_only": 80,
+    "gt_only": 80,
+    "both": 80
+   },
+   "gold_letter": {
+    "C": 80,
+    "B": 80,
+    "A": 80
+   },
+   "cannot_letter": {
+    "A": 78,
+    "B": 81,
+    "C": 81
+   },
+   "n_mean": 16.4625,
+   "n_range": [
+    8,
+    24
+   ],
+   "near_boundary_<0.10": 83,
+   "dist_boundary_quantiles": [
+    0.03,
+    0.034,
+    0.511,
+    1.787
+   ],
+   "width_U-L_quantiles_by_class": {
+    "le_only": [
+     0.056,
+     0.083,
+     0.14
+    ],
+    "gt_only": [
+     0.055,
+     0.09,
+     0.176
+    ],
+    "both": [
+     0.071,
+     0.109,
+     0.18
+    ]
+   },
+   "argL_eq_argU": 114,
+   "mean_tries": 12.879166666666666
+  },
+  "train|VF": {
+   "groups": 80,
+   "items": 240,
+   "class": {
+    "le_only": 80,
+    "gt_only": 80,
+    "both": 80
+   },
+   "gold_letter": {
+    "C": 80,
+    "A": 80,
+    "B": 80
+   },
+   "cannot_letter": {
+    "B": 81,
+    "C": 81,
+    "A": 78
+   },
+   "n_mean": 15.8375,
+   "n_range": [
+    8,
+    24
+   ],
+   "near_boundary_<0.10": 63,
+   "dist_boundary_quantiles": [
+    0.03,
+    0.05,
+    0.429,
+    1.536
+   ],
+   "width_U-L_quantiles_by_class": {
+    "le_only": [
+     0.065,
+     0.173,
+     0.39
+    ],
+    "gt_only": [
+     0.038,
+     0.197,
+     0.387
+    ],
+    "both": [
+     0.086,
+     0.251,
+     0.44
+    ]
+   },
+   "argL_eq_argU": 20,
+   "mean_tries": 7.895833333333333
+  },
+  "dev|FF": {
+   "groups": 20,
+   "items": 60,
+   "class": {
+    "le_only": 20,
+    "gt_only": 20,
+    "both": 20
+   },
+   "gold_letter": {
+    "C": 20,
+    "A": 20,
+    "B": 20
+   },
+   "cannot_letter": {
+    "B": 21,
+    "C": 21,
+    "A": 18
+   },
+   "n_mean": 14.65,
+   "n_range": [
+    9,
+    24
+   ],
+   "near_boundary_<0.10": 9,
+   "dist_boundary_quantiles": [
+    0.032,
+    0.069,
+    0.468,
+    1.749
+   ],
+   "width_U-L_quantiles_by_class": {
+    "le_only": [
+     0.016,
+     0.227,
+     0.349
+    ],
+    "gt_only": [
+     0.1,
+     0.232,
+     0.354
+    ],
+    "both": [
+     0.159,
+     0.325,
+     0.404
+    ]
+   },
+   "argL_eq_argU": 7,
+   "mean_tries": 2.9
+  },
+  "dev|FV": {
+   "groups": 20,
+   "items": 60,
+   "class": {
+    "le_only": 20,
+    "gt_only": 20,
+    "both": 20
+   },
+   "gold_letter": {
+    "A": 20,
+    "C": 20,
+    "B": 20
+   },
+   "cannot_letter": {
+    "B": 21,
+    "A": 18,
+    "C": 21
+   },
+   "n_mean": 16.95,
+   "n_range": [
+    8,
+    24
+   ],
+   "near_boundary_<0.10": 21,
+   "dist_boundary_quantiles": [
+    0.031,
+    0.035,
+    0.51,
+    1.624
+   ],
+   "width_U-L_quantiles_by_class": {
+    "le_only": [
+     0.051,
+     0.077,
+     0.117
+    ],
+    "gt_only": [
+     0.053,
+     0.076,
+     0.118
+    ],
+    "both": [
+     0.074,
+     0.101,
+     0.123
+    ]
+   },
+   "argL_eq_argU": 25,
+   "mean_tries": 18.05
+  },
+  "dev|VF": {
+   "groups": 20,
+   "items": 60,
+   "class": {
+    "le_only": 20,
+    "gt_only": 20,
+    "both": 20
+   },
+   "gold_letter": {
+    "C": 20,
+    "A": 20,
+    "B": 20
+   },
+   "cannot_letter": {
+    "B": 21,
+    "C": 21,
+    "A": 18
+   },
+   "n_mean": 16.6,
+   "n_range": [
+    9,
+    23
+   ],
+   "near_boundary_<0.10": 13,
+   "dist_boundary_quantiles": [
+    0.03,
+    0.054,
+    0.363,
+    1.83
+   ],
+   "width_U-L_quantiles_by_class": {
+    "le_only": [
+     0.087,
+     0.201,
+     0.309
+    ],
+    "gt_only": [
+     0.078,
+     0.269,
+     0.462
+    ],
+    "both": [
+     0.11,
+     0.306,
+     0.464
+    ]
+   },
+   "argL_eq_argU": 13,
+   "mean_tries": 2.4
+  },
+  "holdout|VV": {
+   "groups": 100,
+   "items": 300,
+   "class": {
+    "le_only": 100,
+    "gt_only": 100,
+    "both": 100
+   },
+   "gold_letter": {
+    "B": 100,
+    "A": 100,
+    "C": 100
+   },
+   "cannot_letter": {
+    "C": 102,
+    "B": 102,
+    "A": 96
+   },
+   "n_mean": 15.85,
+   "n_range": [
+    8,
+    24
+   ],
+   "near_boundary_<0.10": 111,
+   "dist_boundary_quantiles": [
+    0.03,
+    0.034,
+    0.358,
+    1.664
+   ],
+   "width_U-L_quantiles_by_class": {
+    "le_only": [
+     0.052,
+     0.091,
+     0.16
+    ],
+    "gt_only": [
+     0.044,
+     0.087,
+     0.163
+    ],
+    "both": [
+     0.07,
+     0.105,
+     0.194
+    ]
+   },
+   "argL_eq_argU": 143,
+   "mean_tries": 12.173333333333334
+  }
+ },
+ "items_r9_sha256": "60c4f755d87a53c5a45014adf58b8e991f661c968350e3e218f44d1313492ef3"
+}

@@ -1,0 +1,22 @@
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights:  55%|█████▍    | 233/427 [00:00<00:00, 2329.50it/s]Loading weights: 100%|██████████| 427/427 [00:00<00:00, 2294.51it/s]
+/data/TSR/diag/2612100516/code/nfw9.py:74: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return v, {"seed": seed, "emb_token_rms_median": float(tgt), "slot_norm": float(v.norm()), "slot_rms": float(v.pow(2).mean().sqrt())}
+setup {"arm": "B", "unfrozen_layers": [12, 13, 14, 15, 20, 21, 22, 23], "layer_types": ["linear_attention", "linear_attention", "linear_attention", "full_attention", "linear_attention", "linear_attention", "linear_attention", "full_attention"], "n_unfrozen_original_params": 892512384, "new_params": {"slot": 2560, "local_mlp": 328578, "inject_mlp": 330752, "aggregator": 3298, "total": 665188}, "slot_init": {"seed": 42, "emb_token_rms_median": 0.012884457595646381, "slot_norm": 0.6511296033859253, "slot_rms": 0.012869078665971756}, "base_model_sha256": "9c5a46ab3f0764725189e9ec881b85847fdb7208e99fdbde0917ecda80b64202", "epochs": 2}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+base dev {'BA': 0.31666666666666665, 'Adet': 0.43333333333333335, 'H': 0.8, 'counts': {'det': 120, 'A': 52, 'und': 60, 'U': 12, 'H': 48}}
+ep 1 step 20 ce 1.102 loc 0.1220 glo 0.1216 gn 0.59 2.5 min
+ep 1 step 40 ce 1.099 loc 0.0976 glo 0.0925 gn 0.49 3.8 min
+ep 1 step 60 ce 1.096 loc 0.0536 glo 0.0484 gn 0.51 5.2 min
+ep 1 step 80 ce 1.057 loc 0.1049 glo 0.0966 gn 9.76 6.6 min
+ep 1 step 100 ce 0.992 loc 0.1172 glo 0.1203 gn 9.40 8.0 min
+ep 1 step 120 ce 0.811 loc 0.1158 glo 0.1156 gn 16.20 9.4 min
+EPOCH {"epoch": 1, "dev": {"BA": 0.44166666666666665, "Adet": 0.45, "H": 0.5666666666666667, "counts": {"det": 120, "A": 54, "und": 60, "U": 26, "H": 34}}, "qualified": true, "train_sec": 512.1, "eval_sec": 25.0, "weight_rel_change": {"layers[12]": 0.01117370088541448, "layers[13]": 0.009647644144931751, "layers[14]": 0.009454902949158937, "layers[15]": 0.009360599216846769, "layers[20]": 0.007745144258534952, "layers[21]": 0.00752987436975012, "layers[22]": 0.007394263737101038, "layers[23]": 0.007956204412464137}, "steps": 120, "dev_global_mae": 0.8917348443463401}
+ep 2 step 140 ce 1.052 loc 0.0857 glo 0.0919 gn 26.82 11.4 min
+ep 2 step 160 ce 0.735 loc 0.1149 glo 0.1118 gn 29.72 12.7 min
+ep 2 step 180 ce 1.086 loc 0.0310 glo 0.0743 gn 204.47 14.1 min
+ep 2 step 200 ce 0.604 loc 0.0796 glo 0.0764 gn 12.30 15.4 min
+ep 2 step 220 ce 0.720 loc 0.0484 glo 0.0537 gn 77.50 16.7 min
+ep 2 step 240 ce 0.799 loc 0.0568 glo 0.1010 gn 38.13 18.2 min
+EPOCH {"epoch": 2, "dev": {"BA": 0.8125, "Adet": 0.825, "H": 0.2, "counts": {"det": 120, "A": 99, "und": 60, "U": 48, "H": 12}}, "qualified": true, "train_sec": 485.9, "eval_sec": 26.3, "weight_rel_change": {"layers[12]": 0.015865600558874385, "layers[13]": 0.013200273237610806, "layers[14]": 0.012727472544515138, "layers[15]": 0.012453204823943837, "layers[20]": 0.009915715544381818, "layers[21]": 0.009266355687278195, "layers[22]": 0.008925467846129369, "layers[23]": 0.009810426944917081}, "steps": 240, "dev_global_mae": 0.8315092427279972}
+ALL_DONE {"setup_sec": 14.4, "final_eval_sec": 43.1, "total_min": 19.65, "peak_GB": 24.49} selected 2 qualified True

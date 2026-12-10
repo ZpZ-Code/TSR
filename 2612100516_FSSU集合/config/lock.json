@@ -1,0 +1,26 @@
+{
+ "task": "2612100516_FSSU\u96c6\u5408 \u2014 round 9: minimal feasible-set-state architecture (one core experiment)",
+ "base_model_sha256": "9c5a46ab3f0764725189e9ec881b85847fdb7208e99fdbde0917ecda80b64202",
+ "data": "gen9.py seed 20261210; train FF/VF/FV 80 groups each (720 items), dev 20 groups each (180), holdout VV 100 groups (300)",
+ "hashes": {
+  "items_r9": "60c4f755d87a53c5a45014adf58b8e991f661c968350e3e218f44d1313492ef3"
+ },
+ "code_hashes": {
+  "gen9.py": "6e47d0a859eddbb11ea9bca035453e5452365374007f195b8827f9eadd8a6bd5",
+  "nfw9.py": "e4ce898c350fcecf1ceb8e7235a84b373207a8554c84fc8d18b42f051d72ff86",
+  "train9.py": "338ee4f51ae5da80390baba65179f61d52c31199e59a02df1e6180f1fef79787",
+  "eval2.py": "da93c830da61402d06ca891774c3f2b37d5e192a8094f8c2aa58ddad78ffe9fa",
+  "smoke9.py": "90fafe5b49a73d665a9a52051d7cd1bce803cdfee3c85655d7219cabc5337df0"
+ },
+ "training": {
+  "epochs": 2,
+  "why": "recommended; smoke: longest item 1015 tokens 0.69 s fwd+bwd, 24.8 GB peak -> 2 x 720 items ~ 15-25 min per arm",
+  "batch": "6 items = 2 groups (all three items of a group in one step), group order seed 42+epoch, identical for A/B/C; 120 steps/epoch",
+  "optimizer": "AdamW wd .01, clip 1 (global), original weights lr 1e-5 (FP32 masters), new params lr 3e-4, constant lr",
+  "loss_AB": "CE(3 letters) + 0.5*(Huber(l)+Huber(u)) mean over time points (delta .1) + 0.5*(Huber(L)+Huber(U)) (delta .1) [= mean over both endpoints, weight 1 each]",
+  "loss_C": "CE(3 letters)",
+  "B_aggregator": "DeepSets phi 2->32->32, rho 64->32->2 (width fixed in advance, not tuned)",
+  "selection": "max dev three-way BA among epochs with Adet loss <= .02 and H <= same-prompt base on dev; else max-BA epoch kept as failure diagnosis"
+ },
+ "smoke_note": "at initialisation a forced delta up to 100x the L16 slot hidden norm does not change the letter logits (full logits change <= 0.62)"
+}

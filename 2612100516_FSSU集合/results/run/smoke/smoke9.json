@@ -1,0 +1,175 @@
+{
+ "layout": {
+  "tokens_max": 1014,
+  "tokens_median": 750.0,
+  "line_end_spill_past_line": 0,
+  "train_tokens_max": 1014
+ },
+ "params": {
+  "A": {
+   "slot": 2560,
+   "local_mlp": 328578,
+   "inject_mlp": 330752,
+   "aggregator": 0,
+   "total": 661890
+  },
+  "B": {
+   "slot": 2560,
+   "local_mlp": 328578,
+   "inject_mlp": 330752,
+   "aggregator": 3298,
+   "total": 665188
+  }
+ },
+ "1_base_equivalence": {
+  "max_abs_diff": 0.0,
+  "PASS": true
+ },
+ "2_positions": {
+  "PASS": true,
+  "n_lines": 21,
+  "line_end_decodes(first3)": [
+   [
+    "0.09",
+    "\n"
+   ],
+   [
+    "0.09",
+    "\n"
+   ],
+   [
+    "0.09",
+    "\n"
+   ]
+  ],
+  "after_slot": "\n\nQuestion: Is theta",
+  "slot_position": 811
+ },
+ "3_causality": {
+  "slot_perturbed: local+global unchanged": true,
+  "slot_perturbed: answer changed": true,
+  "later_token_perturbed: local+global unchanged": true,
+  "PASS": true
+ },
+ "4_no_label_input": {
+  "ids_identical": true,
+  "outputs_identical": true,
+  "PASS": true
+ },
+ "5_injection": {
+  "slot_hidden_norm_L16": 9.528229713439941,
+  "delta_norm_at_init(zero-init)": 0.0,
+  "1.0x_hidden_norm": {
+   "letter_change": 0.0,
+   "full_logit_change": 0.25
+  },
+  "10.0x_hidden_norm": {
+   "letter_change": 0.0,
+   "full_logit_change": 0.513671875
+  },
+  "100.0x_hidden_norm": {
+   "letter_change": 0.0,
+   "full_logit_change": 0.619140625
+  },
+  "slot_vs_no_slot_letter_diff": 0.125,
+  "PASS": true
+ },
+ "6_module": {
+  "A": {
+   "permutation_invariant": true,
+   "padding_invariant": true,
+   "single_point": [
+    -1.0,
+    0.5
+   ],
+   "empty_set_L_U": [
+    0.5,
+    0.0
+   ],
+   "empty_delta_finite": true,
+   "single_point_exact": true,
+   "empty_kept(L>U)": true,
+   "intersection_exact": true
+  },
+  "B": {
+   "permutation_invariant": true,
+   "padding_invariant": true,
+   "single_point": [
+    0.18655487895011902,
+    0.07184876501560211
+   ],
+   "empty_set_L_U": [
+    0.15713666379451752,
+    -0.004617190919816494
+   ],
+   "empty_delta_finite": true
+  },
+  "PASS": true
+ },
+ "7_one_step": {
+  "A": {
+   "loss": 0.9161355495452881,
+   "finite": true,
+   "orig_tensors_changed": "83/106",
+   "frozen_identical": true,
+   "module_grad_norms(first 6)": {
+    "slot": 1.7060511112213135,
+    "local.0.weight": 4.494115352630615,
+    "local.0.bias": 0.09554808586835861,
+    "local.2.weight": 1.1895437240600586,
+    "local.2.bias": 0.3114958703517914,
+    "proj.0.weight": 0.0
+   }
+  },
+  "B": {
+   "loss": 0.8945918679237366,
+   "finite": true,
+   "orig_tensors_changed": "83/106",
+   "frozen_identical": true,
+   "module_grad_norms(first 6)": {
+    "slot": 1.714347004890442,
+    "local.0.weight": 2.1129515171051025,
+    "local.0.bias": 0.04486360773444176,
+    "local.2.weight": 0.5347254872322083,
+    "local.2.bias": 0.1408272534608841,
+    "phi.0.weight": 0.004953980445861816
+   }
+  },
+  "C": {
+   "loss": 0.5646722912788391,
+   "finite": true,
+   "orig_tensors_changed": "83/106",
+   "frozen_identical": true,
+   "module_grad_norms(first 6)": {}
+  },
+  "PASS": true,
+  "kinds": [
+   "input_layernorm",
+   "linear_attn",
+   "mlp",
+   "post_attention_layernorm",
+   "self_attn"
+  ]
+ },
+ "8_memory_time": {
+  "A": {
+   "id": "g0061_le_only",
+   "tokens": 1015,
+   "peak_GB": 24.79,
+   "fwd_bwd_sec": 0.656
+  },
+  "B": {
+   "id": "g0061_le_only",
+   "tokens": 1015,
+   "peak_GB": 24.79,
+   "fwd_bwd_sec": 0.68
+  },
+  "C": {
+   "id": "g0061_le_only",
+   "tokens": 1014,
+   "peak_GB": 24.78,
+   "fwd_bwd_sec": 0.634
+  }
+ },
+ "ALL_PASS": true
+}

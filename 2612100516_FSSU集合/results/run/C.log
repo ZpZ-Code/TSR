@@ -1,0 +1,19 @@
+Loading weights:   0%|          | 0/427 [00:00<?, ?it/s]Loading weights:  57%|█████▋    | 243/427 [00:00<00:00, 2415.29it/s]Loading weights: 100%|██████████| 427/427 [00:00<00:00, 2355.98it/s]
+setup {"arm": "C", "unfrozen_layers": [12, 13, 14, 15, 20, 21, 22, 23], "layer_types": ["linear_attention", "linear_attention", "linear_attention", "full_attention", "linear_attention", "linear_attention", "linear_attention", "full_attention"], "n_unfrozen_original_params": 892512384, "new_params": {"total": 0}, "slot_init": null, "base_model_sha256": "9c5a46ab3f0764725189e9ec881b85847fdb7208e99fdbde0917ecda80b64202", "epochs": 2}
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+base dev {'BA': 0.31666666666666665, 'Adet': 0.43333333333333335, 'H': 0.8, 'counts': {'det': 120, 'A': 52, 'und': 60, 'U': 12, 'H': 48}}
+ep 1 step 20 ce 1.100 loc 0.0000 glo 0.0000 gn 0.29 2.0 min
+ep 1 step 40 ce 1.099 loc 0.0000 glo 0.0000 gn 0.24 3.3 min
+ep 1 step 60 ce 1.096 loc 0.0000 glo 0.0000 gn 0.18 4.6 min
+ep 1 step 80 ce 1.100 loc 0.0000 glo 0.0000 gn 0.70 5.9 min
+ep 1 step 100 ce 1.101 loc 0.0000 glo 0.0000 gn 0.44 7.2 min
+ep 1 step 120 ce 1.074 loc 0.0000 glo 0.0000 gn 12.31 8.6 min
+EPOCH {"epoch": 1, "dev": {"BA": 0.30000000000000004, "Adet": 0.5166666666666667, "H": 0.9166666666666666, "counts": {"det": 120, "A": 62, "und": 60, "U": 5, "H": 55}}, "qualified": false, "train_sec": 472.9, "eval_sec": 24.2, "weight_rel_change": {"layers[12]": 0.010262092550211413, "layers[13]": 0.009166209080561726, "layers[14]": 0.008858381695451563, "layers[15]": 0.009050021557105619, "layers[20]": 0.007601283629405832, "layers[21]": 0.007461339841383595, "layers[22]": 0.007397548796150737, "layers[23]": 0.008027034321598946}, "steps": 120}
+ep 2 step 140 ce 1.078 loc 0.0000 glo 0.0000 gn 8.31 10.5 min
+ep 2 step 160 ce 1.099 loc 0.0000 glo 0.0000 gn 9.70 11.8 min
+ep 2 step 180 ce 1.274 loc 0.0000 glo 0.0000 gn 94.01 13.1 min
+ep 2 step 200 ce 1.353 loc 0.0000 glo 0.0000 gn 12.85 14.4 min
+ep 2 step 220 ce 1.533 loc 0.0000 glo 0.0000 gn 28.81 15.7 min
+ep 2 step 240 ce 0.762 loc 0.0000 glo 0.0000 gn 48.36 17.0 min
+EPOCH {"epoch": 2, "dev": {"BA": 0.7208333333333334, "Adet": 0.675, "H": 0.23333333333333334, "counts": {"det": 120, "A": 81, "und": 60, "U": 46, "H": 14}}, "qualified": true, "train_sec": 469.5, "eval_sec": 23.9, "weight_rel_change": {"layers[12]": 0.016249578955412125, "layers[13]": 0.013800644341664014, "layers[14]": 0.01306798982056858, "layers[15]": 0.013064039320047818, "layers[20]": 0.01015970207713734, "layers[21]": 0.009642180706962369, "layers[22]": 0.009255647576758492, "layers[23]": 0.010218524022398983}, "steps": 240}
+ALL_DONE {"setup_sec": 13.0, "final_eval_sec": 41.9, "total_min": 18.44, "peak_GB": 24.48} selected 2 qualified True

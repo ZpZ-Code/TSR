@@ -1,0 +1,113 @@
+{
+ "le_only": {
+  "id": "g0000_le_only",
+  "context": "A constant quantity theta is measured indirectly. At each time t the instrument reports y_t = a_t * theta + b_t + e_t, where the gain a_t and the offset b_t are known exactly and the error e_t is unknown but bounded: |e_t| <= eps_t, with the bound eps_t given for each time. It is known that -2 <= theta <= 2. Nothing else is known about theta or the errors. The question is whether theta is at most -0.23 or greater than -0.23.",
+  "lines": [
+   "t=1: a=-0.64, b=-0.39, y=0.39, eps=0.09",
+   "t=2: a=-1.92, b=-0.17, y=2.19, eps=0.09",
+   "t=3: a=-1.41, b=-0.29, y=1.42, eps=0.09",
+   "t=4: a=-1.36, b=0.33, y=1.96, eps=0.09",
+   "t=5: a=-1.29, b=0.42, y=1.99, eps=0.09",
+   "t=6: a=-1.18, b=0.17, y=1.60, eps=0.09",
+   "t=7: a=-1.85, b=-0.43, y=1.87, eps=0.09",
+   "t=8: a=-1.79, b=-0.09, y=2.16, eps=0.09",
+   "t=9: a=-1.77, b=0.82, y=3.02, eps=0.09",
+   "t=10: a=-0.78, b=0.25, y=1.27, eps=0.09",
+   "t=11: a=-1.53, b=-1.00, y=0.87, eps=0.09",
+   "t=12: a=-1.39, b=-0.54, y=1.22, eps=0.09",
+   "t=13: a=-1.56, b=-0.56, y=1.43, eps=0.09",
+   "t=14: a=-0.88, b=0.36, y=1.48, eps=0.09",
+   "t=15: a=-0.83, b=0.50, y=1.53, eps=0.09",
+   "t=16: a=-1.44, b=-0.27, y=1.46, eps=0.09",
+   "t=17: a=-0.52, b=0.66, y=1.35, eps=0.09",
+   "t=18: a=-1.60, b=-0.40, y=1.54, eps=0.09",
+   "t=19: a=-1.85, b=0.22, y=2.54, eps=0.09",
+   "t=20: a=-0.56, b=0.04, y=0.70, eps=0.09",
+   "t=21: a=-1.09, b=-0.68, y=0.69, eps=0.09"
+  ],
+  "options": [
+   "A. theta is greater than -0.23",
+   "B. theta is at most -0.23",
+   "C. Cannot be determined from the given data"
+  ],
+  "gold": "B",
+  "truth": {
+   "L": -1.263888888888889,
+   "U": -1.2179487179487178
+  }
+ },
+ "gt_only": {
+  "id": "g0000_gt_only",
+  "context": "A constant quantity theta is measured indirectly. At each time t the instrument reports y_t = a_t * theta + b_t + e_t, where the gain a_t and the offset b_t are known exactly and the error e_t is unknown but bounded: |e_t| <= eps_t, with the bound eps_t given for each time. It is known that -2 <= theta <= 2. Nothing else is known about theta or the errors. The question is whether theta is at most -0.23 or greater than -0.23.",
+  "lines": [
+   "t=1: a=-0.64, b=-0.39, y=-0.28, eps=0.09",
+   "t=2: a=-1.92, b=-0.17, y=0.12, eps=0.09",
+   "t=3: a=-1.41, b=-0.29, y=-0.06, eps=0.09",
+   "t=4: a=-1.36, b=0.33, y=0.53, eps=0.09",
+   "t=5: a=-1.29, b=0.42, y=0.60, eps=0.09",
+   "t=6: a=-1.18, b=0.17, y=0.35, eps=0.09",
+   "t=7: a=-1.85, b=-0.43, y=-0.16, eps=0.09",
+   "t=8: a=-1.79, b=-0.09, y=0.19, eps=0.09",
+   "t=9: a=-1.77, b=0.82, y=1.11, eps=0.09",
+   "t=10: a=-0.78, b=0.25, y=0.37, eps=0.09",
+   "t=11: a=-1.53, b=-1.00, y=-0.79, eps=0.09",
+   "t=12: a=-1.39, b=-0.54, y=-0.32, eps=0.09",
+   "t=13: a=-1.56, b=-0.56, y=-0.32, eps=0.09",
+   "t=14: a=-0.88, b=0.36, y=0.47, eps=0.09",
+   "t=15: a=-0.83, b=0.50, y=0.65, eps=0.09",
+   "t=16: a=-1.44, b=-0.27, y=-0.06, eps=0.09",
+   "t=17: a=-0.52, b=0.66, y=0.73, eps=0.09",
+   "t=18: a=-1.60, b=-0.40, y=-0.16, eps=0.09",
+   "t=19: a=-1.85, b=0.22, y=0.49, eps=0.09",
+   "t=20: a=-0.56, b=0.04, y=0.11, eps=0.09",
+   "t=21: a=-1.09, b=-0.68, y=-0.54, eps=0.09"
+  ],
+  "options": [
+   "A. theta is greater than -0.23",
+   "B. theta is at most -0.23",
+   "C. Cannot be determined from the given data"
+  ],
+  "gold": "A",
+  "truth": {
+   "L": -0.19459459459459458,
+   "U": -0.11299435028248596
+  }
+ },
+ "both": {
+  "id": "g0000_both",
+  "context": "A constant quantity theta is measured indirectly. At each time t the instrument reports y_t = a_t * theta + b_t + e_t, where the gain a_t and the offset b_t are known exactly and the error e_t is unknown but bounded: |e_t| <= eps_t, with the bound eps_t given for each time. It is known that -2 <= theta <= 2. Nothing else is known about theta or the errors. The question is whether theta is at most -0.23 or greater than -0.23.",
+  "lines": [
+   "t=1: a=-0.64, b=-0.39, y=-0.22, eps=0.09",
+   "t=2: a=-1.92, b=-0.17, y=0.26, eps=0.09",
+   "t=3: a=-1.41, b=-0.29, y=0.02, eps=0.09",
+   "t=4: a=-1.36, b=0.33, y=0.67, eps=0.09",
+   "t=5: a=-1.29, b=0.42, y=0.69, eps=0.09",
+   "t=6: a=-1.18, b=0.17, y=0.41, eps=0.09",
+   "t=7: a=-1.85, b=-0.43, y=0.01, eps=0.09",
+   "t=8: a=-1.79, b=-0.09, y=0.34, eps=0.09",
+   "t=9: a=-1.77, b=0.82, y=1.20, eps=0.09",
+   "t=10: a=-0.78, b=0.25, y=0.43, eps=0.09",
+   "t=11: a=-1.53, b=-1.00, y=-0.67, eps=0.09",
+   "t=12: a=-1.39, b=-0.54, y=-0.20, eps=0.09",
+   "t=13: a=-1.56, b=-0.56, y=-0.21, eps=0.09",
+   "t=14: a=-0.88, b=0.36, y=0.58, eps=0.09",
+   "t=15: a=-0.83, b=0.50, y=0.67, eps=0.09",
+   "t=16: a=-1.44, b=-0.27, y=0.08, eps=0.09",
+   "t=17: a=-0.52, b=0.66, y=0.74, eps=0.09",
+   "t=18: a=-1.60, b=-0.40, y=-0.01, eps=0.09",
+   "t=19: a=-1.85, b=0.22, y=0.63, eps=0.09",
+   "t=20: a=-0.56, b=0.04, y=0.14, eps=0.09",
+   "t=21: a=-1.09, b=-0.68, y=-0.42, eps=0.09"
+  ],
+  "options": [
+   "A. theta is greater than -0.23",
+   "B. theta is at most -0.23",
+   "C. Cannot be determined from the given data"
+  ],
+  "gold": "C",
+  "truth": {
+   "L": -0.2655367231638418,
+   "U": -0.18994413407821234
+  }
+ }
+}

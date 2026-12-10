@@ -1,0 +1,27 @@
+{
+ "info": {
+  "arm": "base",
+  "unfrozen_layers": [],
+  "layer_types": [
+   "linear_attention",
+   "linear_attention",
+   "linear_attention",
+   "full_attention",
+   "linear_attention",
+   "linear_attention",
+   "linear_attention",
+   "full_attention"
+  ],
+  "n_unfrozen_original_params": 0,
+  "new_params": {
+   "total": 0
+  },
+  "slot_init": null,
+  "base_model_sha256": "9c5a46ab3f0764725189e9ec881b85847fdb7208e99fdbde0917ecda80b64202",
+  "epochs": 2
+ },
+ "timing": {
+  "setup_sec": 13.8,
+  "total_min": 2.92
+ }
+}
