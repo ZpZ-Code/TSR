@@ -1,0 +1,7 @@
+{
+ "load_s": 75.0,
+ "think_False_s": 3.6,
+ "think_True_s": 17.4,
+ "n_jobs": 32,
+ "out_tokens": 26423
+}

@@ -1,0 +1,59 @@
+{
+ "n_items": 240,
+ "errors": [],
+ "balance_v1": {
+  "R": {
+   "A_near": 6,
+   "B_far": 6,
+   "B_near": 6,
+   "A_far": 6
+  },
+  "V": {
+   "A_far": 6,
+   "A_near": 6,
+   "B_near": 6,
+   "B_far": 6
+  }
+ },
+ "balance_all": {
+  "R": {
+   "A": 60,
+   "B": 60
+  },
+  "V": {
+   "A": 60,
+   "B": 60
+  }
+ },
+ "min_margin": {
+  "raw": 0.031960020919286417,
+  "std": 0.031960020919286417,
+  "nondim": 0.03198
+ },
+ "min_margin_near": 0.0319600209192864,
+ "max_margin_near": 0.13869863013698636,
+ "min_margin_far": 0.30000000000000004,
+ "shortcut_agreement_with_gold": {
+  "overall_avg_rate": "62/120",
+  "largest_jump_interval": "97/120",
+  "argmax_rate_is_largest_jump": "55/120",
+  "left_riemann": "111/120",
+  "mean_reading_x_duration": "114/120"
+ },
+ "raw_char_len": {
+  "R": [
+   568,
+   611
+  ],
+  "V": [
+   714,
+   749
+  ]
+ },
+ "n_unique_inputs": {
+  "raw": 240,
+  "std": 144,
+  "nondim": 96
+ },
+ "ok": true
+}
